@@ -1,0 +1,28 @@
+{
+  "name": "hotel-monitor",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "db:migrate:local": "wrangler d1 migrations apply hotel-monitor-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply hotel-monitor-db --remote"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.0.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^5.5.2",
+    "vitest": "^5.1.0",
+    "wrangler": "^4.163.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261217.1": true,
+    "fsevents@2.3.3": true
+  }
+}

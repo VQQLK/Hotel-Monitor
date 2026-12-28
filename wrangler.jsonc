@@ -1,0 +1,32 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "hotel-monitor",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-09-11",
+  "observability": { "enabled": true },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "hotel-monitor-db",
+      "database_id": "cbc7bdc2-df00-4296-b172-943229ae1e6e"
+    }
+  ],
+  "ai": { "binding": "AI" },
+  "vars": {
+    "CLASSIFIER_MODEL": "@cf/qwen/qwen3.8-27b",
+    "FSA_ORIGIN": "https://tourism.fsa.gov.ru",
+    "HOTEL_TYPE_ID": "100",
+    "MIN_ROOMS": "100",
+    "PAGE_SIZE": "500",
+    "REQUEST_DELAY_MS": "200"
+  },
+  "triggers": {
+    "crons": [
+      "0 3 * * *",
+      "0 6 * * *",
+      "0 9 * * *",
+      "0 12 * * *",
+      "0 15 * * *"
+    ]
+  }
+}

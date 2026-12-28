@@ -1,5 +1,8 @@
 .env
 node_modules/
-__pycache__/
+.wrangler/
+dist/
 .DS_Store
+__pycache__/
 data/recon/
+*.bin
