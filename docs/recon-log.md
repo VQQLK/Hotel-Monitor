@@ -9,3 +9,14 @@
 - Инцидент PATH: функция apiprobe использовала переменную path; в zsh path связан с PATH,
   присваивание перезаписало PATH (доказательство: PATH стал равен аргументу пробы). curl/cat/git -> not found.
   Исправление: path -> req_path + local; PATH восстановлен export стандартных каталогов. Конфиги оболочки не повреждены.
+
+## 2026-12-29 — Публичный API подтверждён (200, без авторизации)
+- GET /api/v1/resorts/hotels/showcase?page&limit -> 200, {"data":[...]}.
+  Поля: fullName, hotelType{id,name}, category, region{id,name}, addressList, ownerInn/ownerName/ownerOgrn,
+  registerRecord, registerRecordDate, status, serviceList, activationDateTime, photoId.
+- GET /resorts/hotels/{id}/main -> 200 (карточка: адрес, координаты, контакты, ownerFullName, статус).
+- GET /resorts/hotels/{id}/room -> 404 (путь из JS не существует); номерной фонд ищем в /drawer и по спеке.
+- Типы: Гостевой дом hotelType.id=50; Гостиница id=100 -> фильтр hotelTypeIdList=100.
+- Спеки скачаны: 26356=PDF «Технологическая документация к API Маркетплейсов v1.2» (1454159 б);
+  26549=DOCX «Инструкция к API_октябрь_2025» (322964 б).
+- ownerName/Inn из реестра = заявитель классификации (возможно оператор/арендатор); сверять через ЕГРЮЛ.
