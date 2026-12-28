@@ -1,0 +1,74 @@
+# Города мониторинга. Порог отбора отелей: номерной фонд > 130 (>= 131).
+# Население: список заказчика от 2026-12-29; значения совпадают с данными
+# Росстата на 01.01.2024 (выборочная сверка: Москва, Санкт-Петербург, Новосибирск;
+# источник: https://rosstat.gov.ru/compendium/document/13282 ).
+# Порядок строк сохранен как в списке заказчика.
+threshold_rooms_min: 131
+cities:
+  - { id: 1, name: Москва, population: 13149803 }
+  - { id: 2, name: Санкт-Петербург, population: 5597763 }
+  - { id: 3, name: Новосибирск, population: 1633851 }
+  - { id: 4, name: Екатеринбург, population: 1536183 }
+  - { id: 5, name: Казань, population: 1318604 }
+  - { id: 6, name: Красноярск, population: 1205473 }
+  - { id: 7, name: Нижний Новгород, population: 1204985 }
+  - { id: 8, name: Челябинск, population: 1177058 }
+  - { id: 9, name: Уфа, population: 1163304 }
+  - { id: 10, name: Самара, population: 1158952 }
+  - { id: 11, name: Ростов-на-Дону, population: 1140487 }
+  - { id: 12, name: Краснодар, population: 1138654 }
+  - { id: 13, name: Омск, population: 1104485 }
+  - { id: 14, name: Воронеж, population: 1046425 }
+  - { id: 15, name: Пермь, population: 1026908 }
+  - { id: 16, name: Волгоград, population: 1018898 }
+  - { id: 17, name: Саратов, population: 886165 }
+  - { id: 18, name: Тюмень, population: 872077 }
+  - { id: 19, name: Тольятти, population: 662683 }
+  - { id: 20, name: Махачкала, population: 625322 }
+  - { id: 21, name: Барнаул, population: 621598 }
+  - { id: 22, name: Ижевск, population: 616297 }
+  - { id: 23, name: Хабаровск, population: 615600 }
+  - { id: 24, name: Ульяновск, population: 612516 }
+  - { id: 25, name: Иркутск, population: 605708 }
+  - { id: 26, name: Владивосток, population: 594201 }
+  - { id: 27, name: Ярославль, population: 563717 }
+  - { id: 28, name: Ставрополь, population: 562964 }
+  - { id: 29, name: Севастополь, population: 558302 }
+  - { id: 30, name: Набережные Челны, population: 548221 }
+  - { id: 31, name: Томск, population: 544566 }
+  - { id: 32, name: Балашиха, population: 544303 }
+  - { id: 33, name: Кемерово, population: 542928 }
+  - { id: 34, name: Оренбург, population: 536515 }
+  - { id: 35, name: Новокузнецк, population: 528747 }
+  - { id: 36, name: Рязань, population: 519315 }
+  - { id: 37, name: Липецк, population: 530604 }
+  - { id: 38, name: Киров, population: 534003 }
+  - { id: 39, name: Астрахань, population: 543399 }
+  - { id: 40, name: Пенза, population: 496524 }
+  - { id: 41, name: Тула, population: 480730 }
+  - { id: 42, name: Чебоксары, population: 461425 }
+  - { id: 43, name: Калининград, population: 464906 }
+  - { id: 44, name: Курск, population: 455412 }
+  - { id: 45, name: Улан-Удэ, population: 437565 }
+  - { id: 46, name: Сочи, population: 433574 }
+  - { id: 47, name: Тверь, population: 416219 }
+  - { id: 48, name: Магнитогорск, population: 410594 }
+  - { id: 49, name: Сургут, population: 396443 }
+  - { id: 50, name: Брянск, population: 379152 }
+  - { id: 51, name: Иваново, population: 361644 }
+  - { id: 52, name: Якутск, population: 355443 }
+  - { id: 53, name: Владимир, population: 349951 }
+  - { id: 54, name: Симферополь, population: 340540 }
+  - { id: 55, name: Белгород, population: 339978 }
+  - { id: 56, name: Нижний Тагил, population: 338966 }
+  - { id: 57, name: Калуга, population: 337058 }
+  - { id: 58, name: Чита, population: 334427 }
+  - { id: 59, name: Грозный, population: 328533 }
+  - { id: 60, name: Волжский, population: 321479 }
+  - { id: 61, name: Смоленск, population: 316570 }
+  - { id: 62, name: Подольск, population: 314934 }
+  - { id: 63, name: Саранск, population: 314871 }
+  - { id: 64, name: Вологда, population: 313944 }
+  - { id: 65, name: Курган, population: 310911 }
+  - { id: 66, name: Череповец, population: 305185 }
+  - { id: 67, name: Орёл, population: 303169 }
