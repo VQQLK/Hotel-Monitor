@@ -20,3 +20,15 @@
 - Спеки скачаны: 26356=PDF «Технологическая документация к API Маркетплейсов v1.2» (1454159 б);
   26549=DOCX «Инструкция к API_октябрь_2025» (322964 б).
 - ownerName/Inn из реестра = заявитель классификации (возможно оператор/арендатор); сверять через ЕГРЮЛ.
+
+## 2026-12-29 — Блок E: структура SPA и эндпоинты карточки
+- DNS: trsm-fsa.fsa.gov.ru -> NXDOMAIN (внутренний хост), доступ через прокси tourism.fsa.gov.ru.
+- Интерцептор url:xt.apiRoot+t.url подтверждает префикс /api/v1 для URL без версии.
+- 127 lazy-чанков Angular; resorts-маршруты в chunk-HTSE5NT4.js (222 КБ).
+- Query-параметры: page, limit (lowercase); фильтры regionIdList, hotelTypeIdList.
+- Константа списка: Pt='/resorts/hotels/showcase' (публично).
+- Группы средств размещения (hotelType): HOTEL:1, SKI_SLOPE:2, BEACH:3, ACCREDITED_ORGANIZATION:4, ROIV:7, MUNICIPAL:8, FCA:9.
+- Подтипы (из списка C2): id=50 "Гостевой дом", id=100 "Гостиница" — справочник уточнить.
+- Карточка: /resorts/hotels/{id}/main, /drawer, /room; /resorts/common/{id}/contacts, /services, additional-info, classification/all, ghAdditionalInfo, sanatoriumDrawer.
+- /resorts/hotels/{id}/room в C2 вернул 404 — вероятно, номерной фонд в /drawer.
+- E4: страница /documents/26356 и /documents/26549 = HTML-шаблон Битрикс, текст документа в скачанном PDF/DOCX (G3).
