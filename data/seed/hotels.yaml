@@ -1,11 +1,36 @@
-# ПРОМЕЖУТОЧНАЯ ВЕРСИЯ — верификация продолжается
-# Записана в середине работы по запросу куратора. Будет перезаписана полной версией.
 meta:
   compiled_at: "2026-12-29"
-  note: "ПРОМЕЖУТОЧНЫЙ seed (верификация в процессе): кураторский набор крупнейших гостиниц России (фонд >= 350 номеров), не выгрузка Единого реестра классификации. Числа сверяются по Википедии + официальным сайтам + СМИ; в этой версии часть записей reported (1 источник), часть verified."
+  note: >-
+    Кураторский seed 33 крупнейших гостиниц России по номерному фонду (порог >= 350 номеров),
+    по состоянию на 2024-2026 гг. Это НЕ выгрузка Единого реестра классификации: набор собран и
+    верифицирован вручную по открытым источникам (Википедия, официальные сайты отелей/сетей/владельцев,
+    отраслевые СМИ: interfax.ru, cre.ru/nikoliers, frontdesk.ru, hotelawards.ru, travelline.ru,
+    buyingbusinesstravel.com.ru/OneTwoTrip, 101hotels.com, ostrovok.ru, tophotels.ru, multitour.ru).
+    Каждый отель имеет >=1 проверенный открывающийся URL; verified = 2+ независимых источника сходятся,
+    reported = 1 источник. Заменяется/дополняется данными Единого реестра классификации при доступности.
+  exclusions: >-
+    Не включены (для прозрачности): (1) проект «Алеан Саки» / Alean Resort Suites (Саки, Крым; сайт
+    alean-saki.ru заявляет 1957 номеров, но это продажа апартаментов «на этапе строительства», ввод
+    как гостиницы не подтверждён — заявки Nikoliers на ввод 2025 г.); (2) отель «Метрополь» Москва —
+    по официальному свидетельству классификации от 17.02.2024 фонд 264 номера (<350; каталоги
+    упоминают 363-388); (3) отель-замок «Богатырь» Сочи — 295-297 номеров (Mantera); (4) Геленджик,
+    Севастополь, Евпатория и др. курортные города — не найдено действующих отелей с подтверждённым
+    фондом >= 350 номеров (крупнейший Севастополя «Аквамарин» ~296); (5) сети Marriott/IHG/Hilton,
+    ушедшие из РФ, и их фонды 300-500 не проверялись, т.к. бренды выведены. «Александровский сад»
+    включён, но это апарт-квартал «Бархатных сезонов», не фигурирующий на официальном сайте
+    бронирования — часть фонда может быть выведена из классического отельного фонда.
+  discrepancies: >-
+    Главные расхождения источников: Гамма Измайлово 820 (оф. сайт по данным Википедии) vs 1021
+    (OneTwoTrip 2018); Дельта Измайлово 1229 (оф. сайт) vs 1233 (OneTwoTrip 2018) vs 975 (ostrovok.ru —
+    возможна путаница с корпусом «Бета»); Екатерининский квартал 1232 (Википедия/оф. сайт) vs 1416
+    (OneTwoTrip 2018); Ялта-Интурист 1424 (Википедия: 1174+250) vs 1394 (101hotels); Прибалтийская 1184
+    (Википедия) vs 1181 (OneTwoTrip 2018); Жемчужина 887 (каталог multitour) vs «более 800» (офиц. сайт);
+    Radisson Collection Москва 500 (офиц. сайт) vs 505+38 апартаментов (Википедия) vs 501 (radissonhotels.com);
+    Radisson Collection Paradise Сочи 506-514 по разным каталогам (принято 508).
+
 hotels:
   - name: "Город-отель «Бархатные сезоны» — «Русский дом» (Спортивный + Семейный кварталы)"
-    city: "Сочи (пгт Сириус)"
+    city: "Сочи (пгт Сириус, Имеретинская низменность)"
     region: "Краснодарский край"
     rooms: 3456
     category: "3★"
@@ -13,9 +38,59 @@ hotels:
     operator: "Город-отель «Бархатные сезоны»"
     status: "verified"
     sources:
-      - { url: "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира", date: "2026-12-29", note: "список крупнейших гостиниц: «Русский дом» — 3456 номеров" }
-      - { url: "https://bh-s.ru", date: "2026-12-29", note: "официальный сайт город-отеля: всего 4688 номеров; кварталы Екатерининский, Спортивный, Семейный" }
-      - { url: "https://b-h-s.ru", date: "2026-12-29", note: "сайт бронирования: 4688 номеров, пгт Сириус" }
+      - { url: "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира", date: "2026-12-29", note: "«Русский дом — Спортивный квартал» (12 зданий) + «Русский дом — Семейный квартал» (6 зданий) — 3456 номеров" }
+      - { url: "https://bh-s.ru", date: "2026-12-29", note: "официальный сайт город-отеля: всего 4688 номеров (Екатерининский 1232 + Русский дом 3456)" }
+      - { url: "https://b-h-s.ru", date: "2026-12-29", note: "сайт бронирования: 4688 номеров, кварталы Екатерининский/Спортивный/Семейный" }
+      - { url: "https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi", date: "2026-12-29", note: "рейтинг OneTwoTrip: самый большой отель России, 3,4 тыс. номеров" }
+  - name: "Город-отель «Бархатные сезоны» — «Александровский сад» (апарт-квартал)"
+    city: "Сочи (пгт Сириус)"
+    region: "Краснодарский край"
+    rooms: 2908
+    category: "3★"
+    type: "Отель"
+    operator: "Город-отель «Бархатные сезоны»"
+    status: "reported"
+    sources:
+      - { url: "https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi", date: "2026-12-29", note: "рейтинг OneTwoTrip 2018: 2,9 тыс. номеров" }
+      - { url: "https://travel.ru/hotel/russia/adler_sochi/apartamenty_aleksandrovskii_sad", date: "2026-12-29", note: "апартаменты «Александровский сад» 3*, Сочи/Адлер" }
+      - { url: "https://aleksandrovskij-sad.ru", date: "2026-12-29", note: "сайт квартала: «самый большой из четырёх кварталов» город-отеля" }
+    # note: апарт-квартал; на официальном сайте бронирования bh-s.ru не фигурирует — часть фонда может быть выведена из классического отельного фонда
+  - name: "Гостинично-оздоровительный комплекс «Сочи Парк Отель»"
+    city: "Сочи (пгт Сириус, Имеретинская низменность)"
+    region: "Краснодарский край"
+    rooms: 2880
+    category: "3★"
+    type: "Гостиница"
+    operator: "Mantera Group"
+    status: "verified"
+    sources:
+      - { url: "https://sochiparkhotel.ru/about", date: "2026-12-29", note: "официальный сайт: 12 корпусов по 8 этажей, номерной фонд 2880 номеров, категория 3*" }
+      - { url: "https://mantera.ru/active/hotels/sochi-park-hotel/", date: "2026-12-29", note: "страница владельца Mantera Group: 2880 номеров, 12 корпусов" }
+      - { url: "https://sochi-park-otel.ru", date: "2026-12-29", note: "сайт: 2 880 номеров, 12 восьмиэтажных корпусов" }
+  - name: "Гостиница «Космос» (Cosmos Москва ВДНХ)"
+    city: "Москва"
+    region: "Москва"
+    rooms: 1777
+    category: null
+    type: "Гостиница"
+    operator: "Cosmos Hotel Group"
+    status: "verified"
+    sources:
+      - { url: "https://ru.wikipedia.org/wiki/Космос_(гостиница,_Москва)", date: "2026-12-29", note: "1777 номеров (1383 стандартных, 332 повышенной комфортности, 45 люкс/полулюкс, 6 апартаментов, 5 люкс-гранд)" }
+      - { url: "https://yandex.ru/maps/org/cosmos_moskva_vdnkh_otel/1376154547", date: "2026-12-29", note: "Яндекс Карты: номеров 1777" }
+    # note: офиц. сайт hotelcosmos.ru также заявляет 1777 номеров, но из песочницы не открывается (таймаут) — в sources не включён
+  - name: "Курортный комплекс «Marins Ялта-Интурист»"
+    city: "Ялта"
+    region: "Республика Крым"
+    rooms: 1424
+    category: "4★"
+    type: "Гостиница"
+    operator: "Marins Hotels"
+    status: "reported"
+    sources:
+      - { url: "https://ru.wikipedia.org/wiki/Ялта-Интурист", date: "2026-12-29", note: "основной корпус 1174 номера + 250 номеров в эко-корпусах Green Park (2016)" }
+      - { url: "https://101hotels.com/main/cities/yalta/yalta_inturist.html", date: "2026-12-29", note: "101hotels: номерной фонд 1394 номера (капремонт 2017) — расхождение -30 номеров" }
+      - { url: "https://marinshotels.ru/yalta/", date: "2026-12-29", note: "официальная страница Marins Ялта-Интурист (число номеров не публикуется)" }
   - name: "Город-отель «Бархатные сезоны» — «Екатерининский квартал»"
     city: "Сочи (пгт Сириус)"
     region: "Краснодарский край"
@@ -26,20 +101,8 @@ hotels:
     status: "verified"
     sources:
       - { url: "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира", date: "2026-12-29", note: "Екатерининский квартал (16 зданий) — 1232 номера" }
-      - { url: "https://bh-s.ru", date: "2026-12-29", note: "официальный сайт; итог 4688 = 3456 + 1232 сходится" }
-    # note: рейтинг OneTwoTrip 2018 давал 1416 номеров — расхождение; принят актуальный (wiki/официальный сайт)
-  - name: "Гостиница «Космос» (Cosmos Москва ВДНХ)"
-    city: "Москва"
-    region: "Москва"
-    rooms: 1777
-    category: null
-    type: "Гостиница"
-    operator: "Cosmos Hotel Group"
-    status: "verified"
-    sources:
-      - { url: "https://ru.wikipedia.org/wiki/Космос_(гостиница,_Москва)", date: "2026-12-29", note: "1777 номеров (1383 стандартных, 332 повышенной комфортности, 45 люкс, 6 апартаментов, 5 люкс-гранд)" }
-      - { url: "https://www.hotelcosmos.ru", date: "2026-12-29", note: "официальный сайт: 1777 номеров (проверено поисковым сниппетом; прямой curl из песочницы не проходит)" }
-      - { url: "https://yandex.ru/maps/org/cosmos_moskva_vdnkh_otel/1376154547", date: "2026-12-29", note: "Яндекс Карты: номеров 1777" }
+      - { url: "https://bh-s.ru", date: "2026-12-29", note: "официальный сайт; итог комплекса 4688 = 1232 + 3456 сходится" }
+    # note: рейтинг OneTwoTrip 2018 давал 1416 — расхождение; принят актуальный 1232
   - name: "Гостиница «Дельта» (Измайлово)"
     city: "Москва"
     region: "Москва"
@@ -49,9 +112,111 @@ hotels:
     operator: "Измайлово Гамма-Дельта"
     status: "reported"
     sources:
-      - { url: "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира", date: "2026-12-29", note: "«Дельта» — 1229 номера (со ссылкой на официальный сайт izmailovo.ru, 2019)" }
-      - { url: "https://www.izmailovo.ru", date: "2026-12-29", note: "официальный сайт Гамма-Дельта (JS-страница, число номеров извлечь не удалось)" }
-    # note: рейтинг OneTwoTrip 2018 давал 1233; принято 1229
+      - { url: "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира", date: "2026-12-29", note: "«Дельта» — 1229 номера (со ссылкой на официальный сайт izmailovo.ru)" }
+      - { url: "https://www.izmailovo.ru", date: "2026-12-29", note: "официальный сайт «Измайлово Гамма-Дельта» (JS-страница, число номеров извлечь не удалось)" }
+      - { url: "https://ostrovok.ru/hotel/russia/moscow/mid7402133/otel_izmailovo_delta", date: "2026-12-29", note: "ostrovok.ru указывает 975 номеров — расхождение, возможна путаница с корпусом «Бета»" }
+    # note: OneTwoTrip 2018 давал 1233; принят 1229 (по данным оф. сайта)
+  - name: "Отель «Cosmos Saint-Petersburg Прибалтийская» (бывш. Park Inn by Radisson)"
+    city: "Санкт-Петербург"
+    region: "Санкт-Петербург"
+    rooms: 1184
+    category: "4★"
+    type: "Отель"
+    operator: "Cosmos Hotel Group"
+    status: "reported"
+    sources:
+      - { url: "https://ru.wikipedia.org/wiki/Прибалтийская_(гостиница)", date: "2026-12-29", note: "1184 номера; с 2023 принадлежит Cosmos Hotel Group (выкуплена у Wenaas Hotel Russia AS)" }
+    # note: OneTwoTrip 2018 давал 1181 (Park Inn by Radisson Прибалтийская)
+  - name: "Гостиница «Салют»"
+    city: "Москва"
+    region: "Москва"
+    rooms: 1091
+    category: "4★"
+    type: "Гостиница"
+    operator: null
+    status: "verified"
+    sources:
+      - { url: "https://hotelawards.ru/hotels/otel-salyut", date: "2026-12-29", note: "1091 номер различной категории" }
+      - { url: "https://www.travelline.ru/blog/kak-upravlyat-prodazhami-otelya-v-1-000-nomerov-keys-gostinitsy-salyut", date: "2026-12-29", note: "кейс Travelline: номерной фонд — 1 091 номер («Комфорт», «Делюкс», «Фэмили»)" }
+      - { url: "https://hotelsalut.ru/about", date: "2026-12-29", note: "официальный сайт: 380 новых номеров и апартаментов после реконструкции — работает часть фонда" }
+  - name: "Оздоровительный комплекс «Дагомыс»"
+    city: "Сочи (пос. Дагомыс, Лазаревский район)"
+    region: "Краснодарский край"
+    rooms: 1003
+    category: "4★"
+    type: "Гостиница"
+    operator: "ФГАУ «Дагомыс» (Управление делами Президента РФ)"
+    status: "verified"
+    sources:
+      - { url: "https://www.dagomys.ru/hotel", date: "2026-12-29", note: "официальный сайт ФГАУ: основной корпус «Дагомыс» 4* — 1003 номера; VIP-корпус «Меркурий» 5* — 12 номеров" }
+      - { url: "https://hotelawards.ru/hotels/ozdorowitelnyy-kompleks-dagomys", date: "2026-12-29", note: "1003 номера 4* + 12 номеров 5*" }
+  - name: "Отель «Вега» (Измайлово)"
+    city: "Москва"
+    region: "Москва"
+    rooms: 997
+    category: null
+    type: "Гостиница"
+    operator: "ТГК «Измайлово»"
+    status: "reported"
+    sources:
+      - { url: "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира", date: "2026-12-29", note: "«Вега» — 997 номеров (со ссылкой на izmailovo-hotels.ru, 2019)" }
+  - name: "Гостиница «Альфа» (Измайлово)"
+    city: "Москва"
+    region: "Москва"
+    rooms: 985
+    category: "4★"
+    type: "Гостиница"
+    operator: "ТГК «Измайлово»"
+    status: "verified"
+    sources:
+      - { url: "https://ostrovok.ru/hotel/russia/moscow/mid7467385/izmailovo_alpha_hotel", date: "2026-12-29", note: "985 номеров, 30 этажей, реновация 2025" }
+      - { url: "https://tophotels.ru/hotel/al22017", date: "2026-12-29", note: "985 номеров, конгресс-центр 4*" }
+      - { url: "https://alfa-hotel.ru", date: "2026-12-29", note: "официальный сайт гостиницы «Альфа» Измайлово" }
+  - name: "Гостиница «Бета» (Измайлово)"
+    city: "Москва"
+    region: "Москва"
+    rooms: 975
+    category: null
+    type: "Гостиница"
+    operator: "ТГК «Измайлово»"
+    status: "reported"
+    sources:
+      - { url: "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира", date: "2026-12-29", note: "«Бета» — 975 номеров (со ссылкой на hotelbeta.ru)" }
+      - { url: "https://www.hotelbeta.ru", date: "2026-12-29", note: "официальный сайт гостиницы «Бета» (число номеров на JS-страницах)" }
+  - name: "Гранд Отель «Жемчужина»"
+    city: "Сочи"
+    region: "Краснодарский край"
+    rooms: 887
+    category: "4★"
+    type: "Гостиница"
+    operator: null
+    status: "reported"
+    sources:
+      - { url: "https://www.multitour.ru/hotel/krasnodar/sochi/zhemchuzhina", date: "2026-12-29", note: "каталог: общее количество номеров 887 (реконструкция 2013)" }
+      - { url: "https://www.zhem.ru", date: "2026-12-29", note: "официальный сайт: 4*, «номерной фонд более 800 разнообразных номеров»" }
+    # note: расхождение 887 (каталог) vs «более 800» (официальный сайт); часть фонда планово в ремонте
+  - name: "Отель «Москва» (Санкт-Петербург)"
+    city: "Санкт-Петербург"
+    region: "Санкт-Петербург"
+    rooms: 843
+    category: "4★"
+    type: "Гостиница"
+    operator: null
+    status: "reported"
+    sources:
+      - { url: "https://www.hotel-moscow.ru/about/", date: "2026-12-29", note: "официальный сайт: номерной фонд 843 номера (категории от стандарта до апартаментов)" }
+  - name: "Отель «Cosmos Санкт-Петербург Пулковская» (Radisson Individuals)"
+    city: "Санкт-Петербург"
+    region: "Санкт-Петербург"
+    rooms: 842
+    category: "4★"
+    type: "Отель"
+    operator: "Cosmos Hotel Group"
+    status: "verified"
+    sources:
+      - { url: "https://ostrovok.ru/hotel/russia/st._petersburg/mid7597156/park_inn_pulkovskaia", date: "2026-12-29", note: "842 номера: стандарт 799, люкс 27, джуниор сюит 16" }
+      - { url: "https://www.park-inn-pulkovskaya.ru/price", date: "2026-12-29", note: "официальный сайт: «Номерной фонд отеля включает 842 номера»" }
+      - { url: "https://www.tarispb.ru/widget_groups/orggroupsgethotel.php?hid=545", date: "2026-12-29", note: "842 полностью реновированных номера" }
   - name: "Гостиница «Гамма» (Измайлово)"
     city: "Москва"
     region: "Москва"
@@ -61,51 +226,9 @@ hotels:
     operator: "Измайлово Гамма-Дельта"
     status: "reported"
     sources:
-      - { url: "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира", date: "2026-12-29", note: "«Гамма» — 820 номеров (со ссылкой на официальный сайт izmailovo.ru, 2019)" }
-      - { url: "https://www.izmailovo.ru", date: "2026-12-29", note: "официальный сайт Гамма-Дельта (JS-страница, число номеров извлечь не удалось)" }
-    # note: рейтинг OneTwoTrip 2018 давал 1021 — существенное расхождение; принят 820 (wiki по данным оф.сайта)
-  - name: "Отель «Вега» (Измайлово)"
-    city: "Москва"
-    region: "Москва"
-    rooms: 997
-    category: "3★"
-    type: "Гостиница"
-    operator: "ТГК «Измайлово»"
-    status: "reported"
-    sources:
-      - { url: "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира", date: "2026-12-29", note: "«Вега» — 997 номеров (со ссылкой на izmailovo-hotels.ru)" }
-  - name: "Гостиница «Бета» (Измайлово)"
-    city: "Москва"
-    region: "Москва"
-    rooms: 975
-    category: "3★"
-    type: "Гостиница"
-    operator: "ТГК «Измайлово»"
-    status: "reported"
-    sources:
-      - { url: "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира", date: "2026-12-29", note: "«Бета» — 975 номеров (со ссылкой на hotelbeta.ru)" }
-      - { url: "https://www.hotelbeta.ru", date: "2026-12-29", note: "официальный сайт Беты работает (число номеров на JS-страницах)" }
-  - name: "Отель «Cosmos Saint-Petersburg Прибалтийская» (бывш. Park Inn by Radisson)"
-    city: "Санкт-Петербург"
-    region: "Санкт-Петербург"
-    rooms: 1184
-    category: "4★"
-    type: "Гостиница"
-    operator: "Cosmos Hotel Group"
-    status: "reported"
-    sources:
-      - { url: "https://ru.wikipedia.org/wiki/Прибалтийская_(гостиница)", date: "2026-12-29", note: "1184 номера; с 2023 принадлежит/управляется Cosmos Hotel Group (выкуплена у Wenaas Hotel Russia)" }
-  - name: "Курортный комплекс «Marins Ялта-Интурист»"
-    city: "Ялта"
-    region: "Республика Крым"
-    rooms: 1424
-    category: "4★"
-    type: "Гостиница"
-    operator: "Marins Hotels"
-    status: "reported"
-    sources:
-      - { url: "https://ru.wikipedia.org/wiki/Ялта-Интурист", date: "2026-12-29", note: "основной корпус 1174 номера + 250 номеров в эко-корпусах Green Park" }
-      - { url: "https://marinshotels.ru/yalta/", date: "2026-12-29", note: "официальная страница Marins Ялта-Интурист (число номеров не указано в тексте)" }
+      - { url: "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира", date: "2026-12-29", note: "«Гамма» — 820 номеров (со ссылкой на официальный сайт izmailovo.ru)" }
+      - { url: "https://www.izmailovo.ru", date: "2026-12-29", note: "официальный сайт «Гамма» 3☆ и «Дельта» 4☆" }
+    # note: OneTwoTrip 2018 давал 1021 — существенное расхождение; принят 820 (данные оф. сайта в Википедии)
   - name: "Гостиница «Санкт-Петербург»"
     city: "Санкт-Петербург"
     region: "Санкт-Петербург"
@@ -113,9 +236,142 @@ hotels:
     category: "4★"
     type: "Гостиница"
     operator: null
-    status: "reported"
+    status: "verified"
     sources:
       - { url: "https://ru.wikipedia.org/wiki/Санкт-Петербург_(гостиница,_Санкт-Петербург)", date: "2026-12-29", note: "в отеле 554 номера" }
+      - { url: "https://hotel-spb.ru", date: "2026-12-29", note: "официальный сайт: 554 современных номера" }
+  - name: "Radisson Collection Hotel Moscow (гостиница «Украина»)"
+    city: "Москва"
+    region: "Москва"
+    rooms: 500
+    category: "5★"
+    type: "Гостиница"
+    operator: "Radisson Hotel Group"
+    status: "reported"
+    sources:
+      - { url: "https://www.ukraina-hotel.ru", date: "2026-12-29", note: "официальный сайт: 500 номеров, 12 категорий номеров и люксов" }
+      - { url: "https://ru.wikipedia.org/wiki/Украина_(гостиница,_Москва)", date: "2026-12-29", note: "номерной фонд сократился до 505 традиционных номеров и 38 апартаментов" }
+    # note: radissonhotels.com указывает 501; принят 500 по официальному сайту
+  - name: "AZIMUT Сити Отель Олимпик Москва"
+    city: "Москва"
+    region: "Москва"
+    rooms: 496
+    category: "4★"
+    type: "Отель"
+    operator: "AZIMUT Hotels"
+    status: "verified"
+    sources:
+      - { url: "https://azimuthotels.com/ru/moscow/azimut-hotel-olympic", date: "2026-12-29", note: "официальный сайт: 496 номеров, 16 конференц-залов" }
+      - { url: "https://ru.wikipedia.org/wiki/Azimut_Hotels", date: "2026-12-29", note: "отель перешёл от Marriott (Renaissance Отель Олимпик, 496 номеров) в 2013" }
+  - name: "Апарт-отель Cosmos Stay Le Rond Sochi"
+    city: "Сочи (пос. Дагомыс)"
+    region: "Краснодарский край"
+    rooms: 458
+    category: "4★"
+    type: "Отель"
+    operator: "Cosmos Hotel Group"
+    status: "reported"
+    sources:
+      - { url: "https://www.frontdesk.ru/news/cosmos-hotel-group-uvelichit-nomernoy-fond-na-poberezhe-chernogo-morya", date: "2026-12-29", note: "апарт-отель 4*: 458 дизайнерских апартаментов; открыт Cosmos Hotel Group в пос. Дагомыс" }
+    # note: апарт-отель (номера под управлением отеля, часть лотов в собственности)
+  - name: "Marins Нижний Новгород (Маринс Парк Отель Нижний Новгород)"
+    city: "Нижний Новгород"
+    region: "Нижегородская область"
+    rooms: 452
+    category: "4★"
+    type: "Гостиница"
+    operator: "Marins Hotels"
+    status: "reported"
+    sources:
+      - { url: "https://101hotels.com/main/cities/nizhniy_novgorod/marins_park_hotel.html", date: "2026-12-29", note: "номерной фонд: 452 номера (капремонт 2016)" }
+      - { url: "https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi", date: "2026-12-29", note: "рейтинг OneTwoTrip 2018: 451 номер" }
+      - { url: "https://marinshotels.ru", date: "2026-12-29", note: "официальный сайт сети Marins Hotels" }
+    # note: источники дают 451-453 номера
+  - name: "Marine Garden Sochi Hotels & SPA"
+    city: "Сочи"
+    region: "Краснодарский край"
+    rooms: 426
+    category: "5★"
+    type: "Отель"
+    operator: null
+    status: "reported"
+    sources:
+      - { url: "https://cre.ru/analytics/98952", date: "2026-12-29", note: "обзор Nikoliers: открыт в I полугодии 2025, 426 номеров" }
+  - name: "Marins Парк Отель Новосибирск"
+    city: "Новосибирск"
+    region: "Новосибирская область"
+    rooms: 417
+    category: "4★"
+    type: "Гостиница"
+    operator: "Marins Hotels"
+    status: "reported"
+    sources:
+      - { url: "https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi", date: "2026-12-29", note: "рейтинг OneTwoTrip 2018: 417 номеров" }
+      - { url: "https://marinshotels.ru", date: "2026-12-29", note: "официальный сайт сети (Marins Новосибирск 4*)" }
+  - name: "Гранд Отель Поляна (курорт «Газпром», Красная Поляна)"
+    city: "Сочи (с. Эсто-Садок, Красная Поляна)"
+    region: "Краснодарский край"
+    rooms: 413
+    category: "5★"
+    type: "Гостиница"
+    operator: null
+    status: "verified"
+    sources:
+      - { url: "https://polyana-grand.ru/rooms", date: "2026-12-29", note: "3 корпуса: Делюкс 370 + Студия 4 + Люкс 21 + Панорамный Люкс 2 + Студио 2 + Семейный Люкс 14 = 413 номеров + 16 вилл" }
+      - { url: "https://agency.pegast.ru/hotel/71103349/news", date: "2026-12-29", note: "Пегас Туристик: 413 номеров, флагманский комплекс курорта «Газпром» 5*" }
+    # note: официальная страница бронирования grand-hotel-polyana.ru также работает; владелец — курорт «Газпром»
+  - name: "Санаторий «Янтарный берег»"
+    city: "Светлогорск"
+    region: "Калининградская область"
+    rooms: 405
+    category: null
+    type: "Санаторий"
+    operator: null
+    status: "reported"
+    sources:
+      - { url: "https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi", date: "2026-12-29", note: "рейтинг OneTwoTrip 2018 (крупнейший отель Калининградского побережья): 405 номеров" }
+  - name: "Alean Family Resort & SPA Doville"
+    city: "Анапа"
+    region: "Краснодарский край"
+    rooms: 404
+    category: "5★"
+    type: "Отель"
+    operator: "Alean Collection"
+    status: "reported"
+    sources:
+      - { url: "https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi", date: "2026-12-29", note: "рейтинг OneTwoTrip 2018: 404 номера" }
+      - { url: "https://dovilleresort.ru", date: "2026-12-29", note: "официальный сайт Alean Family Doville 5* (Анапа)" }
+  - name: "Отель-санаторий «Зеленая роща»"
+    city: "Уфа"
+    region: "Республика Башкортостан"
+    rooms: 404
+    category: null
+    type: "Санаторий"
+    operator: null
+    status: "reported"
+    sources:
+      - { url: "https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi", date: "2026-12-29", note: "рейтинг OneTwoTrip 2018: 404 номера" }
+  - name: "Fioleto Ultra All Inclusive & SPA Anapa Miracleon"
+    city: "Анапа"
+    region: "Краснодарский край"
+    rooms: 400
+    category: "4★"
+    type: "Отель"
+    operator: null
+    status: "reported"
+    sources:
+      - { url: "https://cre.ru/analytics/98952", date: "2026-12-29", note: "обзор Nikoliers: открыт в I полугодии 2025, 400 номеров" }
+  - name: "Mantera Supreme Seaside"
+    city: "Сочи (пгт Сириус)"
+    region: "Краснодарский край"
+    rooms: 400
+    category: null
+    type: "Отель"
+    operator: "Mantera Group"
+    status: "reported"
+    sources:
+      - { url: "https://mantera.ru/active/hotels/mantera-supreme-seaside/", date: "2026-12-29", note: "страница владельца Mantera Group: 400 номеров, 11 ресторанов и баров, 11 бассейнов" }
+      - { url: "https://manterasupreme.ru", date: "2026-12-29", note: "сайт отеля (по данным страницы владельца)" }
   - name: "Курорт Mriya Resort & SPA"
     city: "Ялта (пос. Оползневое)"
     region: "Республика Крым"
@@ -125,4 +381,28 @@ hotels:
     operator: null
     status: "reported"
     sources:
-      - { url: "https://mriyaresort.com", date: "2026-12-29", note: "официальный сайт: 399 номеров, 37 вилл" }
+      - { url: "https://mriyaresort.com", date: "2026-12-29", note: "официальный сайт: 399 номеров, 37 вилл; пятизвёздочный курорт" }
+    # note: в разных каталогах фигурируют 383-422 номера
+  - name: "Sunmarinn Resort All Inclusive"
+    city: "Анапа"
+    region: "Краснодарский край"
+    rooms: 397
+    category: null
+    type: "Отель"
+    operator: null
+    status: "reported"
+    sources:
+      - { url: "https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi", date: "2026-12-29", note: "рейтинг OneTwoTrip 2018: 397 номеров" }
+      - { url: "https://sunmarinn.ru", date: "2026-12-29", note: "официальный сайт отеля (Анапа, ул. Красноармейская, 10)" }
+  - name: "Alean Family Resort & SPA Riviera"
+    city: "Анапа"
+    region: "Краснодарский край"
+    rooms: 394
+    category: "4★"
+    type: "Отель"
+    operator: "Alean Collection"
+    status: "reported"
+    sources:
+      - { url: "https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi", date: "2026-12-29", note: "рейтинг OneTwoTrip 2018: 394 номера" }
+      - { url: "https://www.alean.ru/hotels/rossiya/krasnodarskiy_kray/anapskiy_rayon/anapa/alean_family_resort_spa_riviera/", date: "2026-12-29", note: "страница отеля у туроператора «Алеан»" }
+    # note: в Анапе строится значительно больший «Alean Resort Suites Riviera» (~921 номер) — при вводе обновить seed

@@ -1,23 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="178" viewBox="0 0 760 178">
-<rect width="760" height="178" rx="12" fill="#0d1117"/>
-<text x="14" y="22" font-family="sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Номерной фонд по городам (топ-5)</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="412" viewBox="0 0 760 412">
+<rect width="760" height="412" rx="12" fill="#0d1117"/>
+<text x="14" y="22" font-family="sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Номерной фонд по городам (топ-14)</text>
   <text x="10" y="49" font-family="sans-serif" font-size="12" fill="#e6edf3">Москва</text>
   <rect x="150" y="38" width="380" height="15" rx="4" fill="#1f6feb"/>
-  <text x="540" y="49" font-family="sans-serif" font-size="11.5" fill="#8b949e">5 798 номеров · 5 отел. · медиана 1 160</text>
+  <text x="540" y="49" font-family="sans-serif" font-size="11.5" fill="#8b949e">8 870 номеров · 9 отел. · медиана 986</text>
 
-  <text x="10" y="75" font-family="sans-serif" font-size="12" fill="#e6edf3">Сочи (пгт Сириус)</text>
-  <rect x="150" y="64" width="307" height="15" rx="4" fill="#1f6feb"/>
-  <text x="467" y="75" font-family="sans-serif" font-size="11.5" fill="#8b949e">4 688 номеров · 2 отел. · медиана 2 344</text>
+  <text x="10" y="75" font-family="sans-serif" font-size="12" fill="#e6edf3">Сочи (пгт Сириус, Имеретинская низменность)</text>
+  <rect x="150" y="64" width="271" height="15" rx="4" fill="#1f6feb"/>
+  <text x="431" y="75" font-family="sans-serif" font-size="11.5" fill="#8b949e">6 336 номеров · 2 отел. · медиана 3 168</text>
 
-  <text x="10" y="101" font-family="sans-serif" font-size="12" fill="#e6edf3">Санкт-Петербург</text>
-  <rect x="150" y="90" width="114" height="15" rx="4" fill="#1f6feb"/>
-  <text x="274" y="101" font-family="sans-serif" font-size="11.5" fill="#8b949e">1 738 номеров · 2 отел. · медиана 869</text>
+  <text x="10" y="101" font-family="sans-serif" font-size="12" fill="#e6edf3">Сочи (пгт Сириус)</text>
+  <rect x="150" y="90" width="194" height="15" rx="4" fill="#1f6feb"/>
+  <text x="354" y="101" font-family="sans-serif" font-size="11.5" fill="#8b949e">4 540 номеров · 3 отел. · медиана 1 513</text>
 
-  <text x="10" y="127" font-family="sans-serif" font-size="12" fill="#e6edf3">Ялта</text>
-  <rect x="150" y="116" width="93" height="15" rx="4" fill="#1f6feb"/>
-  <text x="253" y="127" font-family="sans-serif" font-size="11.5" fill="#8b949e">1 424 номеров · 1 отел. · медиана 1 424</text>
+  <text x="10" y="127" font-family="sans-serif" font-size="12" fill="#e6edf3">Санкт-Петербург</text>
+  <rect x="150" y="116" width="147" height="15" rx="4" fill="#1f6feb"/>
+  <text x="307" y="127" font-family="sans-serif" font-size="11.5" fill="#8b949e">3 423 номеров · 4 отел. · медиана 856</text>
 
-  <text x="10" y="153" font-family="sans-serif" font-size="12" fill="#e6edf3">Ялта (пос. Оползневое)</text>
-  <rect x="150" y="142" width="26" height="15" rx="4" fill="#1f6feb"/>
-  <text x="186" y="153" font-family="sans-serif" font-size="11.5" fill="#8b949e">399 номеров · 1 отел. · медиана 399</text>
+  <text x="10" y="153" font-family="sans-serif" font-size="12" fill="#e6edf3">Анапа</text>
+  <rect x="150" y="142" width="68" height="15" rx="4" fill="#1f6feb"/>
+  <text x="228" y="153" font-family="sans-serif" font-size="11.5" fill="#8b949e">1 595 номеров · 4 отел. · медиана 399</text>
+
+  <text x="10" y="179" font-family="sans-serif" font-size="12" fill="#e6edf3">Ялта</text>
+  <rect x="150" y="168" width="61" height="15" rx="4" fill="#1f6feb"/>
+  <text x="221" y="179" font-family="sans-serif" font-size="11.5" fill="#8b949e">1 424 номеров · 1 отел. · медиана 1 424</text>
+
+  <text x="10" y="205" font-family="sans-serif" font-size="12" fill="#e6edf3">Сочи</text>
+  <rect x="150" y="194" width="56" height="15" rx="4" fill="#1f6feb"/>
+  <text x="216" y="205" font-family="sans-serif" font-size="11.5" fill="#8b949e">1 313 номеров · 2 отел. · медиана 657</text>
+
+  <text x="10" y="231" font-family="sans-serif" font-size="12" fill="#e6edf3">Сочи (пос. Дагомыс, Лазаревский район)</text>
+  <rect x="150" y="220" width="43" height="15" rx="4" fill="#1f6feb"/>
+  <text x="203" y="231" font-family="sans-serif" font-size="11.5" fill="#8b949e">1 003 номеров · 1 отел. · медиана 1 003</text>
+
+  <text x="10" y="257" font-family="sans-serif" font-size="12" fill="#e6edf3">Сочи (пос. Дагомыс)</text>
+  <rect x="150" y="246" width="20" height="15" rx="4" fill="#1f6feb"/>
+  <text x="180" y="257" font-family="sans-serif" font-size="11.5" fill="#8b949e">458 номеров · 1 отел. · медиана 458</text>
+
+  <text x="10" y="283" font-family="sans-serif" font-size="12" fill="#e6edf3">Нижний Новгород</text>
+  <rect x="150" y="272" width="19" height="15" rx="4" fill="#1f6feb"/>
+  <text x="179" y="283" font-family="sans-serif" font-size="11.5" fill="#8b949e">452 номеров · 1 отел. · медиана 452</text>
+
+  <text x="10" y="309" font-family="sans-serif" font-size="12" fill="#e6edf3">Новосибирск</text>
+  <rect x="150" y="298" width="18" height="15" rx="4" fill="#1f6feb"/>
+  <text x="178" y="309" font-family="sans-serif" font-size="11.5" fill="#8b949e">417 номеров · 1 отел. · медиана 417</text>
+
+  <text x="10" y="335" font-family="sans-serif" font-size="12" fill="#e6edf3">Сочи (с. Эсто-Садок, Красная Поляна)</text>
+  <rect x="150" y="324" width="18" height="15" rx="4" fill="#1f6feb"/>
+  <text x="178" y="335" font-family="sans-serif" font-size="11.5" fill="#8b949e">413 номеров · 1 отел. · медиана 413</text>
+
+  <text x="10" y="361" font-family="sans-serif" font-size="12" fill="#e6edf3">Светлогорск</text>
+  <rect x="150" y="350" width="17" height="15" rx="4" fill="#1f6feb"/>
+  <text x="177" y="361" font-family="sans-serif" font-size="11.5" fill="#8b949e">405 номеров · 1 отел. · медиана 405</text>
+
+  <text x="10" y="387" font-family="sans-serif" font-size="12" fill="#e6edf3">Уфа</text>
+  <rect x="150" y="376" width="17" height="15" rx="4" fill="#1f6feb"/>
+  <text x="177" y="387" font-family="sans-serif" font-size="11.5" fill="#8b949e">404 номеров · 1 отел. · медиана 404</text>
 </svg>

@@ -75,17 +75,18 @@ function svgKpi(stats: ReportStats): string {
 function svgTopChart(stats: ReportStats, topN = 30): string {
   const rows = stats.top30.slice(0, topN);
   const maxRooms = Math.max(...rows.map((r) => r.rooms ?? 0), 1);
-  const rowH = 26, W = 760, labelW = 390, barMax = 200, topPad = 34, bottomPad = 14;
+  const rowH = 26, W = 760, labelW = 390, barMax = 190, topPad = 34, bottomPad = 14;
   const H = topPad + rows.length * rowH + bottomPad;
   const parts: string[] = [];
   rows.forEach((h, i) => {
     const y = topPad + i * rowH;
     const w = Math.max(4, Math.round(((h.rooms ?? 0) / maxRooms) * barMax));
+    const city = (h.city ?? h.region ?? '').length > 18 ? (h.city ?? h.region ?? '').slice(0, 17) + '…' : (h.city ?? h.region ?? '');
     parts.push(`
   <text x="10" y="${y + 15}" font-family="sans-serif" font-size="11.5" fill="${C.text}">${i + 1}. ${esc(h.name.length > 44 ? h.name.slice(0, 43) + '…' : h.name)}</text>
   <text x="${labelW + w + 10}" y="${y + 15}" font-family="sans-serif" font-size="11.5" font-weight="600" fill="${C.subtext}">${fmt(h.rooms)}</text>
   <rect x="${labelW}" y="${y + 4}" width="${w}" height="15" rx="4" fill="url(#grad)"/>
-  <text x="${W - 12}" y="${y + 15}" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="${C.subtext}">${esc(h.city ?? h.region ?? '')}</text>`);
+  <text x="${W - 12}" y="${y + 15}" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="${C.subtext}">${esc(city)}</text>`);
   });
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
 <defs><linearGradient id="grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${C.barFrom}"/><stop offset="1" stop-color="${C.barTo}"/></linearGradient></defs>
@@ -216,15 +217,18 @@ function coverageSection(stats: ReportStats): string {
   } catch { /* ignore */ }
   // Префиксное сопоставление: «Сочи (пгт Сириус)» покрывает город проекта «Сочи».
   // Суффикс после названия города должен начинаться с разделителя (пробел/скобка),
-  // чтобы «Кировск» не засчитался за «Киров».
+  // чтобы «Кировск» не засчитался за «Киров». Суммируются ВСЕ совпавшие
+  // варианты города (Сочи, Сочи (пгт Сириус), Сочи (пос. Дагомыс)…).
   const cityNames = [...fullAgg.keys()];
   const findCoverage = (project: string): { hotels: number; rooms: number } | null => {
+    let hotels = 0, rooms = 0, matched = false;
     for (const ds of cityNames) {
       if (ds === project || (ds.startsWith(project) && /^[\s(/\-—–]/.test(ds.slice(project.length)))) {
-        return fullAgg.get(ds)!;
+        const a = fullAgg.get(ds)!;
+        hotels += a.hotels; rooms += a.rooms; matched = true;
       }
     }
-    return null;
+    return matched ? { hotels, rooms } : null;
   };
   const chips = cities.map((c) => {
     const a = findCoverage(c.name);

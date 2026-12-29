@@ -37,7 +37,10 @@ export function parseSeedYaml(text: string): SeedFile {
 }
 
 export function seedToHotels(seed: SeedFile, date: string = todayIso()): Hotel[] {
-  return seed.hotels.map((e, i) => {
+  // Стабильные id (город+название, БЕЗ индекса строки): пересортировка или
+  // редактирование seed не должно «удалять/добавлять» отели в диффе.
+  const used = new Map<string, number>();
+  return seed.hotels.map((e) => {
     const sources: SourceRef[] = (e.sources ?? [])
       .filter((s) => s && s.url)
       .map((s) => ({ provider: 'seed', url: s.url!, date: s.date ?? seed.meta.compiled_at ?? date, note: s.note }));
@@ -45,8 +48,11 @@ export function seedToHotels(seed: SeedFile, date: string = todayIso()): Hotel[]
       sources.push({ provider: 'seed', date: seed.meta.compiled_at ?? date, note: 'кураторский источник без URL' });
     }
     const citySlug = e.city ? slugify(e.city) : null;
+    const base = `seed:${citySlug ?? 'no-city'}-${slugify(e.name)}`;
+    const n = (used.get(base) ?? 0) + 1;
+    used.set(base, n);
     return {
-      id: `seed:${citySlug ?? 'no-city'}-${slugify(e.name)}-${i}`,
+      id: n === 1 ? base : `${base}-${n}`,
       name: e.name,
       shortName: null,
       city: e.city,
