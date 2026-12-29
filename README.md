@@ -2,7 +2,7 @@
 
 **Профессиональный инструмент мониторинга гостиниц в РФ.**
 
-Автономно собирает и сводит данные по всем отелям страны: номерной фонд, категории, собственники, операторы/УК, география. Полностью бесплатно: открытые источники + GitHub Actions + опциональный Cloudflare Workers.
+Автономно собирает и сводит данные по всем отелям страны: номерной фонд, категории, собственники, операторы/УК, география. Полностью без оплаты: открытые источники + GitHub Actions + опциональный Cloudflare Workers.
 
 [![Автономный сбор](https://github.com/VQQLK/Hotel-Monitor/actions/workflows/monitor.yml/badge.svg)](https://github.com/VQQLK/Hotel-Monitor/actions/workflows/monitor.yml)
 ![Node](https://img.shields.io/badge/Node-22%2B-1f6feb)
