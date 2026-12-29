@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="100" viewBox="0 0 760 100">
+<defs><linearGradient id="grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1f6feb"/><stop offset="1" stop-color="#3fb27f"/></linearGradient></defs>
+<rect width="760" height="100" rx="12" fill="#0d1117"/>
+<text x="14" y="22" font-family="sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Топ-2 отелей по номерному фонду</text>
+  <text x="10" y="49" font-family="sans-serif" font-size="11.5" fill="#e6edf3">1. Бархатные сезоны — Русский дом</text>
+  <text x="600" y="49" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">3 456</text>
+  <rect x="390" y="38" width="200" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="49" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи</text>
+
+  <text x="10" y="75" font-family="sans-serif" font-size="11.5" fill="#e6edf3">2. Гостиница «Космос»</text>
+  <text x="503" y="75" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 777</text>
+  <rect x="390" y="64" width="103" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="75" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Москва</text>
+</svg>

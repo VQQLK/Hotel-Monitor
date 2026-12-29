@@ -1,0 +1,54 @@
+/**
+ * Нормализация названий, slug'и и ключи сопоставления.
+ * Чистые функции — покрываются тестами (test/normalize.spec.ts).
+ */
+
+const TRANSLIT: Record<string, string> = {
+  а: 'a', б: 'b', в: 'v', г: 'g', д: 'd', е: 'e', ё: 'e', ж: 'zh', з: 'z',
+  и: 'i', й: 'y', к: 'k', л: 'l', м: 'm', н: 'n', о: 'o', п: 'p', р: 'r',
+  с: 's', т: 't', у: 'u', ф: 'f', х: 'h', ц: 'c', ч: 'ch', ш: 'sh', щ: 'sch',
+  ъ: '', ы: 'y', ь: '', э: 'e', ю: 'yu', я: 'ya',
+};
+
+/** Транслитерация + slug: "Нижний Новгород" -> "nizhniy_novgorod" */
+export function slugify(input: string): string {
+  const lowered = input.toLowerCase().trim();
+  let out = '';
+  for (const ch of lowered) {
+    if (TRANSLIT[ch] !== undefined) out += TRANSLIT[ch];
+    else if (/[a-z0-9]/.test(ch)) out += ch;
+    else if (/[\s\-—–,.:;()/«»"'’]/.test(ch)) out += '_';
+  }
+  return out.replace(/_+/g, '_').replace(/^_+|_+$/g, '').slice(0, 80);
+}
+
+const TYPE_WORDS = new Set([
+  'otel', 'gostinica', 'gostinitsa', 'gostevoy', 'dom', 'sanatoriy', 'sanatorium',
+  'kurort', 'resort', 'hotel', 'spa', 'family', 'glavnyy', 'glavny',
+  'kompleks', 'grand', 'park', 'kongress', 'congress', 'apart',
+]);
+
+/**
+ * Ключ сопоставления: нормализованное название + город.
+ * Убирает типовые слова и пунктуацию, чтобы «Отель «Бархатные сезоны — Русский дом»»
+ * и «Бархатные сезоны — Русский дом» совпали.
+ */
+export function matchKey(name: string, city?: string | null): string {
+  const translit = (s: string) => {
+    let out = '';
+    for (const ch of s.toLowerCase()) out += TRANSLIT[ch] ?? ch;
+    return out;
+  };
+  const norm = translit(name)
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .split(/\s+/)
+    .filter((w) => w.length > 1 && !TYPE_WORDS.has(w))
+    .join(' ');
+  const cityPart = city ? translit(city).replace(/[^a-z0-9\s]/g, ' ').split(/\s+/).filter(Boolean).slice(0, 1).join('') : '';
+  return `${norm}|${cityPart}`;
+}
+
+/** Текущая дата в ISO (YYYY-MM-DD), безопасно для тестов через параметр. */
+export function todayIso(now: Date = new Date()): string {
+  return now.toISOString().slice(0, 10);
+}

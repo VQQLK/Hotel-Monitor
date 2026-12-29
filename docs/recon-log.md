@@ -32,3 +32,23 @@
 - Карточка: /resorts/hotels/{id}/main, /drawer, /room; /resorts/common/{id}/contacts, /services, additional-info, classification/all, ghAdditionalInfo, sanatoriumDrawer.
 - /resorts/hotels/{id}/room в C2 вернул 404 — вероятно, номерной фонд в /drawer.
 - E4: страница /documents/26356 и /documents/26549 = HTML-шаблон Битрикс, текст документа в скачанном PDF/DOCX (G3).
+
+## 2026-12-29 — Многопровайдерная архитектура; гео-блокировка реестра подтверждена
+- tourism.fsa.gov.ru недоступен с зарубежных IP (timeout TCP, подтверждено из
+  облачной песочницы и через прокси-сервисы r.jina.ai / corsproxy.io /
+  allorigins / codetabs — все блокируют или не достукиваются).
+- Вывод: сбор реестра — только с РФ-IP (локальная машина заказчика, РФ-VPS,
+  либо Cloudflare Workers, если CF egress доступен реестру). Для автономных
+  прогонов вне РФ добавлен seed-провайдер (кураторский снимок с цитатами).
+- bo.nalog.ru (ГИР БО) доступен без ограничений — фаза 2 (ЕГРЮЛ/ГИР БО
+  обогащение) может работать из любой точки.
+- OTA-каталоги (101hotels, ostrovok.ru) доступны, но каталог страниц — JS-SPA:
+  скрейпинг HTML хрупкий; выбран приоритет официальных B2B API (ETG v3,
+  по договору) — реализация отложена до ключа.
+- Доступные рейтинги: OneTwoTrip/hoteliernews.ru (2018 — базовый список
+  крупнейших комплексов), Forbes 2024 (сети), Interfax 2025 (фонды сетей:
+  Azimut 12343, Cosmos 10608, Mantera 7213, AMaKS 6435).
+- Код: добавлены src/core (типы, нормализация, слияние, статистика),
+  провайдеры fsa/seed, CLI scripts/collect.ts + scripts/report.ts,
+  workflow GitHub Actions (.github/workflows/monitor.yml), миграция 0002
+  (sources/operator), эндпоинт /stats, cron-триггеры в wrangler.jsonc.

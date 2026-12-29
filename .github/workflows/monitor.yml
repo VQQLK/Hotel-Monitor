@@ -1,0 +1,51 @@
+name: Hotel Monitor: автономный сбор данных
+
+on:
+  schedule:
+    # дважды в сутки: 03:00 и 15:00 UTC (06:00 и 18:00 МСК)
+    - cron: "0 3 * * *"
+    - cron: "0 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hotel-monitor-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Зависимости
+        run: npm ci
+
+      - name: Сбор данных (auto: реестр ФСА → seed-источники)
+        run: npx tsx scripts/collect.ts --provider auto
+
+      - name: Генерация README и SVG-визуализаций
+        run: npx tsx scripts/report.ts
+
+      - name: Проверка типов и тесты
+        run: npm run typecheck && npm test -- --run
+
+      - name: Коммит обновлённых данных
+        run: |
+          git config user.name "hotel-monitor-bot"
+          git config user.email "actions@github.com"
+          git add -A data/ assets/ README.md
+          if git diff --cached --quiet; then
+            echo "Изменений нет — коммит не нужен"
+          else
+            git commit -m "chore(data): автономный сбор $(date -u +%Y-%m-%d)"
+            git push
+          fi

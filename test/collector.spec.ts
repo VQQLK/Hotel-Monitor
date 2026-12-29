@@ -1,32 +1,51 @@
 import { describe, it, expect } from 'vitest';
+import { parseSeedYaml, seedToHotels } from '../src/providers/seed';
 
-describe('Collector logic', () => {
-  it('filters hotels with rooms >= MIN_ROOMS', () => {
-    const minRooms = 100;
-    const hotels = [
-      { id: '1', rooms: 50 },
-      { id: '2', rooms: 100 },
-      { id: '3', rooms: 150 },
-      { id: '4', rooms: 99 },
-    ];
-    const filtered = hotels.filter((h) => h.rooms >= minRooms);
-    expect(filtered).toHaveLength(2);
-    expect(filtered.map((h) => h.id)).toEqual(['2', '3']);
+describe('seed provider', () => {
+  const sample = `
+meta:
+  compiled_at: "2026-12-29"
+  note: "тестовый набор"
+hotels:
+  - name: "Гостиница «Космос»"
+    city: "Москва"
+    region: "Москва"
+    rooms: 1777
+    category: "3★"
+    type: "Гостиница"
+    operator: "Cosmos Hotel Group"
+    status: "verified"
+    sources:
+      - { url: "https://example.com/cosmos", date: "2026-12-29", note: "пример" }
+  - name: "Отель без источника"
+    city: "Сочи"
+    rooms: 500
+`;
+
+  it('парсит YAML и возвращает массив hotels', () => {
+    const seed = parseSeedYaml(sample);
+    expect(seed.hotels).toHaveLength(2);
+    expect(seed.meta.compiled_at).toBe('2026-12-29');
   });
 
-  it('checkpoint resumes from correct page', () => {
-    const state = { currentPage: 5, lastProcessedId: 'abc', completedAt: null };
-    expect(state.currentPage).toBe(5);
-    expect(state.completedAt).toBeNull();
+  it('конвертирует в модель Hotel с провенансом', () => {
+    const hotels = seedToHotels(parseSeedYaml(sample));
+    expect(hotels).toHaveLength(2);
+    expect(hotels[0].id).toContain('seed:moskva');
+    expect(hotels[0].rooms).toBe(1777);
+    expect(hotels[0].operator).toBe('Cosmos Hotel Group');
+    expect(hotels[0].sources[0].provider).toBe('seed');
+    expect(hotels[0].sources[0].url).toBe('https://example.com/cosmos');
   });
 
-  it('resets when completedAt is set', () => {
-    const state = { currentPage: 66, lastProcessedId: 'xyz', completedAt: '2026-12-29T00:00:00Z' };
-    if (state.completedAt) {
-      state.currentPage = 1;
-      state.lastProcessedId = null;
-      state.completedAt = null;
-    }
-    expect(state.currentPage).toBe(1);
+  it('запись без URL получает placeholder-источник (правило достоверности)', () => {
+    const hotels = seedToHotels(parseSeedYaml(sample));
+    expect(hotels[1].sources).toHaveLength(1);
+    expect(hotels[1].sources[0].note).toContain('кураторский');
+  });
+
+  it('бросает ошибку на битой структуре', () => {
+    expect(() => parseSeedYaml('hotels: 42')).toThrow();
+    expect(() => parseSeedYaml('')).toThrow();
   });
 });
