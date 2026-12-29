@@ -18,15 +18,6 @@
     "HOTEL_TYPE_ID": "100",
     "MIN_ROOMS": "100",
     "PAGE_SIZE": "500",
-    "REQUEST_DELAY_MS": "200"
-  },
-  "triggers": {
-    "crons": [
-      "0 3 * * *",
-      "0 6 * * *",
-      "0 9 * * *",
-      "0 12 * * *",
-      "0 15 * * *"
-    ]
+    "REQUEST_DELAY_MS": "200",
   }
 }

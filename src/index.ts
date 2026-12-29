@@ -1,5 +1,9 @@
 import { runCollector } from './services/collector';
 
+function esc(s: string | null | undefined): string {
+  return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
@@ -51,6 +55,67 @@ export default {
       });
     }
 
+    if (url.pathname === '/top') {
+      const { results } = await env.DB.prepare(
+        'SELECT full_name, region_name, address, rooms_count, hotel_type_name, category_name, owner_name, register_record, status_name, last_updated_at FROM candidates ORDER BY rooms_count DESC LIMIT 30',
+      ).all();
+
+      const rows = (results ?? []).map((r: any) => `
+        <tr>
+          <td class="num">${r.rooms_count}</td>
+          <td><strong>${esc(r.full_name)}</strong><br><span class="meta">${esc(r.region_name)} · ${esc(r.hotel_type_name)} · ${esc(r.category_name || '—')}</span></td>
+          <td class="addr">${esc(r.address)}</td>
+          <td>${esc(r.owner_name)}</td>
+          <td class="mono">${esc(r.register_record)}</td>
+          <td class="status ${r.status_name === 'Действует' ? 'active' : ''}">${esc(r.status_name)}</td>
+        </tr>`).join('');
+
+      const html = `<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Топ-30 отелей ≥${env.MIN_ROOMS} номеров</title>
+<style>
+:root{color-scheme:light dark;--bg:#fafafa;--fg:#1a1a1a;--border:#e0e0e0;--accent:#0066cc;--meta:#666;--active-bg:#e6f4ea;--active-fg:#1e7e34}
+@media(prefers-color-scheme:dark){:root{--bg:#121212;--fg:#e8e8e8;--border:#333;--accent:#6cb6ff;--meta:#999;--active-bg:#1b3a2a;--active-fg:#81c995}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--fg);padding:24px;line-height:1.5}
+h1{font-size:1.4rem;margin-bottom:4px}
+.subtitle{color:var(--meta);font-size:.85rem;margin-bottom:16px}
+table{width:100%;border-collapse:collapse;font-size:.85rem}
+th{text-align:left;padding:8px 10px;border-bottom:2px solid var(--border);white-space:nowrap;color:var(--meta);font-weight:600}
+td{padding:8px 10px;border-bottom:1px solid var(--border);vertical-align:top}
+tr:hover{background:rgba(127,127,127,.06)}
+.num{font-variant-numeric:tabular-nums;font-weight:700;text-align:right;white-space:nowrap}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.8rem;white-space:nowrap}
+.meta{color:var(--meta);font-size:.78rem}
+.addr{max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.status{white-space:nowrap;font-size:.8rem}
+.active{background:var(--active-bg);color:var(--active-fg);border-radius:3px;padding:2px 6px}
+footer{margin-top:16px;font-size:.75rem;color:var(--meta)}
+@media(max-width:768px){.addr{max-width:160px}td,th{padding:6px 6px;font-size:.78rem}}
+</style>
+</head>
+<body>
+<h1>🏨 Топ-30 гостиниц России</h1>
+<p class="subtitle">По номерному фонду (≥${env.MIN_ROOMS} номеров) · Источник: Единый реестр средств размещения · Обновлено: ${new Date().toISOString().slice(0, 10)}</p>
+<table>
+<thead><tr><th style="text-align:right">№</th><th>Название</th><th>Адрес</th><th>Собственник</th><th>Реестр</th><th>Статус</th></tr></thead>
+<tbody>${rows}</tbody>
+</table>
+<footer>Hotel Monitor v0.1.0 · Данные из публичного API tourism.fsa.gov.ru · Автономный сбор через Cloudflare Workers</footer>
+</body>
+</html>`;
+
+      return new Response(html, {
+        headers: {
+          'Content-Type': 'text/html; charset=utf-8',
+          'Cache-Control': 'public, max-age=3600',
+        },
+      });
+    }
+
     if (url.pathname === '/run-collector') {
       if (request.method !== 'POST') {
         return new Response('Method Not Allowed. Use POST.', { status: 405 });
@@ -70,7 +135,7 @@ export default {
       }
     }
 
-    return new Response('Hotel Monitor API v0.1.0\nEndpoints: /health, /candidates, /sync-status, /run-collector (POST)', {
+    return new Response('Hotel Monitor API v0.1.0\nEndpoints: /health, /candidates, /sync-status, /top, /run-collector (POST)', {
       status: 200,
     });
   },
