@@ -1,4 +1,4 @@
-name: Hotel Monitor: автономный сбор данных
+name: "Hotel Monitor: автономный сбор данных"
 
 on:
   schedule:
@@ -29,7 +29,7 @@ jobs:
       - name: Зависимости
         run: npm ci
 
-      - name: Сбор данных (auto: реестр ФСА → seed-источники)
+      - name: "Сбор данных: реестр ФСА → seed-фоллбек"
         run: npx tsx scripts/collect.ts --provider auto
 
       - name: Генерация README и SVG-визуализаций

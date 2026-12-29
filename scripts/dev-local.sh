@@ -2,7 +2,7 @@
 # Локальная разработка без облака:
 #   пайплайн данных + Worker + локальная D1 (не прод!)
 set -e
-cd "$(dirname "$0")/.."
+cd ~/Hotel-Monitor
 npm ci 2>/dev/null || npm install
 npm run collect       # сбор (реестр ФСА → seed-фоллбек)
 npm run report        # README + SVG

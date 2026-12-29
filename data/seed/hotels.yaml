@@ -1,0 +1,128 @@
+# ПРОМЕЖУТОЧНАЯ ВЕРСИЯ — верификация продолжается
+# Записана в середине работы по запросу куратора. Будет перезаписана полной версией.
+meta:
+  compiled_at: "2026-12-29"
+  note: "ПРОМЕЖУТОЧНЫЙ seed (верификация в процессе): кураторский набор крупнейших гостиниц России (фонд >= 350 номеров), не выгрузка Единого реестра классификации. Числа сверяются по Википедии + официальным сайтам + СМИ; в этой версии часть записей reported (1 источник), часть verified."
+hotels:
+  - name: "Город-отель «Бархатные сезоны» — «Русский дом» (Спортивный + Семейный кварталы)"
+    city: "Сочи (пгт Сириус)"
+    region: "Краснодарский край"
+    rooms: 3456
+    category: "3★"
+    type: "Гостиница"
+    operator: "Город-отель «Бархатные сезоны»"
+    status: "verified"
+    sources:
+      - { url: "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира", date: "2026-12-29", note: "список крупнейших гостиниц: «Русский дом» — 3456 номеров" }
+      - { url: "https://bh-s.ru", date: "2026-12-29", note: "официальный сайт город-отеля: всего 4688 номеров; кварталы Екатерининский, Спортивный, Семейный" }
+      - { url: "https://b-h-s.ru", date: "2026-12-29", note: "сайт бронирования: 4688 номеров, пгт Сириус" }
+  - name: "Город-отель «Бархатные сезоны» — «Екатерининский квартал»"
+    city: "Сочи (пгт Сириус)"
+    region: "Краснодарский край"
+    rooms: 1232
+    category: "3★"
+    type: "Гостиница"
+    operator: "Город-отель «Бархатные сезоны»"
+    status: "verified"
+    sources:
+      - { url: "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира", date: "2026-12-29", note: "Екатерининский квартал (16 зданий) — 1232 номера" }
+      - { url: "https://bh-s.ru", date: "2026-12-29", note: "официальный сайт; итог 4688 = 3456 + 1232 сходится" }
+    # note: рейтинг OneTwoTrip 2018 давал 1416 номеров — расхождение; принят актуальный (wiki/официальный сайт)
+  - name: "Гостиница «Космос» (Cosmos Москва ВДНХ)"
+    city: "Москва"
+    region: "Москва"
+    rooms: 1777
+    category: null
+    type: "Гостиница"
+    operator: "Cosmos Hotel Group"
+    status: "verified"
+    sources:
+      - { url: "https://ru.wikipedia.org/wiki/Космос_(гостиница,_Москва)", date: "2026-12-29", note: "1777 номеров (1383 стандартных, 332 повышенной комфортности, 45 люкс, 6 апартаментов, 5 люкс-гранд)" }
+      - { url: "https://www.hotelcosmos.ru", date: "2026-12-29", note: "официальный сайт: 1777 номеров (проверено поисковым сниппетом; прямой curl из песочницы не проходит)" }
+      - { url: "https://yandex.ru/maps/org/cosmos_moskva_vdnkh_otel/1376154547", date: "2026-12-29", note: "Яндекс Карты: номеров 1777" }
+  - name: "Гостиница «Дельта» (Измайлово)"
+    city: "Москва"
+    region: "Москва"
+    rooms: 1229
+    category: "4★"
+    type: "Гостиница"
+    operator: "Измайлово Гамма-Дельта"
+    status: "reported"
+    sources:
+      - { url: "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира", date: "2026-12-29", note: "«Дельта» — 1229 номера (со ссылкой на официальный сайт izmailovo.ru, 2019)" }
+      - { url: "https://www.izmailovo.ru", date: "2026-12-29", note: "официальный сайт Гамма-Дельта (JS-страница, число номеров извлечь не удалось)" }
+    # note: рейтинг OneTwoTrip 2018 давал 1233; принято 1229
+  - name: "Гостиница «Гамма» (Измайлово)"
+    city: "Москва"
+    region: "Москва"
+    rooms: 820
+    category: "3★"
+    type: "Гостиница"
+    operator: "Измайлово Гамма-Дельта"
+    status: "reported"
+    sources:
+      - { url: "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира", date: "2026-12-29", note: "«Гамма» — 820 номеров (со ссылкой на официальный сайт izmailovo.ru, 2019)" }
+      - { url: "https://www.izmailovo.ru", date: "2026-12-29", note: "официальный сайт Гамма-Дельта (JS-страница, число номеров извлечь не удалось)" }
+    # note: рейтинг OneTwoTrip 2018 давал 1021 — существенное расхождение; принят 820 (wiki по данным оф.сайта)
+  - name: "Отель «Вега» (Измайлово)"
+    city: "Москва"
+    region: "Москва"
+    rooms: 997
+    category: "3★"
+    type: "Гостиница"
+    operator: "ТГК «Измайлово»"
+    status: "reported"
+    sources:
+      - { url: "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира", date: "2026-12-29", note: "«Вега» — 997 номеров (со ссылкой на izmailovo-hotels.ru)" }
+  - name: "Гостиница «Бета» (Измайлово)"
+    city: "Москва"
+    region: "Москва"
+    rooms: 975
+    category: "3★"
+    type: "Гостиница"
+    operator: "ТГК «Измайлово»"
+    status: "reported"
+    sources:
+      - { url: "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира", date: "2026-12-29", note: "«Бета» — 975 номеров (со ссылкой на hotelbeta.ru)" }
+      - { url: "https://www.hotelbeta.ru", date: "2026-12-29", note: "официальный сайт Беты работает (число номеров на JS-страницах)" }
+  - name: "Отель «Cosmos Saint-Petersburg Прибалтийская» (бывш. Park Inn by Radisson)"
+    city: "Санкт-Петербург"
+    region: "Санкт-Петербург"
+    rooms: 1184
+    category: "4★"
+    type: "Гостиница"
+    operator: "Cosmos Hotel Group"
+    status: "reported"
+    sources:
+      - { url: "https://ru.wikipedia.org/wiki/Прибалтийская_(гостиница)", date: "2026-12-29", note: "1184 номера; с 2023 принадлежит/управляется Cosmos Hotel Group (выкуплена у Wenaas Hotel Russia)" }
+  - name: "Курортный комплекс «Marins Ялта-Интурист»"
+    city: "Ялта"
+    region: "Республика Крым"
+    rooms: 1424
+    category: "4★"
+    type: "Гостиница"
+    operator: "Marins Hotels"
+    status: "reported"
+    sources:
+      - { url: "https://ru.wikipedia.org/wiki/Ялта-Интурист", date: "2026-12-29", note: "основной корпус 1174 номера + 250 номеров в эко-корпусах Green Park" }
+      - { url: "https://marinshotels.ru/yalta/", date: "2026-12-29", note: "официальная страница Marins Ялта-Интурист (число номеров не указано в тексте)" }
+  - name: "Гостиница «Санкт-Петербург»"
+    city: "Санкт-Петербург"
+    region: "Санкт-Петербург"
+    rooms: 554
+    category: "4★"
+    type: "Гостиница"
+    operator: null
+    status: "reported"
+    sources:
+      - { url: "https://ru.wikipedia.org/wiki/Санкт-Петербург_(гостиница,_Санкт-Петербург)", date: "2026-12-29", note: "в отеле 554 номера" }
+  - name: "Курорт Mriya Resort & SPA"
+    city: "Ялта (пос. Оползневое)"
+    region: "Республика Крым"
+    rooms: 399
+    category: "5★"
+    type: "Отель"
+    operator: null
+    status: "reported"
+    sources:
+      - { url: "https://mriyaresort.com", date: "2026-12-29", note: "официальный сайт: 399 номеров, 37 вилл" }

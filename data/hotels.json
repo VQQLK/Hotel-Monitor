@@ -1,0 +1,400 @@
+{
+  "updatedAt": "2026-12-29T09:58:42.174Z",
+  "hotels": [
+    {
+      "id": "seed:sochi_pgt_sirius-gorod_otel_barhatnye_sezony_russkiy_dom_sportivnyy_semeynyy_kvartaly-0",
+      "name": "Город-отель «Бархатные сезоны» — «Русский дом» (Спортивный + Семейный кварталы)",
+      "shortName": null,
+      "city": "Сочи (пгт Сириус)",
+      "citySlug": "sochi_pgt_sirius",
+      "region": "Краснодарский край",
+      "regionId": null,
+      "address": null,
+      "rooms": 3456,
+      "hotelType": "Гостиница",
+      "category": "3★",
+      "status": "verified",
+      "ownerName": null,
+      "ownerInn": null,
+      "ownerOgrn": null,
+      "operator": "Город-отель «Бархатные сезоны»",
+      "registerRecord": null,
+      "registerRecordDate": null,
+      "photoId": null,
+      "sources": [
+        {
+          "provider": "seed",
+          "url": "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира",
+          "date": "2026-12-29",
+          "note": "список крупнейших гостиниц: «Русский дом» — 3456 номеров"
+        },
+        {
+          "provider": "seed",
+          "url": "https://bh-s.ru",
+          "date": "2026-12-29",
+          "note": "официальный сайт город-отеля: всего 4688 номеров; кварталы Екатерининский, Спортивный, Семейный"
+        },
+        {
+          "provider": "seed",
+          "url": "https://b-h-s.ru",
+          "date": "2026-12-29",
+          "note": "сайт бронирования: 4688 номеров, пгт Сириус"
+        }
+      ],
+      "firstSeenAt": "2026-12-29",
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "seed:moskva-gostinica_kosmos_cosmos_moskva_vdnh-2",
+      "name": "Гостиница «Космос» (Cosmos Москва ВДНХ)",
+      "shortName": null,
+      "city": "Москва",
+      "citySlug": "moskva",
+      "region": "Москва",
+      "regionId": null,
+      "address": null,
+      "rooms": 1777,
+      "hotelType": "Гостиница",
+      "category": null,
+      "status": "verified",
+      "ownerName": null,
+      "ownerInn": null,
+      "ownerOgrn": null,
+      "operator": "Cosmos Hotel Group",
+      "registerRecord": null,
+      "registerRecordDate": null,
+      "photoId": null,
+      "sources": [
+        {
+          "provider": "seed",
+          "url": "https://ru.wikipedia.org/wiki/Космос_(гостиница,_Москва)",
+          "date": "2026-12-29",
+          "note": "1777 номеров (1383 стандартных, 332 повышенной комфортности, 45 люкс, 6 апартаментов, 5 люкс-гранд)"
+        },
+        {
+          "provider": "seed",
+          "url": "https://www.hotelcosmos.ru",
+          "date": "2026-12-29",
+          "note": "официальный сайт: 1777 номеров (проверено поисковым сниппетом; прямой curl из песочницы не проходит)"
+        },
+        {
+          "provider": "seed",
+          "url": "https://yandex.ru/maps/org/cosmos_moskva_vdnkh_otel/1376154547",
+          "date": "2026-12-29",
+          "note": "Яндекс Карты: номеров 1777"
+        }
+      ],
+      "firstSeenAt": "2026-12-29",
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "seed:yalta-kurortnyy_kompleks_marins_yalta_inturist-8",
+      "name": "Курортный комплекс «Marins Ялта-Интурист»",
+      "shortName": null,
+      "city": "Ялта",
+      "citySlug": "yalta",
+      "region": "Республика Крым",
+      "regionId": null,
+      "address": null,
+      "rooms": 1424,
+      "hotelType": "Гостиница",
+      "category": "4★",
+      "status": "reported",
+      "ownerName": null,
+      "ownerInn": null,
+      "ownerOgrn": null,
+      "operator": "Marins Hotels",
+      "registerRecord": null,
+      "registerRecordDate": null,
+      "photoId": null,
+      "sources": [
+        {
+          "provider": "seed",
+          "url": "https://ru.wikipedia.org/wiki/Ялта-Интурист",
+          "date": "2026-12-29",
+          "note": "основной корпус 1174 номера + 250 номеров в эко-корпусах Green Park"
+        },
+        {
+          "provider": "seed",
+          "url": "https://marinshotels.ru/yalta/",
+          "date": "2026-12-29",
+          "note": "официальная страница Marins Ялта-Интурист (число номеров не указано в тексте)"
+        }
+      ],
+      "firstSeenAt": "2026-12-29",
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "seed:sochi_pgt_sirius-gorod_otel_barhatnye_sezony_ekaterininskiy_kvartal-1",
+      "name": "Город-отель «Бархатные сезоны» — «Екатерининский квартал»",
+      "shortName": null,
+      "city": "Сочи (пгт Сириус)",
+      "citySlug": "sochi_pgt_sirius",
+      "region": "Краснодарский край",
+      "regionId": null,
+      "address": null,
+      "rooms": 1232,
+      "hotelType": "Гостиница",
+      "category": "3★",
+      "status": "verified",
+      "ownerName": null,
+      "ownerInn": null,
+      "ownerOgrn": null,
+      "operator": "Город-отель «Бархатные сезоны»",
+      "registerRecord": null,
+      "registerRecordDate": null,
+      "photoId": null,
+      "sources": [
+        {
+          "provider": "seed",
+          "url": "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира",
+          "date": "2026-12-29",
+          "note": "Екатерининский квартал (16 зданий) — 1232 номера"
+        },
+        {
+          "provider": "seed",
+          "url": "https://bh-s.ru",
+          "date": "2026-12-29",
+          "note": "официальный сайт; итог 4688 = 3456 + 1232 сходится"
+        }
+      ],
+      "firstSeenAt": "2026-12-29",
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "seed:moskva-gostinica_delta_izmaylovo-3",
+      "name": "Гостиница «Дельта» (Измайлово)",
+      "shortName": null,
+      "city": "Москва",
+      "citySlug": "moskva",
+      "region": "Москва",
+      "regionId": null,
+      "address": null,
+      "rooms": 1229,
+      "hotelType": "Гостиница",
+      "category": "4★",
+      "status": "reported",
+      "ownerName": null,
+      "ownerInn": null,
+      "ownerOgrn": null,
+      "operator": "Измайлово Гамма-Дельта",
+      "registerRecord": null,
+      "registerRecordDate": null,
+      "photoId": null,
+      "sources": [
+        {
+          "provider": "seed",
+          "url": "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира",
+          "date": "2026-12-29",
+          "note": "«Дельта» — 1229 номера (со ссылкой на официальный сайт izmailovo.ru, 2019)"
+        },
+        {
+          "provider": "seed",
+          "url": "https://www.izmailovo.ru",
+          "date": "2026-12-29",
+          "note": "официальный сайт Гамма-Дельта (JS-страница, число номеров извлечь не удалось)"
+        }
+      ],
+      "firstSeenAt": "2026-12-29",
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "seed:sankt_peterburg-otel_cosmos_saint_petersburg_pribaltiyskaya_byvsh_park_inn_by_radisson-7",
+      "name": "Отель «Cosmos Saint-Petersburg Прибалтийская» (бывш. Park Inn by Radisson)",
+      "shortName": null,
+      "city": "Санкт-Петербург",
+      "citySlug": "sankt_peterburg",
+      "region": "Санкт-Петербург",
+      "regionId": null,
+      "address": null,
+      "rooms": 1184,
+      "hotelType": "Гостиница",
+      "category": "4★",
+      "status": "reported",
+      "ownerName": null,
+      "ownerInn": null,
+      "ownerOgrn": null,
+      "operator": "Cosmos Hotel Group",
+      "registerRecord": null,
+      "registerRecordDate": null,
+      "photoId": null,
+      "sources": [
+        {
+          "provider": "seed",
+          "url": "https://ru.wikipedia.org/wiki/Прибалтийская_(гостиница)",
+          "date": "2026-12-29",
+          "note": "1184 номера; с 2023 принадлежит/управляется Cosmos Hotel Group (выкуплена у Wenaas Hotel Russia)"
+        }
+      ],
+      "firstSeenAt": "2026-12-29",
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "seed:moskva-otel_vega_izmaylovo-5",
+      "name": "Отель «Вега» (Измайлово)",
+      "shortName": null,
+      "city": "Москва",
+      "citySlug": "moskva",
+      "region": "Москва",
+      "regionId": null,
+      "address": null,
+      "rooms": 997,
+      "hotelType": "Гостиница",
+      "category": "3★",
+      "status": "reported",
+      "ownerName": null,
+      "ownerInn": null,
+      "ownerOgrn": null,
+      "operator": "ТГК «Измайлово»",
+      "registerRecord": null,
+      "registerRecordDate": null,
+      "photoId": null,
+      "sources": [
+        {
+          "provider": "seed",
+          "url": "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира",
+          "date": "2026-12-29",
+          "note": "«Вега» — 997 номеров (со ссылкой на izmailovo-hotels.ru)"
+        }
+      ],
+      "firstSeenAt": "2026-12-29",
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "seed:moskva-gostinica_beta_izmaylovo-6",
+      "name": "Гостиница «Бета» (Измайлово)",
+      "shortName": null,
+      "city": "Москва",
+      "citySlug": "moskva",
+      "region": "Москва",
+      "regionId": null,
+      "address": null,
+      "rooms": 975,
+      "hotelType": "Гостиница",
+      "category": "3★",
+      "status": "reported",
+      "ownerName": null,
+      "ownerInn": null,
+      "ownerOgrn": null,
+      "operator": "ТГК «Измайлово»",
+      "registerRecord": null,
+      "registerRecordDate": null,
+      "photoId": null,
+      "sources": [
+        {
+          "provider": "seed",
+          "url": "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира",
+          "date": "2026-12-29",
+          "note": "«Бета» — 975 номеров (со ссылкой на hotelbeta.ru)"
+        },
+        {
+          "provider": "seed",
+          "url": "https://www.hotelbeta.ru",
+          "date": "2026-12-29",
+          "note": "официальный сайт Беты работает (число номеров на JS-страницах)"
+        }
+      ],
+      "firstSeenAt": "2026-12-29",
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "seed:moskva-gostinica_gamma_izmaylovo-4",
+      "name": "Гостиница «Гамма» (Измайлово)",
+      "shortName": null,
+      "city": "Москва",
+      "citySlug": "moskva",
+      "region": "Москва",
+      "regionId": null,
+      "address": null,
+      "rooms": 820,
+      "hotelType": "Гостиница",
+      "category": "3★",
+      "status": "reported",
+      "ownerName": null,
+      "ownerInn": null,
+      "ownerOgrn": null,
+      "operator": "Измайлово Гамма-Дельта",
+      "registerRecord": null,
+      "registerRecordDate": null,
+      "photoId": null,
+      "sources": [
+        {
+          "provider": "seed",
+          "url": "https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира",
+          "date": "2026-12-29",
+          "note": "«Гамма» — 820 номеров (со ссылкой на официальный сайт izmailovo.ru, 2019)"
+        },
+        {
+          "provider": "seed",
+          "url": "https://www.izmailovo.ru",
+          "date": "2026-12-29",
+          "note": "официальный сайт Гамма-Дельта (JS-страница, число номеров извлечь не удалось)"
+        }
+      ],
+      "firstSeenAt": "2026-12-29",
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "seed:sankt_peterburg-gostinica_sankt_peterburg-9",
+      "name": "Гостиница «Санкт-Петербург»",
+      "shortName": null,
+      "city": "Санкт-Петербург",
+      "citySlug": "sankt_peterburg",
+      "region": "Санкт-Петербург",
+      "regionId": null,
+      "address": null,
+      "rooms": 554,
+      "hotelType": "Гостиница",
+      "category": "4★",
+      "status": "reported",
+      "ownerName": null,
+      "ownerInn": null,
+      "ownerOgrn": null,
+      "operator": null,
+      "registerRecord": null,
+      "registerRecordDate": null,
+      "photoId": null,
+      "sources": [
+        {
+          "provider": "seed",
+          "url": "https://ru.wikipedia.org/wiki/Санкт-Петербург_(гостиница,_Санкт-Петербург)",
+          "date": "2026-12-29",
+          "note": "в отеле 554 номера"
+        }
+      ],
+      "firstSeenAt": "2026-12-29",
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "seed:yalta_pos_opolznevoe-kurort_mriya_resort_spa-10",
+      "name": "Курорт Mriya Resort & SPA",
+      "shortName": null,
+      "city": "Ялта (пос. Оползневое)",
+      "citySlug": "yalta_pos_opolznevoe",
+      "region": "Республика Крым",
+      "regionId": null,
+      "address": null,
+      "rooms": 399,
+      "hotelType": "Отель",
+      "category": "5★",
+      "status": "reported",
+      "ownerName": null,
+      "ownerInn": null,
+      "ownerOgrn": null,
+      "operator": null,
+      "registerRecord": null,
+      "registerRecordDate": null,
+      "photoId": null,
+      "sources": [
+        {
+          "provider": "seed",
+          "url": "https://mriyaresort.com",
+          "date": "2026-12-29",
+          "note": "официальный сайт: 399 номеров, 37 вилл"
+        }
+      ],
+      "firstSeenAt": "2026-12-29",
+      "updatedAt": "2026-12-29"
+    }
+  ]
+}

@@ -214,11 +214,23 @@ function coverageSection(stats: ReportStats): string {
       fullAgg.set(h.city, cur);
     }
   } catch { /* ignore */ }
+  // Префиксное сопоставление: «Сочи (пгт Сириус)» покрывает город проекта «Сочи».
+  // Суффикс после названия города должен начинаться с разделителя (пробел/скобка),
+  // чтобы «Кировск» не засчитался за «Киров».
+  const cityNames = [...fullAgg.keys()];
+  const findCoverage = (project: string): { hotels: number; rooms: number } | null => {
+    for (const ds of cityNames) {
+      if (ds === project || (ds.startsWith(project) && /^[\s(/\-—–]/.test(ds.slice(project.length)))) {
+        return fullAgg.get(ds)!;
+      }
+    }
+    return null;
+  };
   const chips = cities.map((c) => {
-    const a = fullAgg.get(c.name);
+    const a = findCoverage(c.name);
     return a ? `✅ ${esc(c.name)} (${a.hotels})` : `⬜ ${esc(c.name)}`;
   });
-  const covered = cities.filter((c) => fullAgg.get(c.name)).length;
+  const covered = cities.filter((c) => findCoverage(c.name) !== null).length;
   return `_${covered} из ${cities.length} городов списка заказчика имеют отели в текущем снимке данных._
 
 ${chips.join(' · ')}
