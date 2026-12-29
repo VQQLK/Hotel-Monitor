@@ -119,7 +119,10 @@ npm test               # 22 теста
 npm run typecheck      # строгая проверка типов
 ```
 
-**Автономный режим:** GitHub Actions запускает сбор дважды в сутки (03:00/15:00 UTC), коммитит снимки `data/` и обновляет README. Без оплаты, без БД, без участия человека. Ручной запуск — вкладка Actions → «Hotel Monitor: автономный сбор данных» → Run workflow.
+**Автономный режим (два уровня):**
+
+1. **Облачный** — GitHub Actions (бесплатно, публичный репо): дважды в сутки собирает seed-срез, обновляет README/SVG и дайджест. Ручной запуск: Actions → «Hotel Monitor: автономный сбор данных» → Run workflow.
+2. **Полная перепись** — реестр классификации отвечает только с российских IP, поэтому перепись всего рынка (~25–30 тыс. объектов) выполняет **self-hosted runner** на вашей машине в РФ: раз в неделю (вск 05:00 МСК) + вручную, ~1.5–2 ч, с checkpoint'ом (прогресс не теряется при сбое). Настройка один раз на 5 минут — [docs/self-hosted-runner.md](docs/self-hosted-runner.md). Данные коммитятся в репозиторий автоматически, без БД и оплаты.
 
 **Облако (опционально):** Worker с API и веб-топом:
 
@@ -147,10 +150,11 @@ config/    города (67) и курортные территории (YAML)
 src/core/  типы, нормализация, слияние, статистика (чистые функции + тесты)
 src/providers/   fsa (реестр), seed (кураторский набор)
 src/services/    коллектор для Worker (checkpoint, D1)
-scripts/   collect.ts (CLI-сбор) · report.ts (README + SVG)
+scripts/   collect.ts (CLI-сбор) · report.ts (README + SVG) · push.sh (публикация)
 data/      hotels.json · hotels.csv · last-run.json · seed/hotels.yaml
 assets/    stats.svg · top30.svg · by-city.svg · by-operator.svg
-docs/      методология · источники · план · журнал разведки
+docs/      методология · источники · план · self-hosted runner · журнал разведки
+.github/workflows/  monitor.yml (облако, 2×/сутки) · census.yml (перепись, self-hosted)
 migrations/  D1-схема (0001 каркас, 0002 sources/operator)
 templates/ шаблон досье отеля
 ```

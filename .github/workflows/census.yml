@@ -1,0 +1,61 @@
+# ПОЛНАЯ ПЕРЕПИСЬ РЕЕСТРА (~25-30 тыс. объектов) — только с российского IP.
+# Выполняется на self-hosted runner, подключённом к машине заказчика в РФ.
+# Без runner'а задания просто ждут в очереди — основному пайплайну не мешают
+# (отдельная concurrency-группа). Регулярность: раз в неделю достаточно,
+# реестр классификации меняется медленно; плюс ручной запуск.
+#
+# Настройка один раз: см. docs/self-hosted-runner.md
+# (Settings → Actions → Runners → New self-hosted runner на РФ-машине).
+
+name: "Hotel Monitor: полная перепись реестра (self-hosted, РФ)"
+
+on:
+  schedule:
+    - cron: "0 2 * * 0" # воскресенье, 02:00 UTC (05:00 МСК)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hotel-monitor-census
+  cancel-in-progress: false
+
+jobs:
+  census:
+    runs-on: [self-hosted]
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Зависимости
+        run: npm ci
+
+      - name: "Перепись: полный обход витрины реестра (воронка >= 100 номеров)"
+        run: npx tsx scripts/collect.ts --provider auto
+        env:
+          # checkpoint возобновляет обход после сбоя машины — прогресс не теряется
+          FSA_MAX_PAGES: 300
+
+      - name: Генерация README и SVG
+        run: npx tsx scripts/report.ts
+
+      - name: Проверки
+        run: npm run typecheck && npm test -- --run
+
+      - name: Коммит переписи
+        run: |
+          git config user.name "hotel-monitor-census"
+          git config user.email "actions@github.com"
+          git pull --rebase origin "$(git rev-parse --abbrev-ref HEAD)" || true
+          git add -A data/ assets/ README.md
+          if git diff --cached --quiet; then
+            echo "Изменений нет — коммит не нужен"
+          else
+            git commit -m "chore(census): полная перепись реестра $(date -u +%Y-%m-%d)"
+            git push
+          fi
