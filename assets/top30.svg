@@ -1,154 +1,154 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="828" viewBox="0 0 760 828">
 <defs><linearGradient id="grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1f6feb"/><stop offset="1" stop-color="#3fb27f"/></linearGradient></defs>
 <rect width="760" height="828" rx="12" fill="#0d1117"/>
-<text x="14" y="22" font-family="sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Топ-30 отелей по номерному фонду</text>
-  <text x="10" y="49" font-family="sans-serif" font-size="11.5" fill="#e6edf3">1. Гостиничный комплекс ДВФУ корпуса 1.8, 1.9,…</text>
-  <text x="590" y="49" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">5 751</text>
+<text x="14" y="22" font-family="sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Топ-30 отелей 3–5★ по номерному фонду</text>
+  <text x="10" y="49" font-family="sans-serif" font-size="11.5" fill="#e6edf3">1. Город-отель «Бархатные сезоны» — «Александр…</text>
+  <text x="590" y="49" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">2 908</text>
   <rect x="390" y="38" width="190" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="49" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Владивосток</text>
+  <text x="748" y="49" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи (пгт Сириус)</text>
 
-  <text x="10" y="75" font-family="sans-serif" font-size="11.5" fill="#e6edf3">2. Хостел &quot;Европа&quot;</text>
-  <text x="517" y="75" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">3 528</text>
-  <rect x="390" y="64" width="117" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="75" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Елабуга</text>
+  <text x="10" y="75" font-family="sans-serif" font-size="11.5" fill="#e6edf3">2. Гостинично-оздоровительный комплекс &quot;Сочи П…</text>
+  <text x="558" y="75" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">2 418</text>
+  <rect x="390" y="64" width="158" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="75" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи</text>
 
-  <text x="10" y="101" font-family="sans-serif" font-size="11.5" fill="#e6edf3">3. Город-отель «Бархатные сезоны» — «Александр…</text>
-  <text x="496" y="101" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">2 908</text>
-  <rect x="390" y="90" width="96" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="101" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи (пгт Сириус)</text>
+  <text x="10" y="101" font-family="sans-serif" font-size="11.5" fill="#e6edf3">3. Гостинично-оздоровительный комплекс &quot;Спорти…</text>
+  <text x="545" y="101" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">2 212</text>
+  <rect x="390" y="90" width="145" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="101" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи</text>
 
-  <text x="10" y="127" font-family="sans-serif" font-size="11.5" fill="#e6edf3">4. Хостел &quot;Ио&quot;</text>
-  <text x="485" y="127" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">2 560</text>
-  <rect x="390" y="116" width="85" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="127" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Елабуга</text>
+  <text x="10" y="127" font-family="sans-serif" font-size="11.5" fill="#e6edf3">4. «Отель Космос Москва  ВДНХ» / «Cosmos Mosco…</text>
+  <text x="507" y="127" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 644</text>
+  <rect x="390" y="116" width="107" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="127" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Москва</text>
 
-  <text x="10" y="153" font-family="sans-serif" font-size="11.5" fill="#e6edf3">5. Гостинично-оздоровительный комплекс &quot;Сочи П…</text>
-  <text x="480" y="153" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">2 418</text>
-  <rect x="390" y="142" width="80" height="15" rx="4" fill="url(#grad)"/>
+  <text x="10" y="153" font-family="sans-serif" font-size="11.5" fill="#e6edf3">5. Legenda морской курорт</text>
+  <text x="483" y="153" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 274</text>
+  <rect x="390" y="142" width="83" height="15" rx="4" fill="url(#grad)"/>
   <text x="748" y="153" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи</text>
 
-  <text x="10" y="179" font-family="sans-serif" font-size="11.5" fill="#e6edf3">6. Гостинично-оздоровительный комплекс &quot;Спорти…</text>
-  <text x="473" y="179" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">2 212</text>
-  <rect x="390" y="168" width="73" height="15" rx="4" fill="url(#grad)"/>
+  <text x="10" y="179" font-family="sans-serif" font-size="11.5" fill="#e6edf3">6. Гостинично-оздоровительный комплекс «Семейн…</text>
+  <text x="481" y="179" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 244</text>
+  <rect x="390" y="168" width="81" height="15" rx="4" fill="url(#grad)"/>
   <text x="748" y="179" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи</text>
 
-  <text x="10" y="205" font-family="sans-serif" font-size="11.5" fill="#e6edf3">7. Хостел &quot;Каллисто&quot; </text>
-  <text x="470" y="205" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">2 112</text>
-  <rect x="390" y="194" width="70" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="205" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Елабуга</text>
+  <text x="10" y="205" font-family="sans-serif" font-size="11.5" fill="#e6edf3">7. Гостинично-оздоровительный комплекс «Екатер…</text>
+  <text x="480" y="205" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 232</text>
+  <rect x="390" y="194" width="80" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="205" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи</text>
 
-  <text x="10" y="231" font-family="sans-serif" font-size="11.5" fill="#e6edf3">8. «Отель Космос Москва  ВДНХ» / «Cosmos Mosco…</text>
-  <text x="454" y="231" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 644</text>
-  <rect x="390" y="220" width="54" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="231" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Москва</text>
+  <text x="10" y="231" font-family="sans-serif" font-size="11.5" fill="#e6edf3">8. Cosmos Saint-Petersburg Pribaltiyskaya Hote…</text>
+  <text x="477" y="231" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 184</text>
+  <rect x="390" y="220" width="77" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="231" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Санкт-Петербург</text>
 
-  <text x="10" y="257" font-family="sans-serif" font-size="11.5" fill="#e6edf3">9. Legenda морской курорт</text>
-  <text x="442" y="257" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 274</text>
-  <rect x="390" y="246" width="42" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="257" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи</text>
+  <text x="10" y="257" font-family="sans-serif" font-size="11.5" fill="#e6edf3">9. Отель «Ялта-Интурист»</text>
+  <text x="477" y="257" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 174</text>
+  <rect x="390" y="246" width="77" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="257" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Ялта</text>
 
-  <text x="10" y="283" font-family="sans-serif" font-size="11.5" fill="#e6edf3">10. Гостинично-оздоровительный комплекс «Семейн…</text>
-  <text x="441" y="283" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 244</text>
-  <rect x="390" y="272" width="41" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="283" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи</text>
+  <text x="10" y="283" font-family="sans-serif" font-size="11.5" fill="#e6edf3">10. Гостиница «Салют»</text>
+  <text x="471" y="283" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 091</text>
+  <rect x="390" y="272" width="71" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="283" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Москва</text>
 
-  <text x="10" y="309" font-family="sans-serif" font-size="11.5" fill="#e6edf3">11. Гостинично-оздоровительный комплекс «Екатер…</text>
-  <text x="441" y="309" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 232</text>
-  <rect x="390" y="298" width="41" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="309" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи</text>
+  <text x="10" y="309" font-family="sans-serif" font-size="11.5" fill="#e6edf3">11. Гостиница «Гамма» АО ТГК «Измайлово»</text>
+  <text x="468" y="309" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 046</text>
+  <rect x="390" y="298" width="68" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="309" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Москва</text>
 
-  <text x="10" y="335" font-family="sans-serif" font-size="11.5" fill="#e6edf3">12. Комплекс апартаментов Красная Поляна 540</text>
-  <text x="440" y="335" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 204</text>
-  <rect x="390" y="324" width="40" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="335" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи</text>
+  <text x="10" y="335" font-family="sans-serif" font-size="11.5" fill="#e6edf3">12. Туристский гостиничный комплекс &quot;Бета&quot;</text>
+  <text x="466" y="335" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 010</text>
+  <rect x="390" y="324" width="66" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="335" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Москва</text>
 
-  <text x="10" y="361" font-family="sans-serif" font-size="11.5" fill="#e6edf3">13. Cosmos Saint-Petersburg Pribaltiyskaya Hote…</text>
-  <text x="439" y="361" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 184</text>
-  <rect x="390" y="350" width="39" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="361" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Санкт-Петербург</text>
+  <text x="10" y="361" font-family="sans-serif" font-size="11.5" fill="#e6edf3">13. Гостиница «Вега Измайлово Отель и Конгресс …</text>
+  <text x="466" y="361" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 008</text>
+  <rect x="390" y="350" width="66" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="361" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Москва</text>
 
-  <text x="10" y="387" font-family="sans-serif" font-size="11.5" fill="#e6edf3">14. Отель «Ялта-Интурист»</text>
-  <text x="439" y="387" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 174</text>
-  <rect x="390" y="376" width="39" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="387" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Ялта</text>
+  <text x="10" y="387" font-family="sans-serif" font-size="11.5" fill="#e6edf3">14. Оздоровительный комплекс &quot;Дагомыс&quot; (корпус …</text>
+  <text x="466" y="387" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 003</text>
+  <rect x="390" y="376" width="66" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="387" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи</text>
 
-  <text x="10" y="413" font-family="sans-serif" font-size="11.5" fill="#e6edf3">15. Гостиница «Салют»</text>
-  <text x="436" y="413" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 091</text>
-  <rect x="390" y="402" width="36" height="15" rx="4" fill="url(#grad)"/>
+  <text x="10" y="413" font-family="sans-serif" font-size="11.5" fill="#e6edf3">15. ГОСТИНИЦА «АЛЬФА» ООО «ТУРИСТСКО-ГОСТИНИЧНЫ…</text>
+  <text x="464" y="413" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">985</text>
+  <rect x="390" y="402" width="64" height="15" rx="4" fill="url(#grad)"/>
   <text x="748" y="413" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Москва</text>
 
-  <text x="10" y="439" font-family="sans-serif" font-size="11.5" fill="#e6edf3">16. Гостиница «Гамма» АО ТГК «Измайлово»</text>
-  <text x="435" y="439" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 046</text>
-  <rect x="390" y="428" width="35" height="15" rx="4" fill="url(#grad)"/>
+  <text x="10" y="439" font-family="sans-serif" font-size="11.5" fill="#e6edf3">16. Гостиница «Дельта» АО ТГК «Измайлово»</text>
+  <text x="464" y="439" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">975</text>
+  <rect x="390" y="428" width="64" height="15" rx="4" fill="url(#grad)"/>
   <text x="748" y="439" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Москва</text>
 
-  <text x="10" y="465" font-family="sans-serif" font-size="11.5" fill="#e6edf3">17. Гостиничный комплекс «Альфа Сириус», кварта…</text>
-  <text x="434" y="465" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 041</text>
-  <rect x="390" y="454" width="34" height="15" rx="4" fill="url(#grad)"/>
+  <text x="10" y="465" font-family="sans-serif" font-size="11.5" fill="#e6edf3">17. Гостиничный комплекс &quot;Гамма Сириус&quot; / &quot;Gamm…</text>
+  <text x="462" y="465" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">956</text>
+  <rect x="390" y="454" width="62" height="15" rx="4" fill="url(#grad)"/>
   <text x="748" y="465" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи</text>
 
-  <text x="10" y="491" font-family="sans-serif" font-size="11.5" fill="#e6edf3">18. Туристский гостиничный комплекс &quot;Бета&quot;</text>
-  <text x="433" y="491" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 010</text>
-  <rect x="390" y="480" width="33" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="491" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Москва</text>
+  <text x="10" y="491" font-family="sans-serif" font-size="11.5" fill="#e6edf3">18. Отель «Город Mira Family Resort &amp; SPA Anapa…</text>
+  <text x="462" y="491" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">948</text>
+  <rect x="390" y="480" width="62" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="491" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Анапа</text>
 
-  <text x="10" y="517" font-family="sans-serif" font-size="11.5" fill="#e6edf3">19. Гостиница «Вега Измайлово Отель и Конгресс …</text>
-  <text x="433" y="517" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 008</text>
-  <rect x="390" y="506" width="33" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="517" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Москва</text>
+  <text x="10" y="517" font-family="sans-serif" font-size="11.5" fill="#e6edf3">19. Гостиничный комплекс «Жемчужина»</text>
+  <text x="458" y="517" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">881</text>
+  <rect x="390" y="506" width="58" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="517" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи</text>
 
-  <text x="10" y="543" font-family="sans-serif" font-size="11.5" fill="#e6edf3">20. Оздоровительный комплекс &quot;Дагомыс&quot; (корпус …</text>
-  <text x="433" y="543" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">1 003</text>
-  <rect x="390" y="532" width="33" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="543" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи</text>
+  <text x="10" y="543" font-family="sans-serif" font-size="11.5" fill="#e6edf3">20. Курортный отель «Усть-Качка»	</text>
+  <text x="456" y="543" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">854</text>
+  <rect x="390" y="532" width="56" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="543" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Пермский край</text>
 
-  <text x="10" y="569" font-family="sans-serif" font-size="11.5" fill="#e6edf3">21. ГОСТИНИЦА «АЛЬФА» ООО «ТУРИСТСКО-ГОСТИНИЧНЫ…</text>
-  <text x="433" y="569" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">985</text>
-  <rect x="390" y="558" width="33" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="569" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Москва</text>
+  <text x="10" y="569" font-family="sans-serif" font-size="11.5" fill="#e6edf3">21. Гостиница «Отель Москва» </text>
+  <text x="455" y="569" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">843</text>
+  <rect x="390" y="558" width="55" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="569" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Санкт-Петербург</text>
 
-  <text x="10" y="595" font-family="sans-serif" font-size="11.5" fill="#e6edf3">22. Гостиница «Дельта» АО ТГК «Измайлово»</text>
-  <text x="432" y="595" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">975</text>
-  <rect x="390" y="584" width="32" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="595" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Москва</text>
+  <text x="10" y="595" font-family="sans-serif" font-size="11.5" fill="#e6edf3">22. COSMOS SAINT-PETERSBURG  PULKOVSKAYA HOTEL …</text>
+  <text x="455" y="595" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">842</text>
+  <rect x="390" y="584" width="55" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="595" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Санкт-Петербург</text>
 
-  <text x="10" y="621" font-family="sans-serif" font-size="11.5" fill="#e6edf3">23. Гостиничный комплекс &quot;Гамма Сириус&quot; / &quot;Gamm…</text>
-  <text x="432" y="621" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">956</text>
-  <rect x="390" y="610" width="32" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="621" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи</text>
+  <text x="10" y="621" font-family="sans-serif" font-size="11.5" fill="#e6edf3">23. Отель &quot;SVET&quot;</text>
+  <text x="452" y="621" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">802</text>
+  <rect x="390" y="610" width="52" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="621" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Санкт-Петербург</text>
 
-  <text x="10" y="647" font-family="sans-serif" font-size="11.5" fill="#e6edf3">24. Отель «Город Mira Family Resort &amp; SPA Anapa…</text>
-  <text x="431" y="647" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">948</text>
-  <rect x="390" y="636" width="31" height="15" rx="4" fill="url(#grad)"/>
+  <text x="10" y="647" font-family="sans-serif" font-size="11.5" fill="#e6edf3">24. Парк-отель «Лазурный берег»</text>
+  <text x="448" y="647" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">737</text>
+  <rect x="390" y="636" width="48" height="15" rx="4" fill="url(#grad)"/>
   <text x="748" y="647" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Анапа</text>
 
-  <text x="10" y="673" font-family="sans-serif" font-size="11.5" fill="#e6edf3">25. Гостиничный комплекс «Жемчужина»</text>
-  <text x="429" y="673" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">881</text>
-  <rect x="390" y="662" width="29" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="673" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи</text>
+  <text x="10" y="673" font-family="sans-serif" font-size="11.5" fill="#e6edf3">25. Гостиница &quot;Апарт-отель &quot;Ханой-Москва&quot; </text>
+  <text x="448" y="673" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">736</text>
+  <rect x="390" y="662" width="48" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="673" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Москва</text>
 
-  <text x="10" y="699" font-family="sans-serif" font-size="11.5" fill="#e6edf3">26. Курортный отель «Усть-Качка»	</text>
-  <text x="428" y="699" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">854</text>
-  <rect x="390" y="688" width="28" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="699" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Пермский край</text>
+  <text x="10" y="699" font-family="sans-serif" font-size="11.5" fill="#e6edf3">26. Гостиница «Plaza Garden Moscow WTC»    ПАО …</text>
+  <text x="448" y="699" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">727</text>
+  <rect x="390" y="688" width="48" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="699" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Москва</text>
 
-  <text x="10" y="725" font-family="sans-serif" font-size="11.5" fill="#e6edf3">27. Гостиница «Отель Москва» </text>
-  <text x="428" y="725" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">843</text>
-  <rect x="390" y="714" width="28" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="725" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Санкт-Петербург</text>
+  <text x="10" y="725" font-family="sans-serif" font-size="11.5" fill="#e6edf3">27. Гостиничный комплекс &quot;Bridge Resort&quot; / &quot;Бри…</text>
+  <text x="445" y="725" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">690</text>
+  <rect x="390" y="714" width="45" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="725" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи</text>
 
-  <text x="10" y="751" font-family="sans-serif" font-size="11.5" fill="#e6edf3">28. COSMOS SAINT-PETERSBURG  PULKOVSKAYA HOTEL …</text>
-  <text x="428" y="751" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">842</text>
-  <rect x="390" y="740" width="28" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="751" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Санкт-Петербург</text>
+  <text x="10" y="751" font-family="sans-serif" font-size="11.5" fill="#e6edf3">28. Образовательный центр &quot;Сириус&quot; (Гостиничный…</text>
+  <text x="441" y="751" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">630</text>
+  <rect x="390" y="740" width="41" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="751" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи</text>
 
-  <text x="10" y="777" font-family="sans-serif" font-size="11.5" fill="#e6edf3">29. Гостиница &quot;Новокольцовская&quot;</text>
-  <text x="428" y="777" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">836</text>
-  <rect x="390" y="766" width="28" height="15" rx="4" fill="url(#grad)"/>
-  <text x="748" y="777" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Екатеринбург</text>
+  <text x="10" y="777" font-family="sans-serif" font-size="11.5" fill="#e6edf3">29. EASY hotel lavicon, Красная Поляна 4*</text>
+  <text x="440" y="777" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">606</text>
+  <rect x="390" y="766" width="40" height="15" rx="4" fill="url(#grad)"/>
+  <text x="748" y="777" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Сочи</text>
 
-  <text x="10" y="803" font-family="sans-serif" font-size="11.5" fill="#e6edf3">30. Отель &quot;SVET&quot;</text>
-  <text x="426" y="803" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">802</text>
-  <rect x="390" y="792" width="26" height="15" rx="4" fill="url(#grad)"/>
+  <text x="10" y="803" font-family="sans-serif" font-size="11.5" fill="#e6edf3">30. AZIMUT Сити Отель Санкт-Петербург</text>
+  <text x="439" y="803" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">594</text>
+  <rect x="390" y="792" width="39" height="15" rx="4" fill="url(#grad)"/>
   <text x="748" y="803" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#8b949e">Санкт-Петербург</text>
 </svg>

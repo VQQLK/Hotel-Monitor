@@ -24,44 +24,168 @@ _Снимок от **2026-12-30** · отелей с фондом 131+: 962 из
 <p align="center"><img src="assets/stats.svg" alt="KPI" width="740"></p>
 
 
-### 🏆 Топ-30 отелей России по номерному фонду
+### 🏆 Топ-30 отелей 3–5 звёзд по номерному фонду
 
 <p align="center"><img src="assets/top30.svg" alt="Топ-30" width="760"></p>
 
 | № | Отель | Город / регион | Номерной фонд | Кат. | Оператор / УК | Достоверность | Источники |
 |---:|---|---|---|---|---|---|---|
-| 1 | **Гостиничный комплекс ДВФУ корпуса 1.8, 1.9, 1.10, 1.11, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 6, 7, 8, 9, 10, 11** | Владивосток | `5 751` `████████████` | одна звезда | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
-| 2 | **Хостел &quot;Европа&quot;** | Елабуга | `3 528` `███████░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
-| 3 | **Город-отель «Бархатные сезоны» — «Александровский сад» (апарт-квартал)** | Сочи (пгт Сириус) | `2 908` `██████░░░░░░` | 3★ | Город-отель «Бархатные сезоны» | reported | [1](https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi) [2](https://travel.ru/hotel/russia/adler_sochi/apartamenty_aleksandrovskii_sad) [3](https://aleksandrovskij-sad.ru) |
-| 4 | **Хостел &quot;Ио&quot;** | Елабуга | `2 560` `█████░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
-| 5 | **Гостинично-оздоровительный комплекс &quot;Сочи Парк Отель&quot;** | Сочи | `2 418` `█████░░░░░░░` | три звезды | Mantera Group | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://sochiparkhotel.ru/about) [3](https://mantera.ru/active/hotels/sochi-park-hotel/) [4](https://sochi-park-otel.ru) |
-| 6 | **Гостинично-оздоровительный комплекс &quot;Спортивный квартал&quot; на 2212 номеров (в составе города-отеля &quot;Бархатные сезоны)** | Сочи | `2 212` `█████░░░░░░░` | три звезды | Город-отель «Бархатные сезоны» | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [3](https://bh-s.ru) [4](https://b-h-s.ru) [5](https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi) |
-| 7 | **Хостел &quot;Каллисто&quot; ** | Елабуга | `2 112` `████░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
-| 8 | **«Отель Космос Москва  ВДНХ» / «Cosmos Moscow VDNH Hotel».** | Москва | `1 644` `███░░░░░░░░░` | три звезды | Cosmos Hotel Group | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Космос_%28гостиница,_Москва%29) [3](https://yandex.ru/maps/org/cosmos_moskva_vdnkh_otel/1376154547) [4](https://www.hotelcosmos.ru) |
-| 9 | **Legenda морской курорт** | Сочи | `1 274` `███░░░░░░░░░` | четыре звезды | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;РОГСИБАЛ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
-| 10 | **Гостинично-оздоровительный комплекс «Семейный квартал»  на 1244 номера (в составе города-отеля «Бархатные сезоны»)** | Сочи | `1 244` `███░░░░░░░░░` | три звезды | Город-отель «Бархатные сезоны» | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [3](https://bh-s.ru) [4](https://b-h-s.ru) [5](https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi) |
-| 11 | **Гостинично-оздоровительный комплекс «Екатерининский квартал»  на 1232 номера (в составе города-отеля «Бархатные сезоны»)** | Сочи | `1 232` `███░░░░░░░░░` | три звезды | Город-отель «Бархатные сезоны» | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [3](https://bh-s.ru) |
-| 12 | **Комплекс апартаментов Красная Поляна 540** | Сочи | `1 204` `███░░░░░░░░░` | одна звезда | НЕПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО &quot;КРАСНАЯ ПОЛЯНА&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
-| 13 | **Cosmos Saint-Petersburg Pribaltiyskaya Hotel / Космос Санкт-Петербург Прибалтийская  отель** | Санкт-Петербург | `1 184` `██░░░░░░░░░░` | четыре звезды | Cosmos Hotel Group | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Прибалтийская_%28гостиница%29) |
-| 14 | **Отель «Ялта-Интурист»** | Ялта | `1 174` `██░░░░░░░░░░` | четыре звезды | Marins Hotels | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Ялта-Интурист) [3](https://101hotels.com/main/cities/yalta/yalta_inturist.html) [4](https://marinshotels.ru/yalta/) |
-| 15 | **Гостиница «Салют»** | Москва | `1 091` `██░░░░░░░░░░` | 4★ | — | verified | [1](https://hotelawards.ru/hotels/otel-salyut) [2](https://www.travelline.ru/blog/kak-upravlyat-prodazhami-otelya-v-1-000-nomerov-keys-gostinitsy-salyut) [3](https://hotelsalut.ru/about) |
-| 16 | **Гостиница «Гамма» АО ТГК «Измайлово»** | Москва | `1 046` `██░░░░░░░░░░` | три звезды | Измайлово Гамма-Дельта | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [3](https://www.izmailovo.ru) |
-| 17 | **Гостиничный комплекс «Альфа Сириус», кварталы «Морской», «Парковый», «Заповедный»** | Сочи | `1 041` `██░░░░░░░░░░` | нет категории | АВТОНОМНАЯ НЕКОММЕРЧЕСКАЯ ОРГАНИЗАЦИЯ &quot;КУЛЬТУРНЫЙ ЦЕНТР&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
-| 18 | **Туристский гостиничный комплекс &quot;Бета&quot;** | Москва | `1 010` `██░░░░░░░░░░` | три звезды | ТГК «Измайлово» | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [3](https://www.hotelbeta.ru) |
-| 19 | **Гостиница «Вега Измайлово Отель и Конгресс центр» АО ТГК «Вега» ** | Москва | `1 008` `██░░░░░░░░░░` | четыре звезды | ТГК «Измайлово» | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) |
-| 20 | **Оздоровительный комплекс &quot;Дагомыс&quot; (корпус &quot;Главный&quot;) ФГАУ &quot;ОК &quot;Дагомыс&quot; Управления делами Президента РФ** | Сочи | `1 003` `██░░░░░░░░░░` | четыре звезды | ФГАУ «Дагомыс» (Управление делами Президента РФ) | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://www.dagomys.ru/hotel) [3](https://hotelawards.ru/hotels/ozdorowitelnyy-kompleks-dagomys) |
-| 21 | **ГОСТИНИЦА «АЛЬФА» ООО «ТУРИСТСКО-ГОСТИНИЧНЫЙ КОМПЛЕКС «АЛЬФА»** | Москва | `985` `██░░░░░░░░░░` | четыре звезды | ТГК «Измайлово» | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ostrovok.ru/hotel/russia/moscow/mid7467385/izmailovo_alpha_hotel) [3](https://tophotels.ru/hotel/al22017) [4](https://alfa-hotel.ru) |
-| 22 | **Гостиница «Дельта» АО ТГК «Измайлово»** | Москва | `975` `██░░░░░░░░░░` | четыре звезды | Измайлово Гамма-Дельта | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [3](https://www.izmailovo.ru) [4](https://ostrovok.ru/hotel/russia/moscow/mid7402133/otel_izmailovo_delta) |
-| 23 | **Гостиничный комплекс &quot;Гамма Сириус&quot; / &quot;Gamma Sirius&quot;** | Сочи | `956` `██░░░░░░░░░░` | три звезды | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;КАМПУС.ФТ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
-| 24 | **Отель «Город Mira Family Resort &amp; SPA Anapa Miracleon 5*»** | Анапа | `948` `██░░░░░░░░░░` | пять звезд | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;АНАПСКОЕ ВЗМОРЬЕ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
-| 25 | **Гостиничный комплекс «Жемчужина»** | Сочи | `881` `██░░░░░░░░░░` | четыре звезды | АКЦИОНЕРНОЕ ОБЩЕСТВО &quot;ГОСТИНИЧНЫЙ КОМПЛЕКС &quot;ЖЕМЧУЖИНА&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://www.multitour.ru/hotel/krasnodar/sochi/zhemchuzhina) [3](https://www.zhem.ru) |
-| 26 | **Курортный отель «Усть-Качка»	** | Пермский край | `854` `██░░░░░░░░░░` | три звезды | ЗАКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО &quot;КУРОРТ УСТЬ-КАЧКА&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
-| 27 | **Гостиница «Отель Москва» ** | Санкт-Петербург | `843` `██░░░░░░░░░░` | четыре звезды | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://www.hotel-moscow.ru/about/) |
-| 28 | **COSMOS SAINT-PETERSBURG  PULKOVSKAYA HOTEL / КОСМОС САНКТ-ПЕТЕРБУРГ ПУЛКОВСКАЯ ОТЕЛЬ** | Санкт-Петербург | `842` `██░░░░░░░░░░` | четыре звезды | Cosmos Hotel Group | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ostrovok.ru/hotel/russia/st._petersburg/mid7597156/park_inn_pulkovskaia) [3](https://www.park-inn-pulkovskaya.ru/price) [4](https://www.tarispb.ru/widget_groups/orggroupsgethotel.php?hid=545) |
-| 29 | **Гостиница &quot;Новокольцовская&quot;** | Екатеринбург | `836` `██░░░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
-| 30 | **Отель &quot;SVET&quot;** | Санкт-Петербург | `802` `██░░░░░░░░░░` | три звезды | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 1 | **Город-отель «Бархатные сезоны» — «Александровский сад» (апарт-квартал)** | Сочи (пгт Сириус) | `2 908` `████████████` | 3★ | Город-отель «Бархатные сезоны» | reported | [1](https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi) [2](https://travel.ru/hotel/russia/adler_sochi/apartamenty_aleksandrovskii_sad) [3](https://aleksandrovskij-sad.ru) |
+| 2 | **Гостинично-оздоровительный комплекс &quot;Сочи Парк Отель&quot;** | Сочи | `2 418` `██████████░░` | три звезды | Mantera Group | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://sochiparkhotel.ru/about) [3](https://mantera.ru/active/hotels/sochi-park-hotel/) [4](https://sochi-park-otel.ru) |
+| 3 | **Гостинично-оздоровительный комплекс &quot;Спортивный квартал&quot; на 2212 номеров (в составе города-отеля &quot;Бархатные сезоны)** | Сочи | `2 212` `█████████░░░` | три звезды | Город-отель «Бархатные сезоны» | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [3](https://bh-s.ru) [4](https://b-h-s.ru) [5](https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi) |
+| 4 | **«Отель Космос Москва  ВДНХ» / «Cosmos Moscow VDNH Hotel».** | Москва | `1 644` `███████░░░░░` | три звезды | Cosmos Hotel Group | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Космос_%28гостиница,_Москва%29) [3](https://yandex.ru/maps/org/cosmos_moskva_vdnkh_otel/1376154547) [4](https://www.hotelcosmos.ru) |
+| 5 | **Legenda морской курорт** | Сочи | `1 274` `█████░░░░░░░` | четыре звезды | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;РОГСИБАЛ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 6 | **Гостинично-оздоровительный комплекс «Семейный квартал»  на 1244 номера (в составе города-отеля «Бархатные сезоны»)** | Сочи | `1 244` `█████░░░░░░░` | три звезды | Город-отель «Бархатные сезоны» | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [3](https://bh-s.ru) [4](https://b-h-s.ru) [5](https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi) |
+| 7 | **Гостинично-оздоровительный комплекс «Екатерининский квартал»  на 1232 номера (в составе города-отеля «Бархатные сезоны»)** | Сочи | `1 232` `█████░░░░░░░` | три звезды | Город-отель «Бархатные сезоны» | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [3](https://bh-s.ru) |
+| 8 | **Cosmos Saint-Petersburg Pribaltiyskaya Hotel / Космос Санкт-Петербург Прибалтийская  отель** | Санкт-Петербург | `1 184` `█████░░░░░░░` | четыре звезды | Cosmos Hotel Group | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Прибалтийская_%28гостиница%29) |
+| 9 | **Отель «Ялта-Интурист»** | Ялта | `1 174` `█████░░░░░░░` | четыре звезды | Marins Hotels | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Ялта-Интурист) [3](https://101hotels.com/main/cities/yalta/yalta_inturist.html) [4](https://marinshotels.ru/yalta/) |
+| 10 | **Гостиница «Салют»** | Москва | `1 091` `█████░░░░░░░` | 4★ | — | verified | [1](https://hotelawards.ru/hotels/otel-salyut) [2](https://www.travelline.ru/blog/kak-upravlyat-prodazhami-otelya-v-1-000-nomerov-keys-gostinitsy-salyut) [3](https://hotelsalut.ru/about) |
+| 11 | **Гостиница «Гамма» АО ТГК «Измайлово»** | Москва | `1 046` `████░░░░░░░░` | три звезды | Измайлово Гамма-Дельта | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [3](https://www.izmailovo.ru) |
+| 12 | **Туристский гостиничный комплекс &quot;Бета&quot;** | Москва | `1 010` `████░░░░░░░░` | три звезды | ТГК «Измайлово» | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [3](https://www.hotelbeta.ru) |
+| 13 | **Гостиница «Вега Измайлово Отель и Конгресс центр» АО ТГК «Вега» ** | Москва | `1 008` `████░░░░░░░░` | четыре звезды | ТГК «Измайлово» | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) |
+| 14 | **Оздоровительный комплекс &quot;Дагомыс&quot; (корпус &quot;Главный&quot;) ФГАУ &quot;ОК &quot;Дагомыс&quot; Управления делами Президента РФ** | Сочи | `1 003` `████░░░░░░░░` | четыре звезды | ФГАУ «Дагомыс» (Управление делами Президента РФ) | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://www.dagomys.ru/hotel) [3](https://hotelawards.ru/hotels/ozdorowitelnyy-kompleks-dagomys) |
+| 15 | **ГОСТИНИЦА «АЛЬФА» ООО «ТУРИСТСКО-ГОСТИНИЧНЫЙ КОМПЛЕКС «АЛЬФА»** | Москва | `985` `████░░░░░░░░` | четыре звезды | ТГК «Измайлово» | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ostrovok.ru/hotel/russia/moscow/mid7467385/izmailovo_alpha_hotel) [3](https://tophotels.ru/hotel/al22017) [4](https://alfa-hotel.ru) |
+| 16 | **Гостиница «Дельта» АО ТГК «Измайлово»** | Москва | `975` `████░░░░░░░░` | четыре звезды | Измайлово Гамма-Дельта | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [3](https://www.izmailovo.ru) [4](https://ostrovok.ru/hotel/russia/moscow/mid7402133/otel_izmailovo_delta) |
+| 17 | **Гостиничный комплекс &quot;Гамма Сириус&quot; / &quot;Gamma Sirius&quot;** | Сочи | `956` `████░░░░░░░░` | три звезды | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;КАМПУС.ФТ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 18 | **Отель «Город Mira Family Resort &amp; SPA Anapa Miracleon 5*»** | Анапа | `948` `████░░░░░░░░` | пять звезд | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;АНАПСКОЕ ВЗМОРЬЕ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 19 | **Гостиничный комплекс «Жемчужина»** | Сочи | `881` `████░░░░░░░░` | четыре звезды | АКЦИОНЕРНОЕ ОБЩЕСТВО &quot;ГОСТИНИЧНЫЙ КОМПЛЕКС &quot;ЖЕМЧУЖИНА&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://www.multitour.ru/hotel/krasnodar/sochi/zhemchuzhina) [3](https://www.zhem.ru) |
+| 20 | **Курортный отель «Усть-Качка»	** | Пермский край | `854` `████░░░░░░░░` | три звезды | ЗАКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО &quot;КУРОРТ УСТЬ-КАЧКА&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 21 | **Гостиница «Отель Москва» ** | Санкт-Петербург | `843` `███░░░░░░░░░` | четыре звезды | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://www.hotel-moscow.ru/about/) |
+| 22 | **COSMOS SAINT-PETERSBURG  PULKOVSKAYA HOTEL / КОСМОС САНКТ-ПЕТЕРБУРГ ПУЛКОВСКАЯ ОТЕЛЬ** | Санкт-Петербург | `842` `███░░░░░░░░░` | четыре звезды | Cosmos Hotel Group | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ostrovok.ru/hotel/russia/st._petersburg/mid7597156/park_inn_pulkovskaia) [3](https://www.park-inn-pulkovskaya.ru/price) [4](https://www.tarispb.ru/widget_groups/orggroupsgethotel.php?hid=545) |
+| 23 | **Отель &quot;SVET&quot;** | Санкт-Петербург | `802` `███░░░░░░░░░` | три звезды | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 24 | **Парк-отель «Лазурный берег»** | Анапа | `737` `███░░░░░░░░░` | четыре звезды | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 25 | **Гостиница &quot;Апарт-отель &quot;Ханой-Москва&quot; ** | Москва | `736` `███░░░░░░░░░` | четыре звезды | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 26 | **Гостиница «Plaza Garden Moscow WTC»    ПАО «ЦМТ»** | Москва | `727` `███░░░░░░░░░` | пять звезд | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 27 | **Гостиничный комплекс &quot;Bridge Resort&quot; / &quot;Бридж Резорт&quot;** | Сочи | `690` `███░░░░░░░░░` | четыре звезды | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 28 | **Образовательный центр &quot;Сириус&quot; (Гостиничный комплекс)** | Сочи | `630` `███░░░░░░░░░` | четыре звезды | ОБРАЗОВАТЕЛЬНЫЙ ФОНД &quot;ТАЛАНТ И УСПЕХ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 29 | **EASY hotel lavicon, Красная Поляна 4*** | Сочи | `606` `███░░░░░░░░░` | четыре звезды | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;ВАЛОР ПЛЮС&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 30 | **AZIMUT Сити Отель Санкт-Петербург** | Санкт-Петербург | `594` `██░░░░░░░░░░` | четыре звезды | АКЦИОНЕРНОЕ ОБЩЕСТВО &quot;ГОСТИНИЦА &quot;СОВЕТСКАЯ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
 
 > Ссылки в колонке «Источники» ведут на страницы, указанные как источник в data/seed/hotels.yaml.
+
+### 🗂 Категории объектов размещения
+
+| Категория | Объекты | Номера | Доля номеров | Полный список |
+|---|---:|---:|---:|---|
+| Отели 3, 4, 5 звёзд | 1 013 | 217 076 | 67.3% | [CSV](data/segments/stars345.csv) |
+| Отели 1, 2 звезды | 104 | 17 878 | 5.5% | [CSV](data/segments/stars12.csv) |
+| Кампусы, общежития и хостелы | 165 | 41 100 | 12.7% | [CSV](data/segments/hostel.csv) |
+| Другие объекты размещения | 241 | 46 482 | 14.4% | [CSV](data/segments/other.csv) |
+| **Всего** | **1 523** | **322 536** | 100% | |
+
+Звёзды — по полю «категория» реестра (или seed-файла), кампусы, общежития и хостелы — по названию и списку в src/core/segments.ts (даже при наличии звёзд); остальное — «другие». Выборка: объекты с фондом 100+ номеров; из реестра запрашивается только тип «Гостиница».
+
+<details><summary><b>Отели 1, 2 звезды: топ-30 по номерному фонду</b></summary>
+
+| № | Отель | Город / регион | Номерной фонд | Кат. | Оператор / УК | Достоверность | Источники |
+|---:|---|---|---|---|---|---|---|
+| 1 | **Комплекс апартаментов Красная Поляна 540** | Сочи | `1 204` `████████████` | одна звезда | НЕПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО &quot;КРАСНАЯ ПОЛЯНА&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 2 | **Гостинично-оздоровительный комплекс &quot;Сочи Парк Отель&quot; корпус 1, 2** | Сочи | `462` `█████░░░░░░░` | две звезды | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;СОЧИ-ПАРК ОТЕЛЬ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 3 | **Комплекс жилых помещений для персонала ООО «Газпром Поляна» Д.У.** | Сочи | `450` `████░░░░░░░░` | одна звезда | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;ГАЗПРОМ ПОЛЯНА&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 4 | **Санаторий ФГБУЗ МРЦ «Сергиевские минеральные воды» ФМБА России, Корпуса №3, №4, №10** | Самарская область | `333` `███░░░░░░░░░` | две звезды | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 5 | **Гостиница «Байкал»** | Москва | `318` `███░░░░░░░░░` | две звезды | АКЦИОНЕРНОЕ ОБЩЕСТВО &quot;ГОСТИНИЦА &quot;БАЙКАЛ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 6 | **ГОСТИНИЦА «ЭНЕРГЕТИК» ** | Санкт-Петербург | `292` `███░░░░░░░░░` | две звезды | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 7 | **Пансионат &quot;Приморский&quot;** | Краснодарский край | `292` `███░░░░░░░░░` | две звезды | АКЦИОНЕРНОЕ ОБЩЕСТВО ФИРМА &quot;ГЕЛЕНДЖИК-ОТЕЛЬ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 8 | **Гостиничный комплекс «НОВЫЙ СВЕТ»** | Судак | `266` `███░░░░░░░░░` | две звезды | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;НОВЫЙ СВЕТ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 9 | **Гостиница «Университетская» АНО &quot;Паломнический Центр&quot;** | Москва | `264` `███░░░░░░░░░` | две звезды | АВТОНОМНАЯ НЕКОММЕРЧЕСКАЯ ОРГАНИЗАЦИЯ ПАЛОМНИЧЕСКИЙ ЦЕНТР | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 10 | **Санаторий &quot;Восход, корпус № 7&quot;** | Алушта | `261` `███░░░░░░░░░` | две звезды | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 11 | **Гостиница &quot;Азия&quot;** | Благовещенск | `260` `███░░░░░░░░░` | две звезды | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;ПАРИЖ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 12 | **Гостиница &quot;Юг-Аэро&quot; ** | Сочи | `255` `███░░░░░░░░░` | две звезды | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 13 | **Филиал &quot;База отдыха &quot;Красная поляна&quot; ФГБУ &quot;СКК &quot;Сочинский&quot; МО РФ** | Сочи | `250` `██░░░░░░░░░░` | две звезды | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 14 | **База отдыха «ЮгРа»** | Краснодарский край | `234` `██░░░░░░░░░░` | одна звезда | Индивидуальный предприниматель Тихая Людмила Анатольевна | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 15 | **Гостиничный комплекс «Севастополь» корпус «Стандарт» АО &quot;Г/К &quot;Севастополь&quot; ** | Москва | `224` `██░░░░░░░░░░` | одна звезда | АКЦИОНЕРНОЕ ОБЩЕСТВО &quot;ГОСТИНИЧНЫЙ КОМПЛЕКС &quot;СЕВАСТОПОЛЬ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 16 | **Гостинично-жилой комплекс (корп.№4) ФГБОУ ВО в «Российская академия народного хозяйства и государственной службы при Президенте Российской Федерации»** | Москва | `216` `██░░░░░░░░░░` | две звезды | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 17 | **Филиал &quot;Санаторий &quot;Аврора&quot; (корпус № 3)** | Сочи | `210` `██░░░░░░░░░░` | одна звезда | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 18 | **Филиал &quot;Санаторий &quot;Лазурный берег&quot;** | Сочи | `209` `██░░░░░░░░░░` | две звезды | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 19 | **Пансионат &quot;Одиссея&quot;** | Анапа | `208` `██░░░░░░░░░░` | две звезды | Общество с ограниченной ответственностью &quot;Одиссея&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 20 | **Пансионат отдыха &quot;Энергетик&quot; АО пансионат отдыха &quot;Энергетик&quot;** | Геленджик | `206` `██░░░░░░░░░░` | две звезды | АКЦИОНЕРНОЕ ОБЩЕСТВО &quot;ПАНСИОНАТ ОТДЫХА &quot;ЭНЕРГЕТИК&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 21 | **Парк-отель «Южный берег» ООО &quot;Юг-3&quot;** | Ейск | `205` `██░░░░░░░░░░` | две звезды | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;ЮГ-3&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 22 | **Акционерное общество &quot;Ателика Хотел Групп&quot; Обособленное подразделение &quot;Горизонт Алушта&quot;** | Алушта | `198` `██░░░░░░░░░░` | две звезды | АКЦИОНЕРНОЕ ОБЩЕСТВО &quot;АТЕЛИКА ХОТЕЛ ГРУПП&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 23 | ** ООО «Гостиница «Факел»** | Оренбург | `196` `██░░░░░░░░░░` | две звезды | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;ГОСТИНИЦА &quot;ФАКЕЛ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 24 | **Пансионат «Приазовье» АО «Пансионат «Приазовье»** | Ейск | `193` `██░░░░░░░░░░` | две звезды | АКЦИОНЕРНОЕ ОБЩЕСТВО &quot;ПАНСИОНАТ &quot;ПРИАЗОВЬЕ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 25 | **Пансионат ”Золотой Берег”** | Феодосия | `185` `██░░░░░░░░░░` | одна звезда | АКЦИОНЕРНОЕ ОБЩЕСТВО &quot;ПАНСИОНАТ &quot;ЗОЛОТОЙ БЕРЕГ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 26 | **ПАНСИОНАТ «БУРЕВЕСТНИК» 1 КОРПУС** | Нижегородская область | `184` `██░░░░░░░░░░` | две звезды | ОТКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО &quot;ПАНСИОНАТ &quot;БУРЕВЕСТНИК&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 27 | **Матур** | Евпатория | `182` `██░░░░░░░░░░` | две звезды | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;МАТУР&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 28 | **БАЗА ОТДЫХА &quot;СОКОЛ&quot;** | Тверская область | `180` `██░░░░░░░░░░` | две звезды | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;СОКОЛ-ПЛЮС&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 29 | **санаторий-профилакторий &quot;Родник&quot; АО &quot;АНХК&quot;** | Ангарск | `179` `██░░░░░░░░░░` | две звезды | АКЦИОНЕРНОЕ ОБЩЕСТВО &quot;АНГАРСКАЯ НЕФТЕХИМИЧЕСКАЯ КОМПАНИЯ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 30 | **АО&quot;ТЕХНОПАРК &quot;САРОВ&quot; Гостиница** | Саров | `177` `██░░░░░░░░░░` | две звезды | АКЦИОНЕРНОЕ ОБЩЕСТВО &quot;ТЕХНОПАРК &quot;САРОВ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+
+</details>
+
+<details><summary><b>Кампусы, общежития и хостелы: топ-30 по номерному фонду</b></summary>
+
+| № | Отель | Город / регион | Номерной фонд | Кат. | Оператор / УК | Достоверность | Источники |
+|---:|---|---|---|---|---|---|---|
+| 1 | **Гостиничный комплекс ДВФУ корпуса 1.8, 1.9, 1.10, 1.11, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 6, 7, 8, 9, 10, 11** | Владивосток | `5 751` `████████████` | одна звезда | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 2 | **Хостел &quot;Европа&quot;** | Елабуга | `3 528` `███████░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 3 | **Хостел &quot;Ио&quot;** | Елабуга | `2 560` `█████░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 4 | **Хостел &quot;Каллисто&quot; ** | Елабуга | `2 112` `████░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 5 | ** Межуниверситетский кампус Южный Урал. Корпус А6** | Челябинск | `705` `█░░░░░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;ОТЕЛЬНЫЕ РЕШЕНИЯ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 6 | **Хостел «Фуд Сити»** | Москва | `589` `█░░░░░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;МОСПЕК&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 7 | **Хостел &quot;Новотранс Коливинг&quot; ** | Ленинградская область | `494` `█░░░░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 8 | **хостел &quot;Пирамида&quot;** | Елабуга | `484` `█░░░░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 9 | **ИТ-Кампус НЕЙМАРК. Гостиница** | Нижний Новгород | `475` `█░░░░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 10 | **Хостел «Выборгская»** | Санкт-Петербург | `471` `█░░░░░░░░░░░` | нет категории | Индивидуальный предприниматель Зимин К.С. | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 11 | **хостел «Alabuga Hostel-3»** | Елабуга | `415` `█░░░░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 12 | **Хостел «Коньково-отель»** | Москва | `406` `█░░░░░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;ЭЛИСПРОФИ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 13 | **Хостел &quot;Комфорт Плюс&quot;** | Москва | `375` `█░░░░░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;КОМФОРТ-ПЛЮС&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 14 | **Хостел &quot;Мосхост&quot;** | Москва | `371` `█░░░░░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;МОСХОСТ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 15 | **Хостел &quot;Мосхост&quot;** | Москва | `365` `█░░░░░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;МОСХОСТ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 16 | ** Межуниверситетский кампус Южный Урал. Корпус 7А** | Челябинск | `345` `█░░░░░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;ОТЕЛЬНЫЕ РЕШЕНИЯ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 17 | **Межуниверситетский кампус Южный Урал. Корпус А2** | Челябинск | `345` `█░░░░░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;ОТЕЛЬНЫЕ РЕШЕНИЯ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 18 | **Межуниверситетский кампус Южный Урал. Корпус А4** | Челябинск | `345` `█░░░░░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;ОТЕЛЬНЫЕ РЕШЕНИЯ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 19 | **Хостел &quot;Ковчег&quot;** | Москва | `308` `█░░░░░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;КОВЧЕГ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 20 | **Хостел &quot;Теремок&quot;** | Москва | `294` `█░░░░░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;ТЕРЕМОК&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 21 | **Хостел &quot;Ковчег&quot;** | Москва | `289` `█░░░░░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;ДОМ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 22 | **Хостел «Цитрон»** | Москва | `281` `█░░░░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 23 | **Хостел &quot;Гарденер&quot;** | Москва | `272` `█░░░░░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;ДЕРЖАВА&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 24 | **Хостел &quot;МАГИСТР&quot;** | Москва | `249` `█░░░░░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;КОНЦЕПТ ПРО&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 25 | **Хостел «РЕСУРС»** | Москва | `249` `█░░░░░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;СТ-РЕСУРС&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 26 | **Хостел Уютный дом** | Ярославль | `240` `█░░░░░░░░░░░` | нет категории | ИП Вагатова Найля Кабировна | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 27 | **Хостел «Ольгино», ООО «Сититель Отель Групп Ольгино»** | Санкт-Петербург | `223` `█░░░░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 28 | **Хостел «Хостел1.рф»** | Дзержинский | `220` `█░░░░░░░░░░░` | одна звезда | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 29 | **Хостел &quot;Дом&quot;** | Москва | `213` `█░░░░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 30 | **Хостел &quot;Мосгорсон&quot;** | Москва | `213` `█░░░░░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;МОСГОРСОН&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+
+</details>
+
+<details><summary><b>Другие объекты размещения: топ-30 по номерному фонду</b></summary>
+
+| № | Отель | Город / регион | Номерной фонд | Кат. | Оператор / УК | Достоверность | Источники |
+|---:|---|---|---|---|---|---|---|
+| 1 | **Гостиничный комплекс «Альфа Сириус», кварталы «Морской», «Парковый», «Заповедный»** | Сочи | `1 041` `████████████` | нет категории | АВТОНОМНАЯ НЕКОММЕРЧЕСКАЯ ОРГАНИЗАЦИЯ &quot;КУЛЬТУРНЫЙ ЦЕНТР&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 2 | **Гостиница &quot;Новокольцовская&quot;** | Екатеринбург | `836` `██████████░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 3 | **Комплекс апартаментов СФУ** | Красноярск | `723` `████████░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 4 | **«VALO Business» («ВАЛО Бизнес») секции 6 и 7** | Санкт-Петербург | `682` `████████░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;ВАЛО СЕРВИС&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 5 | **Мастерская управления &quot;Сенеж&quot;** | Солнечногорск | `673` `████████░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 6 | **Комплекс апартаментов СФУ** | Красноярск | `672` `████████░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 7 | **Комплекс апартаментов Сибирский федеральный университет** | Красноярск | `664` `████████░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 8 | **Гостиница «Восток»** | Москва | `612` `███████░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;ОСТРОВОК&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 9 | **Гостиница «Школа «ЛЕТОВО»** | Москва | `556` `██████░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 10 | **Гостиница &quot;Деревня Универсиады&quot; ФГБОУ ВО &quot;Поволжский университет физической культуры, спорта и туризма&quot;** | Казань | `500` `██████░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 11 | **Гостиница &quot;Отрадная&quot;** | Севастополь | `500` `██████░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 12 | **Комплекс апартаментов СФУ** | Красноярск | `495` `██████░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 13 | **Комплекс апартаментов «АВИА-АПАРТ»** | Москва | `485` `██████░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 14 | **Гостиница &quot;Сигма Сириус&quot; / &quot;Sigma Sirius&quot; (Квартал А)** | Сочи | `451` `█████░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;КАМПУС.ФТ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 15 | **Гостиница &quot;Диск:&quot;** | Москва | `427` `█████░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;Т-КЛАСТЕР&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 16 | **Санаторий «Янтарный берег»** | Светлогорск | `405` `█████░░░░░░░` | — | — | reported | [1](https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi) |
+| 17 | **Отель-санаторий «Зеленая роща»** | Уфа | `404` `█████░░░░░░░` | — | — | reported | [1](https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi) |
+| 18 | **Mantera Supreme Seaside** | Сочи (пгт Сириус) | `400` `█████░░░░░░░` | — | Mantera Group | reported | [1](https://mantera.ru/active/hotels/mantera-supreme-seaside/) [2](https://manterasupreme.ru) |
+| 19 | **Студенческий оздоровительно-спортивный комплекс &quot;Радуга&quot; Донского государственного технического университета** | Геленджик | `393` `█████░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 20 | **«Гостиница МГПУ на Ярославке»** | Москва | `390` `████░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 21 | **Парк Отель «Солнечный» ООО «ЛУЧИ СОЛНЦА»** | Солнечногорск | `375` `████░░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;ЛУЧИ СОЛНЦА&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 22 | **Комплекс апартаментов «Устиа» ** | Сосновый Бор | `367` `████░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 23 | **Филиал клинический санаторий &quot;Марфинский&quot; ФГБУ &quot;СКК &quot;Подмосковье&quot; МО РФ ** | Мытищи | `353` `████░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 24 | **AZIMUT Парк Отель Переславль&quot;** | Ярославская область | `353` `████░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 25 | **Гостиница &quot;ПРОМЕТЕЙ&quot;** | Москва | `350` `████░░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;ПРОМЕТЕЙ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 26 | **Дом студентов** | Санкт-Петербург | `348` `████░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 27 | **Филиал дом отдыха &quot;Подмосковье&quot; ФГБУ &quot;СКК &quot;Подмосковье&quot; МО РФ** | Мытищи | `345` `████░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 28 | **Гостиница &quot;Дружба&quot;** | Москва | `332` `████░░░░░░░░` | нет категории | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;ХОЛИДЭЙС&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 29 | **Комплекс апартаментов СФУ** | Красноярск | `332` `████░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 30 | **Комплекс зданий гостиничного типа «Студенческий квартал»,** | Москва | `323` `████░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+
+</details>
+
 
 ### 🏙 География: города и фонды
 

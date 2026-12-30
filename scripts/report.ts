@@ -5,6 +5,7 @@
  *
  *   npx tsx scripts/report.ts
  */
+import { SEGMENTS, bySegment } from '../src/core/segments';
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -91,7 +92,7 @@ function svgTopChart(stats: ReportStats, topN = 30): string {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
 <defs><linearGradient id="grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${C.barFrom}"/><stop offset="1" stop-color="${C.barTo}"/></linearGradient></defs>
 <rect width="${W}" height="${H}" rx="12" fill="${C.bg}"/>
-<text x="14" y="22" font-family="sans-serif" font-size="14" font-weight="700" fill="${C.text}">Топ-${Math.min(topN, rows.length)} отелей по номерному фонду</text>${parts.join('\n')}
+<text x="14" y="22" font-family="sans-serif" font-size="14" font-weight="700" fill="${C.text}">Топ-${Math.min(topN, rows.length)} отелей 3–5★ по номерному фонду</text>${parts.join('\n')}
 </svg>\n`;
 }
 
@@ -135,6 +136,42 @@ function svgByOperator(stats: ReportStats): string {
 <rect width="${W}" height="${H}" rx="12" fill="${C.bg}"/>
 <text x="14" y="22" font-family="sans-serif" font-size="14" font-weight="700" fill="${C.text}">Операторы / сети: номерной фонд под управлением</text>${parts.join('\n')}
 </svg>\n`;
+}
+
+// ---------- Категории ----------
+
+function segmentSection(stats: ReportStats, hotels: Hotel[]): string {
+  const groups = bySegment(hotels);
+  const total = hotels.reduce((n, h) => n + (h.rooms ?? 0), 0);
+  const rows = SEGMENTS.map(({ key, label }) => {
+    const list = groups[key];
+    const rooms = list.reduce((n, h) => n + (h.rooms ?? 0), 0);
+    return `| ${label} | ${fmt(list.length)} | ${fmt(rooms)} | ${total ? ((rooms / total) * 100).toFixed(1) : '0.0'}% | [CSV](data/segments/${key}.csv) |`;
+  });
+  const details = SEGMENTS.filter((x) => x.key !== 'stars345').map(
+    ({ key, label }) => `<details><summary><b>${label}: топ-30 по номерному фонду</b></summary>\n\n${top30Table({ ...stats, top30: groups[key].slice(0, 30) })}\n\n</details>`,
+  );
+  return `| Категория | Объекты | Номера | Доля номеров | Полный список |
+|---|---:|---:|---:|---|
+${rows.join('\n')}
+| **Всего** | **${fmt(hotels.length)}** | **${fmt(total)}** | 100% | |
+
+Звёзды — по полю «категория» реестра (или seed-файла), кампусы, общежития и хостелы — по названию и списку в src/core/segments.ts (даже при наличии звёзд); остальное — «другие». Выборка: объекты с фондом 100+ номеров; из реестра запрашивается только тип «Гостиница».
+
+${details.join('\n\n')}
+`;
+}
+
+/** Полные списки по категориям (CSV с BOM для Excel). */
+function writeSegmentCsv(hotels: Hotel[]): void {
+  const dir = resolve(dirname(HOTELS_PATH), 'segments');
+  mkdirSync(dir, { recursive: true });
+  const q = (v: unknown) => `"${String(v ?? '').replace(/"/g, '""')}"`;
+  const groups = bySegment(hotels);
+  for (const { key } of SEGMENTS) {
+    const rows = groups[key].map((h) => [h.id, h.name, h.city, h.region, h.rooms, h.category, h.operator, h.ownerName, h.ownerInn].map(q).join(','));
+    writeFileSync(resolve(dir, `${key}.csv`), '\uFEFF' + ['id,name,city,region,rooms,category,operator,owner_name,owner_inn', ...rows].join('\n') + '\n', 'utf-8');
+  }
 }
 
 // ---------- Markdown ----------
@@ -280,7 +317,7 @@ _Снимок от **${stats.updatedAt}** · отелей с фондом 131+: 
 <p align="center"><img src="assets/stats.svg" alt="KPI" width="740"></p>
 
 `);
-  parts.push(`### 🏆 Топ-30 отелей России по номерному фонду
+  parts.push(`### 🏆 Топ-30 отелей 3–5 звёзд по номерному фонду
 
 <p align="center"><img src="assets/top30.svg" alt="Топ-30" width="760"></p>
 
@@ -288,6 +325,7 @@ ${top30Table(stats)}
 
 > Ссылки в колонке «Источники» ведут на страницы, указанные как источник в data/seed/hotels.yaml.
 `);
+  parts.push(`### 🗂 Категории объектов размещения\n\n${segmentSection(stats, hotels)}\n`);
   if (stats.byCityTop.length) {
     parts.push(`### 🏙 География: города и фонды
 
@@ -322,6 +360,8 @@ function main(): void {
     ? (JSON.parse(readFileSync(RUN_PATH, 'utf-8')) as CollectRunStats)
     : null;
   const stats = buildStats(snap.hotels, 30);
+  stats.top30 = bySegment(snap.hotels).stars345.slice(0, 30); // главный рейтинг — только 3–5★
+  writeSegmentCsv(snap.hotels);
 
   mkdirSync(ASSETS_DIR, { recursive: true });
   writeFileSync(resolve(ASSETS_DIR, 'stats.svg'), svgKpi(stats), 'utf-8');
