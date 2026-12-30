@@ -195,3 +195,21 @@ describe('FSA end of list', () => {
     expect(result.errors).toBe(1);
   });
 });
+
+describe('FSA tail sweep', () => {
+  it('reads objects that large pages do not return', async () => {
+    vi.stubGlobal('fetch', vi.fn(async (input: unknown) => {
+      const url = new URL(String(input));
+      if (!url.pathname.endsWith('/showcase')) return jsonResponse({ summaryApartmentCount: 200 });
+      const page = url.searchParams.get('page');
+      const small = url.searchParams.get('limit') === '100';
+      return jsonResponse({ data: page === '1' ? (small ? [item('1'), item('2')] : [item('1')]) : [], total: 2 });
+    }));
+
+    const result = await collectFsa({ config, pageSize: 500, hotelTypeId: 1, minRoomsFunnel: 100 });
+
+    expect(result.completed).toBe(true);
+    expect(result.processedHotels).toBe(2);
+    expect(result.hotels.map((h) => h.id).sort()).toEqual(['fsa:1', 'fsa:2']);
+  });
+});

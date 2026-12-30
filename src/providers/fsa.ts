@@ -212,6 +212,33 @@ export interface CollectFsaResult {
   completed: boolean;
 }
 
+// Страницы по 500 не отдают конец списка (проверено 30.12.2026): дочитываем его страницами по 100.
+async function sweepTail(options: CollectFsaOptions, processed: number, add: (h: Hotel) => void): Promise<number> {
+  const { config, pageSize, hotelTypeId } = options;
+  const small = Math.min(100, pageSize);
+  const last = Math.ceil(processed / pageSize);
+  const from = Math.max(1, last - 1);
+  const seen = new Set<string>();
+  for (let p = from; p <= last; p++) {
+    for (const item of (await fetchShowcasePage(p, pageSize, hotelTypeId, config)).data) seen.add(item.id);
+  }
+  let found = 0;
+  const first = Math.floor(((from - 1) * pageSize) / small) + 1;
+  for (let p = first; p < first + 100; p++) {
+    const { data } = await fetchShowcasePage(p, small, hotelTypeId, config);
+    if (data.length === 0) break;
+    for (const item of data) {
+      if (seen.has(item.id)) continue;
+      seen.add(item.id);
+      found++;
+      const rooms = (await fetchDrawer(item.id, config))?.summaryApartmentCount ?? null;
+      if (rooms !== null && Number.isFinite(rooms)) add(fsaItemToHotel(item, rooms));
+    }
+  }
+  console.warn(`[fsa] хвост списка: дочитано ${found} объектов`);
+  return found;
+}
+
 export async function collectFsa(
   options: CollectFsaOptions,
 ): Promise<CollectFsaResult> {
@@ -260,6 +287,14 @@ export async function collectFsa(
 
       if (!response || !Array.isArray(response.data)) {
         throw new Error(`Invalid FSA response on page ${page}`);
+      }
+
+      if (response.data.length === 0 && typeof response.total === "number" && response.total > processedHotels) {
+        processedHotels += await sweepTail(options, processedHotels, (hotel) => {
+          const index = hotels.findIndex((h) => h.id === hotel.id);
+          if (index >= 0) hotels[index] = hotel;
+          else hotels.push(hotel);
+        });
       }
 
       if (
