@@ -39,13 +39,19 @@ export function matchKey(name: string, city?: string | null): string {
     for (const ch of s.toLowerCase()) out += TRANSLIT[ch] ?? ch;
     return out;
   };
-  const norm = translit(name)
-    .replace(/[^a-z0-9\s]/g, ' ')
-    .split(/\s+/)
-    .filter((w) => w.length > 1 && !TYPE_WORDS.has(w))
-    .join(' ');
-  const cityPart = city ? translit(city).replace(/[^a-z0-9\s]/g, ' ').split(/\s+/).filter(Boolean).slice(0, 1).join('') : '';
+  const words = translit(name).replace(/[^a-z0-9\s]/g, ' ').split(/\s+/).filter(Boolean);
+  const meaningful = words.filter((w) => w.length > 1 && !TYPE_WORDS.has(w));
+  // «Парк Отель» и «Гранд Отель» состоят из типовых слов — тогда берём название целиком
+  const norm = (meaningful.length ? meaningful : words).join(' ');
+  // всё до скобки/запятой: «Сочи (пгт Сириус)» -> sochi, «Нижний Новгород» -> nizhniynovgorod
+  const cityPart = city ? translit(city.split(/[(,]/)[0]).replace(/[^a-z0-9]/g, '') : '';
   return `${norm}|${cityPart}`;
+}
+
+/** Город из адреса вида «…, г. Москва, …». Если не распознан — null (не угадываем). */
+export function cityFromAddress(address?: string | null): string | null {
+  const m = address?.match(/(?:^|[,;]\s*)(?:г\.\s*|г\s+|город\s+)([А-ЯЁ][А-Яа-яЁё -]*?)\s*(?=[,;]|$)/);
+  return m ? m[1] : null;
 }
 
 /** Текущая дата в ISO (YYYY-MM-DD), безопасно для тестов через параметр. */

@@ -1,0 +1,53 @@
+# Верифицированные данные операторов (официальные источники)
+# Обновлять при изменении портфеля
+operators:
+  - name: "Cosmos Hotel Group"
+    hotels: 55
+    rooms: 12000
+    source: "https://topfranchise.ru/products/franshiza-cosmos-hotel-group-federalnyy-gostinichnyy-operator/"
+    verified_at: "2026-12-29"
+  - name: "Город-отель «Бархатные сезоны»"
+    hotels: null
+    rooms: 7596
+    source: "seed/hotels.yaml"
+    verified_at: "2026-12-29"
+  - name: "Marins Hotels"
+    hotels: null
+    rooms: 2293
+    source: "seed/hotels.yaml"
+    verified_at: "2026-12-29"
+  - name: "ТГК «Измайлово»"
+    hotels: null
+    rooms: 2957
+    source: "seed/hotels.yaml"
+    verified_at: "2026-12-29"
+  - name: "Mantera Group"
+    hotels: null
+    rooms: 3280
+    source: "seed/hotels.yaml"
+    verified_at: "2026-12-29"
+  - name: "Измайлово Гамма-Дельта"
+    hotels: null
+    rooms: 2049
+    source: "seed/hotels.yaml"
+    verified_at: "2026-12-29"
+  - name: "ФГАУ «Дагомыс» (Управление делами Президента РФ)"
+    hotels: null
+    rooms: 1003
+    source: "seed/hotels.yaml"
+    verified_at: "2026-12-29"
+  - name: "Alean Collection"
+    hotels: null
+    rooms: 798
+    source: "seed/hotels.yaml"
+    verified_at: "2026-12-29"
+  - name: "Radisson Hotel Group"
+    hotels: null
+    rooms: 500
+    source: "seed/hotels.yaml"
+    verified_at: "2026-12-29"
+  - name: "AZIMUT Hotels"
+    hotels: null
+    rooms: 496
+    source: "seed/hotels.yaml"
+    verified_at: "2026-12-29"

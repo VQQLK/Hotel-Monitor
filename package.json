@@ -8,14 +8,15 @@
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
-    "collect": "tsx scripts/collect.ts --provider auto",
+    "collect": "tsx scripts/collect.ts",
     "collect:seed": "tsx scripts/collect.ts --provider seed",
     "report": "tsx scripts/report.ts",
     "pipeline": "npm run collect && npm run report",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "db:migrate:local": "wrangler d1 migrations apply hotel-monitor-db --local",
-    "db:migrate:remote": "wrangler d1 migrations apply hotel-monitor-db --remote"
+    "db:migrate:remote": "wrangler d1 migrations apply hotel-monitor-db --remote",
+    "collect:fsa": "tsx scripts/collect.ts --provider fsa"
   },
   "devDependencies": {
     "@cloudflare/vitest-plugin": "^1.0.0",

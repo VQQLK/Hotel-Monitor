@@ -6,7 +6,14 @@
  * auto: пробует реестр ФСА (короткая проба); при недоступности — seed + предыдущий снимок.
  * Результат: data/hotels.json, data/hotels.csv, data/last-run.json.
  */
-import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
+import {
+  mkdirSync,
+  readFileSync,
+  writeFileSync,
+  existsSync,
+  renameSync,
+  unlinkSync,
+} from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { CollectRunStats, Hotel } from '../src/core/types';
@@ -14,6 +21,8 @@ import { mergeLists, sortByRooms, filterByRooms } from '../src/core/merge';
 import { diffSnapshots } from '../src/core/stats';
 import { loadSeedFile, enrichFromSeed } from '../src/providers/seed';
 import { collectFsa, type FsaClientConfig } from '../src/providers/fsa';
+import { parseCollectorProvider } from '../src/core/collector-args';
+import { configureNodeProxy } from '../src/services/node-proxy';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_DIR = resolve(ROOT, process.env.HM_DATA_DIR ?? 'data');
@@ -21,6 +30,7 @@ const SEED_PATH = resolve(DATA_DIR, 'seed/hotels.yaml');
 const HOTELS_PATH = resolve(DATA_DIR, 'hotels.json');
 const CSV_PATH = resolve(DATA_DIR, 'hotels.csv');
 const RUN_PATH = resolve(DATA_DIR, 'last-run.json');
+const FSA_CHECKPOINT_PATH = resolve(DATA_DIR, 'fsa-checkpoint.json');
 
 // Воронка: в БД/снимок попадают объекты с фондом >= FUNNEL_MIN.
 // Целевой порог проекта — 131 номер (методология); воронка шире, 100,
@@ -33,6 +43,7 @@ const PAGE_SIZE = Number(process.env.PAGE_SIZE ?? 500);
 const REQUEST_DELAY_MS = Number(process.env.REQUEST_DELAY_MS ?? 200);
 const FSA_PROBE_TIMEOUT_MS = Number(process.env.FSA_PROBE_TIMEOUT_MS ?? 8000);
 const FSA_MAX_PAGES = Number(process.env.FSA_MAX_PAGES ?? 200);
+const PROVIDER = parseCollectorProvider(process.argv.slice(2));
 
 function log(msg: string): void {
   console.log(`[${new Date().toISOString()}] ${msg}`);
@@ -50,10 +61,94 @@ function readSnapshot(): Hotel[] {
     const hotels = Array.isArray(parsed) ? parsed : parsed.hotels;
     return (hotels ?? []).filter((h) => h && typeof h.id === 'string' && Array.isArray(h.sources));
   } catch (e) {
-    console.warn('Снимок повреждён, начинаем с пустого:', e instanceof Error ? e.message : e);
-    return [];
+    throw new Error(`Снимок повреждён, сбор остановлен: ${e instanceof Error ? e.message : e}`);
   }
 }
+
+
+interface FsaCheckpoint {
+  version: 1;
+  origin: string;
+  pageSize: number;
+  hotelTypeId: number;
+  minRoomsFunnel: number;
+  nextPage: number;
+  processedPages: number;
+  processedHotels: number;
+  hotels: Hotel[];
+  updatedAt: string;
+}
+
+function writeJsonAtomic(filePath: string, value: unknown): void {
+  mkdirSync(dirname(filePath), { recursive: true });
+
+  const temporaryPath = `${filePath}.tmp-${process.pid}`;
+
+  writeFileSync(
+    temporaryPath,
+    JSON.stringify(value, null, 2) + '\n',
+    'utf-8',
+  );
+
+  renameSync(temporaryPath, filePath);
+}
+
+function readFsaCheckpoint(): FsaCheckpoint | null {
+  if (!existsSync(FSA_CHECKPOINT_PATH)) {
+    return null;
+  }
+
+  let checkpoint: FsaCheckpoint;
+
+  try {
+    checkpoint = JSON.parse(
+      readFileSync(FSA_CHECKPOINT_PATH, 'utf-8'),
+    ) as FsaCheckpoint;
+  } catch {
+    throw new Error(
+      'FSA checkpoint unreadable. Inspect it before continuing.',
+    );
+  }
+
+  if (
+    checkpoint.version !== 1 ||
+    !Array.isArray(checkpoint.hotels) ||
+    !Number.isInteger(checkpoint.nextPage) ||
+    checkpoint.nextPage < 1 ||
+    !Number.isInteger(checkpoint.processedPages) ||
+    !Number.isInteger(checkpoint.processedHotels)
+  ) {
+    throw new Error('FSA checkpoint structure is invalid.');
+  }
+
+  const expected = {
+    origin: FSA_ORIGIN,
+    pageSize: PAGE_SIZE,
+    hotelTypeId: HOTEL_TYPE_ID,
+    minRoomsFunnel: FUNNEL_MIN,
+  };
+
+  for (const [key, value] of Object.entries(expected)) {
+    if (checkpoint[key as keyof FsaCheckpoint] !== value) {
+      throw new Error(
+        `Checkpoint configuration mismatch: ${key}. ` +
+        'Use original settings or explicitly reset the checkpoint.',
+      );
+    }
+  }
+
+  if (!checkpoint.hotels.every(
+    (hotel) =>
+      hotel &&
+      typeof hotel.id === 'string' &&
+      Array.isArray(hotel.sources),
+  )) {
+    throw new Error('Checkpoint contains invalid hotel records.');
+  }
+
+  return checkpoint;
+}
+
 
 async function probeFsa(config: FsaClientConfig): Promise<boolean> {
   // Любой HTTP-ответ (в т.ч. 4xx) = хост достижим; гео-блокировка выглядит как таймаут TCP.
@@ -78,9 +173,16 @@ async function collect(): Promise<{ hotels: Hotel[]; providers: CollectRunStats[
   const config: FsaClientConfig = {
     origin: FSA_ORIGIN,
     delayMs: REQUEST_DELAY_MS,
-    proxyUrl: FSA_PROXY_URL || undefined,
+
   };
-  const provider = process.argv.includes('--seed') ? 'seed' : process.argv.includes('--fsa') ? 'fsa' : 'auto';
+  const provider = PROVIDER;
+
+  if (process.argv.includes('--reset-checkpoint')) {
+    if (existsSync(FSA_CHECKPOINT_PATH)) {
+      unlinkSync(FSA_CHECKPOINT_PATH);
+      log('FSA checkpoint explicitly reset.');
+    }
+  }
 
   if (provider === 'fsa' || provider === 'auto') {
     const t0 = Date.now();
@@ -89,16 +191,66 @@ async function collect(): Promise<{ hotels: Hotel[]; providers: CollectRunStats[
       providers.push({ provider: 'fsa', ok: false, hotels: 0, error: `недоступен (проба ${FSA_PROBE_TIMEOUT_MS} мс; реестр отвечает только с РФ-IP)`, durationMs: Date.now() - t0 });
       if (provider === 'fsa') throw new Error('FSA недоступен; запустите из РФ или через FSA_PROXY_URL');
     } else {
-      log('FSA доступен — запускаю полный обход витрины…');
+      const checkpoint = readFsaCheckpoint();
+
+      log(
+        checkpoint
+          ? `Возобновляю FSA со страницы ${checkpoint.nextPage}…`
+          : 'Начинаю полный обход реестра ФСА…',
+      );
+
       const result = await collectFsa({
         config,
         pageSize: PAGE_SIZE,
         hotelTypeId: HOTEL_TYPE_ID,
         minRoomsFunnel: FUNNEL_MIN,
         maxPages: FSA_MAX_PAGES,
-        onProgress: (p) => log(`страница ${p.page}: ${p.processed} обработано, ${p.candidates} кандидатов`),
+
+        startPage: checkpoint?.nextPage ?? 1,
+        initialHotels: checkpoint?.hotels ?? [],
+        initialProcessedPages: checkpoint?.processedPages ?? 0,
+        initialProcessedHotels: checkpoint?.processedHotels ?? 0,
+
+        onProgress: (p) => {
+          writeJsonAtomic(FSA_CHECKPOINT_PATH, {
+            version: 1,
+            origin: FSA_ORIGIN,
+            pageSize: PAGE_SIZE,
+            hotelTypeId: HOTEL_TYPE_ID,
+            minRoomsFunnel: FUNNEL_MIN,
+            nextPage: p.nextPage,
+            processedPages: p.processedPages,
+            processedHotels: p.processedHotels,
+            hotels: p.hotels,
+            updatedAt: new Date().toISOString(),
+          } satisfies FsaCheckpoint);
+
+          log(
+            `страница ${p.page}: ${p.processedHotels} обработано, ` +
+            `${p.candidates} кандидатов; checkpoint → ${p.nextPage}`,
+          );
+        },
       });
-      providers.push({ provider: 'fsa', ok: result.completed, hotels: result.hotels.length, error: result.errors ? `ошибок: ${result.errors}` : undefined, durationMs: Date.now() - t0 });
+
+      const scanSucceeded = result.completed && result.errors === 0;
+
+      providers.push({
+        provider: 'fsa',
+        ok: scanSucceeded,
+        hotels: result.hotels.length,
+        error: scanSucceeded
+          ? undefined
+          : `неполный сбор: страниц ${result.processedPages}, ошибок ${result.errors}`,
+        durationMs: Date.now() - t0,
+      });
+
+      if (!scanSucceeded) {
+        throw new Error(
+          'FSA scan incomplete. The canonical hotel snapshot was not published. ' +
+          'Retry with the same settings to resume from the last completed page.',
+        );
+      }
+
       hotels = mergeLists(hotels, result.hotels);
     }
   }
@@ -158,16 +310,26 @@ function writeDiffDetails(prev: Hotel[], next: Hotel[]): CollectRunStats['diff']
 }
 
 async function main(): Promise<void> {
+
+  // Configure the Node.js global fetch dispatcher before any FSA request.
+  // This affects both probeFsa() and all subsequent registry requests.
+  if (PROVIDER === 'auto' || PROVIDER === 'fsa') {
+    if (configureNodeProxy(FSA_PROXY_URL)) {
+      log('FSA HTTP proxy configured (credentials are not logged).');
+    }
+  }
+
+
   const startedAt = new Date().toISOString();
   const t0 = Date.now();
-  log(`старт: провайдер auto, воронка >= ${FUNNEL_MIN} номеров`);
+  log(`старт: провайдер ${PROVIDER}, воронка >= ${FUNNEL_MIN} номеров`);
 
   const prev = readSnapshot();
   const { hotels, providers } = await collect();
   const funnel = filterByRooms(hotels, FUNNEL_MIN);
 
   mkdirSync(dirname(HOTELS_PATH), { recursive: true });
-  writeFileSync(HOTELS_PATH, JSON.stringify({ updatedAt: startedAt, hotels: sortByRooms(funnel) }, null, 2), 'utf-8');
+  writeJsonAtomic(HOTELS_PATH, { updatedAt: startedAt, hotels: sortByRooms(funnel) });
   writeFileSync(CSV_PATH, toCsv(funnel), 'utf-8');
 
   const run: CollectRunStats = {
@@ -178,7 +340,11 @@ async function main(): Promise<void> {
     total: funnel.length,
     diff: writeDiffDetails(prev, funnel),
   };
-  writeFileSync(RUN_PATH, JSON.stringify(run, null, 2), 'utf-8');
+  writeJsonAtomic(RUN_PATH, run);
+  // checkpoint удаляется только после записи снимка
+  if (providers.some((x) => x.provider === 'fsa' && x.ok) && existsSync(FSA_CHECKPOINT_PATH)) {
+    unlinkSync(FSA_CHECKPOINT_PATH);
+  }
   log(`готово: ${funnel.length} отелей, ${run.diff.added} добавлено, ${run.diff.removed} удалено, ${run.durationMs} мс`);
   log(`файлы: ${HOTELS_PATH}, ${CSV_PATH}, ${RUN_PATH}`);
 }

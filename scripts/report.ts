@@ -139,6 +139,37 @@ function svgByOperator(stats: ReportStats): string {
 
 // ---------- Markdown ----------
 
+/** Уровень подтверждения факта: реестр > 2+ источника (verified) > 1 источник (reported). */
+function confidence(h: Hotel): string {
+  if (h.sources.some((s) => s.provider === 'fsa')) return 'реестр';
+  return h.status === 'verified' || h.status === 'reported' ? h.status : '—';
+}
+
+/** Кликабельные ссылки на первоисточники строки. */
+function sourceLinks(h: Hotel): string {
+  const urls = [...new Set(h.sources.map((s) => s.url).filter((u): u is string => Boolean(u)))];
+  const safe = (u: string) => u.replace(/ /g, '%20').replace(/\(/g, '%28').replace(/\)/g, '%29').replace(/\|/g, '%7C');
+  return urls.map((u, i) => `[${i + 1}](${safe(u)})`).join(' ') || '—';
+}
+
+function qualitySection(hotels: Hotel[]): string {
+  const total = hotels.reduce((n, h) => n + (h.rooms ?? 0), 0);
+  const groups = new Map<string, { hotels: number; rooms: number }>();
+  for (const h of hotels) {
+    const g = groups.get(confidence(h)) ?? { hotels: 0, rooms: 0 };
+    g.hotels++;
+    g.rooms += h.rooms ?? 0;
+    groups.set(confidence(h), g);
+  }
+  const rows = [...groups].map(([k, g]) => `| ${k} | ${g.hotels} | ${fmt(g.rooms)} | ${total ? ((g.rooms / total) * 100).toFixed(1) : '0.0'}% |`);
+  return `| Уровень подтверждения | Отели | Номера | Доля номеров |
+|---|---:|---:|---:|
+${rows.join('\n')}
+
+\`реестр\` — Единый реестр классификации; \`verified\` — 2+ источника по правилу seed-файла (не обязательно первичные); \`reported\` — 1 источник. Расхождения и исключения описаны в [data/seed/hotels.yaml](data/seed/hotels.yaml).
+`;
+}
+
 function bar(rooms: number | null, max: number, width = 12): string {
   if (!rooms) return '—';
   const filled = Math.max(1, Math.round((rooms / max) * width));
@@ -147,12 +178,11 @@ function bar(rooms: number | null, max: number, width = 12): string {
 
 function top30Table(stats: ReportStats): string {
   const maxRooms = Math.max(...stats.top30.map((h) => h.rooms ?? 0), 1);
-  const head = `| № | Отель | Город / регион | Номерной фонд | Кат. | Оператор / УК | Источники |
-|---:|---|---|---|---|---|---|`;
+  const head = `| № | Отель | Город / регион | Номерной фонд | Кат. | Оператор / УК | Достоверность | Источники |
+|---:|---|---|---|---|---|---|---|`;
   const rows = stats.top30.map((h, i) => {
-    const srcs = [...new Set(h.sources.map((s) => s.provider))].join(', ') || '—';
     const op = h.operator ?? (h.ownerName && h.ownerName.length < 60 ? h.ownerName : '—');
-    return `| ${i + 1} | **${esc(h.name)}** | ${esc(h.city ?? h.region ?? '—')} | \`${fmt(h.rooms)}\` ${bar(h.rooms, maxRooms)} | ${esc(h.category ?? '—')} | ${esc(op)} | ${srcs} |`;
+    return `| ${i + 1} | **${esc(h.name)}** | ${esc(h.city ?? h.region ?? '—')} | \`${fmt(h.rooms)}\` ${bar(h.rooms, maxRooms)} | ${esc(h.category ?? '—')} | ${esc(op)} | ${confidence(h)} | ${sourceLinks(h)} |`;
   });
   return [head, ...rows].join('\n');
 }
@@ -241,11 +271,11 @@ ${chips.join(' · ')}
 `;
 }
 
-function generateReport(stats: ReportStats, run: CollectRunStats | null): string {
+function generateReport(stats: ReportStats, run: CollectRunStats | null, hotels: Hotel[]): string {
   const parts: string[] = [];
   parts.push(`## 📊 Показатели мониторинга
 
-_Снимок от **${stats.updatedAt}** · порог воронки: ${fmt(100)}+ номеров · целевой рынок: ${fmt(131)}+ номеров_
+_Снимок от **${stats.updatedAt}** · отелей с фондом 131+: ${fmt(hotels.filter((h) => (h.rooms ?? 0) >= 131).length)} из ${fmt(hotels.length)}. Это не полный рынок: в снимке только перечисленные объекты_
 
 <p align="center"><img src="assets/stats.svg" alt="KPI" width="740"></p>
 
@@ -256,7 +286,7 @@ _Снимок от **${stats.updatedAt}** · порог воронки: ${fmt(10
 
 ${top30Table(stats)}
 
-> Источник каждой строки — колонка «Источники»: \`seed\` — верифицированные открытые источники (см. data/seed/hotels.yaml), \`fsa\` — Единый реестр классификации. Правило проекта: значение + источник + дата.
+> Ссылки в колонке «Источники» ведут на страницы, указанные как источник в data/seed/hotels.yaml.
 `);
   if (stats.byCityTop.length) {
     parts.push(`### 🏙 География: города и фонды
@@ -276,6 +306,7 @@ ${operatorTable(stats)}
 
 `);
   }
+  parts.push(`### 🔎 Качество данных\n\n${qualitySection(hotels)}\n`);
   parts.push(`### 🗺 Покрытие городов проекта\n\n${coverageSection(stats)}\n`);
   parts.push(`### ⚙️ Последний сбор данных\n\n${runSection(run)}\n`);
   return parts.join('\n');
@@ -298,7 +329,8 @@ function main(): void {
   writeFileSync(resolve(ASSETS_DIR, 'by-city.svg'), svgByCity(stats), 'utf-8');
   writeFileSync(resolve(ASSETS_DIR, 'by-operator.svg'), svgByOperator(stats), 'utf-8');
 
-  const reportMd = generateReport(stats, run);
+  stats.updatedAt = snap.updatedAt.slice(0, 10); // дата данных, а не дата генерации
+  const reportMd = generateReport(stats, run, snap.hotels);
   const readme = readFileSync(README_PATH, 'utf-8');
   const START = '<!-- REPORT:START -->';
   const END = '<!-- REPORT:END -->';

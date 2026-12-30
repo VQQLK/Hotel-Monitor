@@ -18,8 +18,6 @@ export interface FsaClientConfig {
   origin: string;
   delayMs: number;
   timeoutMs?: number;
-  /** HTTP(S)-прокси для доступа из-за пределов РФ (необязательно) */
-  proxyUrl?: string;
 }
 
 async function sleep(ms: number): Promise<void> {
@@ -59,7 +57,17 @@ export async function fsaFetch(path: string, config: FsaClientConfig): Promise<u
       }
       return await res.json();
     } catch (e) {
-      lastError = e instanceof Error ? e : new Error(String(e));
+      const error = e instanceof Error ? e : new Error(String(e));
+
+      // 408 is potentially transient. Other 4xx responses are permanent.
+      if (
+        /^HTTP 4\d{2}\b/.test(error.message) &&
+        !/^HTTP 408\b/.test(error.message)
+      ) {
+        throw error;
+      }
+
+      lastError = error;
     }
   }
   throw lastError ?? new Error(`Failed after ${MAX_RETRIES} retries: ${path}`);
@@ -111,12 +119,19 @@ export async function fetchDrawer(
   config: FsaClientConfig,
 ): Promise<DrawerResponse | null> {
   try {
-    const path = `/api/v1/resorts/hotels/${resortId}/drawer`;
+    const path = `/api/v1/resorts/hotels/${encodeURIComponent(resortId)}/drawer`;
     return (await fsaFetch(path, config)) as DrawerResponse;
-  } catch {
-    return null; // drawer отсутствует для части объектов — фонд считаем неизвестным
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+
+    if (/^HTTP 404\b/.test(message)) {
+      return null;
+    }
+
+    throw error;
   }
 }
+
 
 const REGISTRY_PAGE = 'https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels';
 
@@ -154,16 +169,30 @@ export function fsaItemToHotel(item: ShowcaseItem, rooms: number | null, date: s
   };
 }
 
+
+export interface FsaProgress {
+  page: number;
+  nextPage: number;
+  completed: boolean;
+  processed: number;
+  candidates: number;
+  processedPages: number;
+  processedHotels: number;
+  errors: number;
+  hotels: Hotel[];
+}
+
 export interface CollectFsaOptions {
   config: FsaClientConfig;
   pageSize: number;
   hotelTypeId: number;
-  /** Воронка: сохраняем объекты с фондом >= minRoomsFunnel */
   minRoomsFunnel: number;
-  /** Макс. страниц за прогон (checkpoint возобновляет с последней) */
   maxPages?: number;
-  /** Колбэк прогресса (для checkpoint'а и логов) */
-  onProgress?: (done: { page: number; completed: boolean; processed: number; candidates: number }) => Promise<void> | void;
+  startPage?: number;
+  initialHotels?: Hotel[];
+  initialProcessedPages?: number;
+  initialProcessedHotels?: number;
+  onProgress?: (progress: FsaProgress) => Promise<void> | void;
 }
 
 export interface CollectFsaResult {
@@ -174,51 +203,147 @@ export interface CollectFsaResult {
   completed: boolean;
 }
 
-/**
- * Полный обход витрины реестра (страницы по pageSize, drawer для каждого объекта).
- * Устойчив к ошибкам: страница с ошибкой не роняет прогон, ошибки считаются.
- */
-export async function collectFsa(options: CollectFsaOptions): Promise<CollectFsaResult> {
-  const { config, pageSize, hotelTypeId, minRoomsFunnel } = options;
-  const maxPages = options.maxPages ?? 200;
+export async function collectFsa(
+  options: CollectFsaOptions,
+): Promise<CollectFsaResult> {
+  const {
+    config,
+    pageSize,
+    hotelTypeId,
+    minRoomsFunnel,
+  } = options;
 
-  const hotels: Hotel[] = [];
-  const byId = new Map<string, Hotel>();
-  let processedPages = 0;
-  let processedHotels = 0;
+  const maxPages = options.maxPages ?? 200;
+  const startPage = options.startPage ?? 1;
+
+  if (!Number.isInteger(startPage) || startPage < 1) {
+    throw new Error("startPage must be a positive integer");
+  }
+
+  if (!Number.isInteger(maxPages) || maxPages < 1) {
+    throw new Error("maxPages must be a positive integer");
+  }
+
+  if (!Number.isInteger(pageSize) || pageSize < 1) {
+    throw new Error("pageSize must be a positive integer");
+  }
+
+  const hotels: Hotel[] = [...(options.initialHotels ?? [])];
+  const byId = new Map<string, Hotel>(
+    hotels.map((hotel) => [hotel.id, hotel]),
+  );
+
+  let processedPages = options.initialProcessedPages ?? 0;
+  let processedHotels = options.initialProcessedHotels ?? 0;
   let errors = 0;
   let completed = false;
 
-  for (let page = 1; page <= maxPages; page++) {
+  for (let page = startPage; page < startPage + maxPages; page++) {
     let response: ShowcaseResponse;
+
     try {
-      response = await fetchShowcasePage(page, pageSize, hotelTypeId, config);
+      response = await fetchShowcasePage(
+        page,
+        pageSize,
+        hotelTypeId,
+        config,
+      );
+
+      if (!response || !Array.isArray(response.data)) {
+        throw new Error(`Invalid FSA response on page ${page}`);
+      }
+
+      if (
+        response.data.length === 0 &&
+        typeof response.total === "number" &&
+        response.total > processedHotels
+      ) {
+        throw new Error(`Unexpected empty FSA page ${page}`);
+      }
+
       processedPages++;
-    } catch (e) {
+    } catch (error) {
       errors++;
-      console.error(`[fsa] page ${page} failed:`, e instanceof Error ? e.message : e);
-      break; // checkpoint продолжит с этой страницы на следующем прогоне
+      console.error(
+        `[fsa] page ${page} failed:`,
+        error instanceof Error ? error.message : error,
+      );
+      break;
     }
+
+    let pageFailed = false;
 
     for (const item of response.data) {
       processedHotels++;
+
       try {
         const drawer = await fetchDrawer(item.id, config);
         const rooms = drawer?.summaryApartmentCount ?? null;
-        if (rooms !== null && rooms >= minRoomsFunnel) {
+
+        // Порог применяет collect.ts (filterByRooms); здесь не отсекаем,
+        // иначе при падении фонда ниже порога остаётся старое значение.
+        if (rooms !== null && Number.isFinite(rooms)) {
           const hotel = fsaItemToHotel(item, rooms);
-          if (!byId.has(hotel.id)) { byId.set(hotel.id, hotel); hotels.push(hotel); }
+          const index = hotels.findIndex((h) => h.id === hotel.id);
+
+          if (index >= 0) {
+            hotels[index] = hotel;
+          } else {
+            hotels.push(hotel);
+          }
+
+          byId.set(hotel.id, hotel);
         }
-      } catch (e) {
+      } catch (error) {
         errors++;
-        console.error(`[fsa] item ${item.id} failed:`, e instanceof Error ? e.message : e);
+        pageFailed = true;
+
+        console.error(
+          `[fsa] item ${item.id} failed:`,
+          error instanceof Error ? error.message : error,
+        );
+
+        break;
       }
     }
 
-    const isLast = response.data.length < pageSize;
-    await options.onProgress?.({ page, completed: isLast, processed: processedHotels, candidates: hotels.length });
-    if (isLast) { completed = true; break; }
+    // Do not advance past a page that was not fully processed.
+    if (pageFailed) {
+      break;
+    }
+
+    const hasTotal =
+      typeof response.total === "number" &&
+      Number.isFinite(response.total) &&
+      response.total > 0;
+
+    const isLast = hasTotal
+      ? processedHotels >= response.total
+      : response.data.length < pageSize;
+
+    await options.onProgress?.({
+      page,
+      nextPage: page + 1,
+      completed: isLast,
+      processed: processedHotels,
+      candidates: hotels.length,
+      processedPages,
+      processedHotels,
+      errors,
+      hotels: [...hotels],
+    });
+
+    if (isLast) {
+      completed = true;
+      break;
+    }
   }
 
-  return { hotels, processedPages, processedHotels, errors, completed };
+  return {
+    hotels,
+    processedPages,
+    processedHotels,
+    errors,
+    completed,
+  };
 }

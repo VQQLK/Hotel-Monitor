@@ -149,7 +149,7 @@ footer{margin-top:16px;font-size:.75rem;color:var(--meta)}
         return new Response('Method Not Allowed. Use POST.', { status: 405 });
       }
       const auth = request.headers.get('Authorization');
-      if (auth !== `Bearer ${env.ADMIN_SECRET}`) {
+      if (!env.ADMIN_SECRET || auth !== `Bearer ${env.ADMIN_SECRET}`) {
         return new Response('Unauthorized', { status: 401 });
       }
       try {

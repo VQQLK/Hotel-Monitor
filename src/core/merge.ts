@@ -1,5 +1,5 @@
 import type { Hotel, SourceRef } from './types';
-import { matchKey, todayIso } from './normalize';
+import { cityFromAddress, matchKey, slugify, todayIso } from './normalize';
 
 /**
  * Слияние списков отелей из разных провайдеров.
@@ -48,6 +48,8 @@ export function mergeHotel(a: Hotel, b: Hotel): Hotel {
   const pa = providerPriority(bestSource(a).provider);
   const pb = providerPriority(bestSource(b).provider);
   // базой считаем запись более приоритетного провайдера (для id/firstSeen)
+  const hi = Math.max(pa, pb);
+  const lo = Math.min(pa, pb);
   const base = pa >= pb ? a : b;
   const other = pa >= pb ? b : a;
   const mergedSources: SourceRef[] = [];
@@ -58,39 +60,64 @@ export function mergeHotel(a: Hotel, b: Hotel): Hotel {
   }
   return {
     ...base,
-    name: preferValue(base.name, other.name, pa, pb, isNonEmpty as (v: string) => boolean)!,
-    shortName: preferValue(base.shortName, other.shortName, pa, pb, isNonEmpty as (v: string) => boolean),
-    city: preferValue(base.city, other.city, pa, pb, isNonEmpty as (v: string) => boolean),
-    citySlug: preferValue(base.citySlug, other.citySlug, pa, pb, isNonEmpty as (v: string) => boolean),
-    region: preferValue(base.region, other.region, pa, pb, isNonEmpty as (v: string) => boolean),
-    regionId: preferValue(base.regionId ?? null, other.regionId ?? null, pa, pb),
-    address: preferValue(base.address, other.address, pa, pb, isNonEmpty as (v: string) => boolean),
-    rooms: preferValue(base.rooms ?? null, other.rooms ?? null, pa, pb),
-    hotelType: preferValue(base.hotelType, other.hotelType, pa, pb, isNonEmpty as (v: string) => boolean),
-    category: preferValue(base.category, other.category, pa, pb, isNonEmpty as (v: string) => boolean),
-    status: preferValue(base.status, other.status, pa, pb, isNonEmpty as (v: string) => boolean),
-    ownerName: preferValue(base.ownerName, other.ownerName, pa, pb, isNonEmpty as (v: string) => boolean),
-    ownerInn: preferValue(base.ownerInn, other.ownerInn, pa, pb, isNonEmpty as (v: string) => boolean),
-    ownerOgrn: preferValue(base.ownerOgrn, other.ownerOgrn, pa, pb, isNonEmpty as (v: string) => boolean),
-    operator: preferValue(base.operator, other.operator, pa, pb, isNonEmpty as (v: string) => boolean),
-    registerRecord: preferValue(base.registerRecord, other.registerRecord, pa, pb, isNonEmpty as (v: string) => boolean),
-    registerRecordDate: preferValue(base.registerRecordDate, other.registerRecordDate, pa, pb, isNonEmpty as (v: string) => boolean),
-    photoId: preferValue(base.photoId ?? null, other.photoId ?? null, pa, pb),
+    name: preferValue(base.name, other.name, hi, lo, isNonEmpty as (v: string) => boolean)!,
+    shortName: preferValue(base.shortName, other.shortName, hi, lo, isNonEmpty as (v: string) => boolean),
+    city: preferValue(base.city, other.city, hi, lo, isNonEmpty as (v: string) => boolean),
+    citySlug: preferValue(base.citySlug, other.citySlug, hi, lo, isNonEmpty as (v: string) => boolean),
+    region: preferValue(base.region, other.region, hi, lo, isNonEmpty as (v: string) => boolean),
+    regionId: preferValue(base.regionId ?? null, other.regionId ?? null, hi, lo),
+    address: preferValue(base.address, other.address, hi, lo, isNonEmpty as (v: string) => boolean),
+    rooms: preferValue(base.rooms ?? null, other.rooms ?? null, hi, lo),
+    hotelType: preferValue(base.hotelType, other.hotelType, hi, lo, isNonEmpty as (v: string) => boolean),
+    category: preferValue(base.category, other.category, hi, lo, isNonEmpty as (v: string) => boolean),
+    status: preferValue(base.status, other.status, hi, lo, isNonEmpty as (v: string) => boolean),
+    ownerName: preferValue(base.ownerName, other.ownerName, hi, lo, isNonEmpty as (v: string) => boolean),
+    ownerInn: preferValue(base.ownerInn, other.ownerInn, hi, lo, isNonEmpty as (v: string) => boolean),
+    ownerOgrn: preferValue(base.ownerOgrn, other.ownerOgrn, hi, lo, isNonEmpty as (v: string) => boolean),
+    operator: preferValue(base.operator, other.operator, hi, lo, isNonEmpty as (v: string) => boolean),
+    registerRecord: preferValue(base.registerRecord, other.registerRecord, hi, lo, isNonEmpty as (v: string) => boolean),
+    registerRecordDate: preferValue(base.registerRecordDate, other.registerRecordDate, hi, lo, isNonEmpty as (v: string) => boolean),
+    photoId: preferValue(base.photoId ?? null, other.photoId ?? null, hi, lo),
     sources: mergedSources,
     firstSeenAt: [base.firstSeenAt, other.firstSeenAt].sort()[0],
     updatedAt: [base.updatedAt, other.updatedAt].sort().at(-1)!,
   };
 }
 
-/** Дедупликация одного списка. */
+/**
+ * Дедупликация одного списка.
+ * Один реестровый id — всегда один отель; разные реестровые id никогда не склеиваются.
+ */
 export function dedupe(hotels: Hotel[]): Hotel[] {
   const byKey = new Map<string, Hotel>();
-  for (const h of hotels) {
-    const key = matchKey(h.name, h.city);
+  const keyById = new Map<string, string>();
+  const isRegistry = (h: Hotel) => h.id.startsWith('fsa:');
+  for (const raw of hotels) {
+    const h = withCity(raw);
+    let key = keyById.get(h.id);
+    if (key === undefined) {
+      const base = matchKey(h.name, h.city);
+      key = base;
+      for (let n = 2; ; n++) {
+        const found = byKey.get(key);
+        if (!found || !isRegistry(found) || !isRegistry(h)) break;
+        key = `${base}#${n}`;
+      }
+    }
     const existing = byKey.get(key);
-    byKey.set(key, existing ? mergeHotel(existing, h) : h);
+    const merged = existing ? mergeHotel(existing, h) : h;
+    byKey.set(key, merged);
+    keyById.set(h.id, key);
+    keyById.set(merged.id, key);
   }
   return [...byKey.values()];
+}
+
+/** Реестр даёт только адрес — заполняем пустой город из «г. …». */
+function withCity(h: Hotel): Hotel {
+  if (h.city) return h;
+  const city = cityFromAddress(h.address);
+  return city ? { ...h, city, citySlug: slugify(city) } : h;
 }
 
 /** Слияние двух списков (например, старый снимок + новый сбор). */
