@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T21:44:28.512Z",
+  "updatedAt": "2026-12-30T10:26:23.092Z",
   "hotels": [
     {
       "id": "seed:sochi_pgt_sirius_imeretinskaya_nizmennost-gorod_otel_barhatnye_sezony_russkiy_dom_sportivnyy_semeynyy_kvartaly",
@@ -48,7 +48,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:sochi_pgt_sirius-gorod_otel_barhatnye_sezony_aleksandrovskiy_sad_apart_kvartal",
@@ -91,7 +91,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:sochi_pgt_sirius_imeretinskaya_nizmennost-gostinichno_ozdorovitelnyy_kompleks_sochi_park_otel",
@@ -134,7 +134,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:moskva-gostinica_kosmos_cosmos_moskva_vdnh",
@@ -177,7 +177,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:yalta-kurortnyy_kompleks_marins_yalta_inturist",
@@ -220,7 +220,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:sochi_pgt_sirius-gorod_otel_barhatnye_sezony_ekaterininskiy_kvartal",
@@ -257,7 +257,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:moskva-gostinica_delta_izmaylovo",
@@ -300,7 +300,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:sankt_peterburg-otel_cosmos_saint_petersburg_pribaltiyskaya_byvsh_park_inn_by_radisson",
@@ -331,7 +331,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:moskva-gostinica_salyut",
@@ -374,7 +374,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:sochi_pos_dagomys_lazarevskiy_rayon-ozdorovitelnyy_kompleks_dagomys",
@@ -411,7 +411,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:moskva-otel_vega_izmaylovo",
@@ -442,7 +442,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:moskva-gostinica_alfa_izmaylovo",
@@ -485,7 +485,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:moskva-gostinica_beta_izmaylovo",
@@ -522,7 +522,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:sochi-grand_otel_zhemchuzhina",
@@ -559,7 +559,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:sankt_peterburg-otel_moskva_sankt_peterburg",
@@ -590,7 +590,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:sankt_peterburg-otel_cosmos_sankt_peterburg_pulkovskaya_radisson_individuals",
@@ -633,7 +633,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:moskva-gostinica_gamma_izmaylovo",
@@ -670,7 +670,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:sankt_peterburg-gostinica_sankt_peterburg",
@@ -707,7 +707,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:moskva-radisson_collection_hotel_moscow_gostinica_ukraina",
@@ -744,7 +744,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:moskva-azimut_siti_otel_olimpik_moskva",
@@ -781,7 +781,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:sochi_pos_dagomys-apart_otel_cosmos_stay_le_rond_sochi",
@@ -812,7 +812,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:nizhniy_novgorod-marins_nizhniy_novgorod_marins_park_otel_nizhniy_novgorod",
@@ -855,7 +855,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:sochi-marine_garden_sochi_hotels_spa",
@@ -886,7 +886,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:novosibirsk-marins_park_otel_novosibirsk",
@@ -923,7 +923,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:sochi_s_esto_sadok_krasnaya_polyana-grand_otel_polyana_kurort_gazprom_krasnaya_polyana",
@@ -960,7 +960,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:svetlogorsk-sanatoriy_yantarnyy_bereg",
@@ -991,7 +991,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:ufa-otel_sanatoriy_zelenaya_roscha",
@@ -1022,7 +1022,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:anapa-alean_family_resort_spa_doville",
@@ -1059,7 +1059,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:anapa-fioleto_ultra_all_inclusive_spa_anapa_miracleon",
@@ -1090,7 +1090,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:sochi_pgt_sirius-mantera_supreme_seaside",
@@ -1127,7 +1127,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:yalta_pos_opolznevoe-kurort_mriya_resort_spa",
@@ -1158,7 +1158,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:anapa-sunmarinn_resort_all_inclusive",
@@ -1195,7 +1195,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "seed:anapa-alean_family_resort_spa_riviera",
@@ -1232,7 +1232,7 @@
         }
       ],
       "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     }
   ]
 }
