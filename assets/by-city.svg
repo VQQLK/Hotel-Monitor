@@ -3,57 +3,57 @@
 <text x="14" y="22" font-family="sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Номерной фонд по городам (топ-14)</text>
   <text x="10" y="49" font-family="sans-serif" font-size="12" fill="#e6edf3">Москва</text>
   <rect x="150" y="38" width="380" height="15" rx="4" fill="#1f6feb"/>
-  <text x="540" y="49" font-family="sans-serif" font-size="11.5" fill="#8b949e">8 870 номеров · 9 отел. · медиана 986</text>
+  <text x="540" y="49" font-family="sans-serif" font-size="11.5" fill="#8b949e">67 700 номеров · 297 отел. · медиана 228</text>
 
-  <text x="10" y="75" font-family="sans-serif" font-size="12" fill="#e6edf3">Сочи (пгт Сириус, Имеретинская низменность)</text>
-  <rect x="150" y="64" width="271" height="15" rx="4" fill="#1f6feb"/>
-  <text x="431" y="75" font-family="sans-serif" font-size="11.5" fill="#8b949e">6 336 номеров · 2 отел. · медиана 3 168</text>
+  <text x="10" y="75" font-family="sans-serif" font-size="12" fill="#e6edf3">Сочи</text>
+  <rect x="150" y="64" width="205" height="15" rx="4" fill="#1f6feb"/>
+  <text x="365" y="75" font-family="sans-serif" font-size="11.5" fill="#8b949e">36 472 номеров · 114 отел. · медиана 320</text>
 
-  <text x="10" y="101" font-family="sans-serif" font-size="12" fill="#e6edf3">Сочи (пгт Сириус)</text>
-  <rect x="150" y="90" width="194" height="15" rx="4" fill="#1f6feb"/>
-  <text x="354" y="101" font-family="sans-serif" font-size="11.5" fill="#8b949e">4 540 номеров · 3 отел. · медиана 1 513</text>
+  <text x="10" y="101" font-family="sans-serif" font-size="12" fill="#e6edf3">Санкт-Петербург</text>
+  <rect x="150" y="90" width="180" height="15" rx="4" fill="#1f6feb"/>
+  <text x="340" y="101" font-family="sans-serif" font-size="11.5" fill="#8b949e">31 982 номеров · 139 отел. · медиана 230</text>
 
-  <text x="10" y="127" font-family="sans-serif" font-size="12" fill="#e6edf3">Санкт-Петербург</text>
-  <rect x="150" y="116" width="147" height="15" rx="4" fill="#1f6feb"/>
-  <text x="307" y="127" font-family="sans-serif" font-size="11.5" fill="#8b949e">3 423 номеров · 4 отел. · медиана 856</text>
+  <text x="10" y="127" font-family="sans-serif" font-size="12" fill="#e6edf3">Анапа</text>
+  <rect x="150" y="116" width="85" height="15" rx="4" fill="#1f6feb"/>
+  <text x="245" y="127" font-family="sans-serif" font-size="11.5" fill="#8b949e">15 125 номеров · 73 отел. · медиана 207</text>
 
-  <text x="10" y="153" font-family="sans-serif" font-size="12" fill="#e6edf3">Анапа</text>
-  <rect x="150" y="142" width="68" height="15" rx="4" fill="#1f6feb"/>
-  <text x="228" y="153" font-family="sans-serif" font-size="11.5" fill="#8b949e">1 595 номеров · 4 отел. · медиана 399</text>
+  <text x="10" y="153" font-family="sans-serif" font-size="12" fill="#e6edf3">Елабуга</text>
+  <rect x="150" y="142" width="54" height="15" rx="4" fill="#1f6feb"/>
+  <text x="214" y="153" font-family="sans-serif" font-size="11.5" fill="#8b949e">9 574 номеров · 8 отел. · медиана 1 197</text>
 
-  <text x="10" y="179" font-family="sans-serif" font-size="12" fill="#e6edf3">Ялта</text>
-  <rect x="150" y="168" width="61" height="15" rx="4" fill="#1f6feb"/>
-  <text x="221" y="179" font-family="sans-serif" font-size="11.5" fill="#8b949e">1 424 номеров · 1 отел. · медиана 1 424</text>
+  <text x="10" y="179" font-family="sans-serif" font-size="12" fill="#e6edf3">Владивосток</text>
+  <rect x="150" y="168" width="49" height="15" rx="4" fill="#1f6feb"/>
+  <text x="209" y="179" font-family="sans-serif" font-size="11.5" fill="#8b949e">8 738 номеров · 18 отел. · медиана 485</text>
 
-  <text x="10" y="205" font-family="sans-serif" font-size="12" fill="#e6edf3">Сочи</text>
-  <rect x="150" y="194" width="56" height="15" rx="4" fill="#1f6feb"/>
-  <text x="216" y="205" font-family="sans-serif" font-size="11.5" fill="#8b949e">1 313 номеров · 2 отел. · медиана 657</text>
+  <text x="10" y="205" font-family="sans-serif" font-size="12" fill="#e6edf3">Красноярск</text>
+  <rect x="150" y="194" width="34" height="15" rx="4" fill="#1f6feb"/>
+  <text x="194" y="205" font-family="sans-serif" font-size="11.5" fill="#8b949e">5 999 номеров · 24 отел. · медиана 250</text>
 
-  <text x="10" y="231" font-family="sans-serif" font-size="12" fill="#e6edf3">Сочи (пос. Дагомыс, Лазаревский район)</text>
-  <rect x="150" y="220" width="43" height="15" rx="4" fill="#1f6feb"/>
-  <text x="203" y="231" font-family="sans-serif" font-size="11.5" fill="#8b949e">1 003 номеров · 1 отел. · медиана 1 003</text>
+  <text x="10" y="231" font-family="sans-serif" font-size="12" fill="#e6edf3">Екатеринбург</text>
+  <rect x="150" y="220" width="25" height="15" rx="4" fill="#1f6feb"/>
+  <text x="185" y="231" font-family="sans-serif" font-size="11.5" fill="#8b949e">4 437 номеров · 23 отел. · медиана 193</text>
 
-  <text x="10" y="257" font-family="sans-serif" font-size="12" fill="#e6edf3">Сочи (пос. Дагомыс)</text>
-  <rect x="150" y="246" width="20" height="15" rx="4" fill="#1f6feb"/>
-  <text x="180" y="257" font-family="sans-serif" font-size="11.5" fill="#8b949e">458 номеров · 1 отел. · медиана 458</text>
+  <text x="10" y="257" font-family="sans-serif" font-size="12" fill="#e6edf3">Казань</text>
+  <rect x="150" y="246" width="25" height="15" rx="4" fill="#1f6feb"/>
+  <text x="185" y="257" font-family="sans-serif" font-size="11.5" fill="#8b949e">4 397 номеров · 25 отел. · медиана 176</text>
 
-  <text x="10" y="283" font-family="sans-serif" font-size="12" fill="#e6edf3">Нижний Новгород</text>
+  <text x="10" y="283" font-family="sans-serif" font-size="12" fill="#e6edf3">Ялта</text>
   <rect x="150" y="272" width="19" height="15" rx="4" fill="#1f6feb"/>
-  <text x="179" y="283" font-family="sans-serif" font-size="11.5" fill="#8b949e">452 номеров · 1 отел. · медиана 452</text>
+  <text x="179" y="283" font-family="sans-serif" font-size="11.5" fill="#8b949e">3 346 номеров · 15 отел. · медиана 223</text>
 
-  <text x="10" y="309" font-family="sans-serif" font-size="12" fill="#e6edf3">Новосибирск</text>
-  <rect x="150" y="298" width="18" height="15" rx="4" fill="#1f6feb"/>
-  <text x="178" y="309" font-family="sans-serif" font-size="11.5" fill="#8b949e">417 номеров · 1 отел. · медиана 417</text>
+  <text x="10" y="309" font-family="sans-serif" font-size="12" fill="#e6edf3">Сочи (пгт Сириус)</text>
+  <rect x="150" y="298" width="19" height="15" rx="4" fill="#1f6feb"/>
+  <text x="179" y="309" font-family="sans-serif" font-size="11.5" fill="#8b949e">3 308 номеров · 2 отел. · медиана 1 654</text>
 
-  <text x="10" y="335" font-family="sans-serif" font-size="12" fill="#e6edf3">Сочи (с. Эсто-Садок, Красная Поляна)</text>
-  <rect x="150" y="324" width="18" height="15" rx="4" fill="#1f6feb"/>
-  <text x="178" y="335" font-family="sans-serif" font-size="11.5" fill="#8b949e">413 номеров · 1 отел. · медиана 413</text>
+  <text x="10" y="335" font-family="sans-serif" font-size="12" fill="#e6edf3">Геленджик</text>
+  <rect x="150" y="324" width="19" height="15" rx="4" fill="#1f6feb"/>
+  <text x="179" y="335" font-family="sans-serif" font-size="11.5" fill="#8b949e">3 307 номеров · 15 отел. · медиана 220</text>
 
-  <text x="10" y="361" font-family="sans-serif" font-size="12" fill="#e6edf3">Светлогорск</text>
-  <rect x="150" y="350" width="17" height="15" rx="4" fill="#1f6feb"/>
-  <text x="177" y="361" font-family="sans-serif" font-size="11.5" fill="#8b949e">405 номеров · 1 отел. · медиана 405</text>
+  <text x="10" y="361" font-family="sans-serif" font-size="12" fill="#e6edf3">Нижний Новгород</text>
+  <rect x="150" y="350" width="16" height="15" rx="4" fill="#1f6feb"/>
+  <text x="176" y="361" font-family="sans-serif" font-size="11.5" fill="#8b949e">2 909 номеров · 13 отел. · медиана 224</text>
 
   <text x="10" y="387" font-family="sans-serif" font-size="12" fill="#e6edf3">Уфа</text>
-  <rect x="150" y="376" width="17" height="15" rx="4" fill="#1f6feb"/>
-  <text x="177" y="387" font-family="sans-serif" font-size="11.5" fill="#8b949e">404 номеров · 1 отел. · медиана 404</text>
+  <rect x="150" y="376" width="16" height="15" rx="4" fill="#1f6feb"/>
+  <text x="176" y="387" font-family="sans-serif" font-size="11.5" fill="#8b949e">2 806 номеров · 16 отел. · медиана 175</text>
 </svg>

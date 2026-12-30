@@ -19,7 +19,7 @@
 <!-- REPORT:START -->
 ## 📊 Показатели мониторинга
 
-_Снимок от **2026-12-30** · отелей с фондом 131+: 33 из 33. Это не полный рынок: в снимке только перечисленные объекты_
+_Снимок от **2026-12-30** · отелей с фондом 131+: 962 из 1 523. Это не полный рынок: в снимке только перечисленные объекты_
 
 <p align="center"><img src="assets/stats.svg" alt="KPI" width="740"></p>
 
@@ -30,36 +30,36 @@ _Снимок от **2026-12-30** · отелей с фондом 131+: 33 из 
 
 | № | Отель | Город / регион | Номерной фонд | Кат. | Оператор / УК | Достоверность | Источники |
 |---:|---|---|---|---|---|---|---|
-| 1 | **Город-отель «Бархатные сезоны» — «Русский дом» (Спортивный + Семейный кварталы)** | Сочи (пгт Сириус, Имеретинская низменность) | `3 456` `████████████` | 3★ | Город-отель «Бархатные сезоны» | verified | [1](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [2](https://bh-s.ru) [3](https://b-h-s.ru) [4](https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi) |
-| 2 | **Город-отель «Бархатные сезоны» — «Александровский сад» (апарт-квартал)** | Сочи (пгт Сириус) | `2 908` `██████████░░` | 3★ | Город-отель «Бархатные сезоны» | reported | [1](https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi) [2](https://travel.ru/hotel/russia/adler_sochi/apartamenty_aleksandrovskii_sad) [3](https://aleksandrovskij-sad.ru) |
-| 3 | **Гостинично-оздоровительный комплекс «Сочи Парк Отель»** | Сочи (пгт Сириус, Имеретинская низменность) | `2 880` `██████████░░` | 3★ | Mantera Group | verified | [1](https://sochiparkhotel.ru/about) [2](https://mantera.ru/active/hotels/sochi-park-hotel/) [3](https://sochi-park-otel.ru) |
-| 4 | **Гостиница «Космос» (Cosmos Москва ВДНХ)** | Москва | `1 777` `██████░░░░░░` | — | Cosmos Hotel Group | verified | [1](https://ru.wikipedia.org/wiki/Космос_%28гостиница,_Москва%29) [2](https://yandex.ru/maps/org/cosmos_moskva_vdnkh_otel/1376154547) [3](https://www.hotelcosmos.ru) |
-| 5 | **Курортный комплекс «Marins Ялта-Интурист»** | Ялта | `1 424` `█████░░░░░░░` | 4★ | Marins Hotels | reported | [1](https://ru.wikipedia.org/wiki/Ялта-Интурист) [2](https://101hotels.com/main/cities/yalta/yalta_inturist.html) [3](https://marinshotels.ru/yalta/) |
-| 6 | **Город-отель «Бархатные сезоны» — «Екатерининский квартал»** | Сочи (пгт Сириус) | `1 232` `████░░░░░░░░` | 3★ | Город-отель «Бархатные сезоны» | verified | [1](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [2](https://bh-s.ru) |
-| 7 | **Гостиница «Дельта» (Измайлово)** | Москва | `1 229` `████░░░░░░░░` | 4★ | Измайлово Гамма-Дельта | reported | [1](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [2](https://www.izmailovo.ru) [3](https://ostrovok.ru/hotel/russia/moscow/mid7402133/otel_izmailovo_delta) |
-| 8 | **Отель «Cosmos Saint-Petersburg Прибалтийская» (бывш. Park Inn by Radisson)** | Санкт-Петербург | `1 184` `████░░░░░░░░` | 4★ | Cosmos Hotel Group | reported | [1](https://ru.wikipedia.org/wiki/Прибалтийская_%28гостиница%29) |
-| 9 | **Гостиница «Салют»** | Москва | `1 091` `████░░░░░░░░` | 4★ | — | verified | [1](https://hotelawards.ru/hotels/otel-salyut) [2](https://www.travelline.ru/blog/kak-upravlyat-prodazhami-otelya-v-1-000-nomerov-keys-gostinitsy-salyut) [3](https://hotelsalut.ru/about) |
-| 10 | **Оздоровительный комплекс «Дагомыс»** | Сочи (пос. Дагомыс, Лазаревский район) | `1 003` `███░░░░░░░░░` | 4★ | ФГАУ «Дагомыс» (Управление делами Президента РФ) | verified | [1](https://www.dagomys.ru/hotel) [2](https://hotelawards.ru/hotels/ozdorowitelnyy-kompleks-dagomys) |
-| 11 | **Отель «Вега» (Измайлово)** | Москва | `997` `███░░░░░░░░░` | 3★ | ТГК «Измайлово» | reported | [1](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) |
-| 12 | **Гостиница «Альфа» (Измайлово)** | Москва | `985` `███░░░░░░░░░` | 4★ | ТГК «Измайлово» | verified | [1](https://ostrovok.ru/hotel/russia/moscow/mid7467385/izmailovo_alpha_hotel) [2](https://tophotels.ru/hotel/al22017) [3](https://alfa-hotel.ru) |
-| 13 | **Гостиница «Бета» (Измайлово)** | Москва | `975` `███░░░░░░░░░` | 3★ | ТГК «Измайлово» | reported | [1](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [2](https://www.hotelbeta.ru) |
-| 14 | **Гранд Отель «Жемчужина»** | Сочи | `887` `███░░░░░░░░░` | 4★ | — | reported | [1](https://www.multitour.ru/hotel/krasnodar/sochi/zhemchuzhina) [2](https://www.zhem.ru) |
-| 15 | **Отель «Москва» (Санкт-Петербург)** | Санкт-Петербург | `843` `███░░░░░░░░░` | 4★ | — | reported | [1](https://www.hotel-moscow.ru/about/) |
-| 16 | **Отель «Cosmos Санкт-Петербург Пулковская» (Radisson Individuals)** | Санкт-Петербург | `842` `███░░░░░░░░░` | 4★ | Cosmos Hotel Group | verified | [1](https://ostrovok.ru/hotel/russia/st._petersburg/mid7597156/park_inn_pulkovskaia) [2](https://www.park-inn-pulkovskaya.ru/price) [3](https://www.tarispb.ru/widget_groups/orggroupsgethotel.php?hid=545) |
-| 17 | **Гостиница «Гамма» (Измайлово)** | Москва | `820` `███░░░░░░░░░` | 3★ | Измайлово Гамма-Дельта | reported | [1](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [2](https://www.izmailovo.ru) |
-| 18 | **Гостиница «Санкт-Петербург»** | Санкт-Петербург | `554` `██░░░░░░░░░░` | 4★ | — | verified | [1](https://ru.wikipedia.org/wiki/Санкт-Петербург_%28гостиница,_Санкт-Петербург%29) [2](https://hotel-spb.ru) |
-| 19 | **Radisson Collection Hotel Moscow (гостиница «Украина»)** | Москва | `500` `██░░░░░░░░░░` | 5★ | Radisson Hotel Group | reported | [1](https://www.ukraina-hotel.ru) [2](https://ru.wikipedia.org/wiki/Украина_%28гостиница,_Москва%29) |
-| 20 | **AZIMUT Сити Отель Олимпик Москва** | Москва | `496` `██░░░░░░░░░░` | 4★ | AZIMUT Hotels | verified | [1](https://azimuthotels.com/ru/moscow/azimut-hotel-olympic) [2](https://ru.wikipedia.org/wiki/Azimut_Hotels) |
-| 21 | **Апарт-отель Cosmos Stay Le Rond Sochi** | Сочи (пос. Дагомыс) | `458` `██░░░░░░░░░░` | 4★ | Cosmos Hotel Group | reported | [1](https://www.frontdesk.ru/news/cosmos-hotel-group-uvelichit-nomernoy-fond-na-poberezhe-chernogo-morya) |
-| 22 | **Marins Нижний Новгород (Маринс Парк Отель Нижний Новгород)** | Нижний Новгород | `452` `██░░░░░░░░░░` | 4★ | Marins Hotels | reported | [1](https://101hotels.com/main/cities/nizhniy_novgorod/marins_park_hotel.html) [2](https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi) [3](https://marinshotels.ru) |
-| 23 | **Marine Garden Sochi Hotels &amp; SPA** | Сочи | `426` `█░░░░░░░░░░░` | 5★ | — | reported | [1](https://cre.ru/analytics/98952) |
-| 24 | **Marins Парк Отель Новосибирск** | Новосибирск | `417` `█░░░░░░░░░░░` | 4★ | Marins Hotels | reported | [1](https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi) [2](https://marinshotels.ru) |
-| 25 | **Гранд Отель Поляна (курорт «Газпром», Красная Поляна)** | Сочи (с. Эсто-Садок, Красная Поляна) | `413` `█░░░░░░░░░░░` | 5★ | — | verified | [1](https://polyana-grand.ru/rooms) [2](https://agency.pegast.ru/hotel/71103349/news) |
-| 26 | **Санаторий «Янтарный берег»** | Светлогорск | `405` `█░░░░░░░░░░░` | — | — | reported | [1](https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi) |
-| 27 | **Отель-санаторий «Зеленая роща»** | Уфа | `404` `█░░░░░░░░░░░` | — | — | reported | [1](https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi) |
-| 28 | **Alean Family Resort &amp; SPA Doville** | Анапа | `404` `█░░░░░░░░░░░` | 5★ | Alean Collection | reported | [1](https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi) [2](https://dovilleresort.ru) |
-| 29 | **Fioleto Ultra All Inclusive &amp; SPA Anapa Miracleon** | Анапа | `400` `█░░░░░░░░░░░` | 4★ | — | reported | [1](https://cre.ru/analytics/98952) |
-| 30 | **Mantera Supreme Seaside** | Сочи (пгт Сириус) | `400` `█░░░░░░░░░░░` | — | Mantera Group | reported | [1](https://mantera.ru/active/hotels/mantera-supreme-seaside/) [2](https://manterasupreme.ru) |
+| 1 | **Гостиничный комплекс ДВФУ корпуса 1.8, 1.9, 1.10, 1.11, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 6, 7, 8, 9, 10, 11** | Владивосток | `5 751` `████████████` | одна звезда | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 2 | **Хостел &quot;Европа&quot;** | Елабуга | `3 528` `███████░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 3 | **Город-отель «Бархатные сезоны» — «Александровский сад» (апарт-квартал)** | Сочи (пгт Сириус) | `2 908` `██████░░░░░░` | 3★ | Город-отель «Бархатные сезоны» | reported | [1](https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi) [2](https://travel.ru/hotel/russia/adler_sochi/apartamenty_aleksandrovskii_sad) [3](https://aleksandrovskij-sad.ru) |
+| 4 | **Хостел &quot;Ио&quot;** | Елабуга | `2 560` `█████░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 5 | **Гостинично-оздоровительный комплекс &quot;Сочи Парк Отель&quot;** | Сочи | `2 418` `█████░░░░░░░` | три звезды | Mantera Group | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://sochiparkhotel.ru/about) [3](https://mantera.ru/active/hotels/sochi-park-hotel/) [4](https://sochi-park-otel.ru) |
+| 6 | **Гостинично-оздоровительный комплекс &quot;Спортивный квартал&quot; на 2212 номеров (в составе города-отеля &quot;Бархатные сезоны)** | Сочи | `2 212` `█████░░░░░░░` | три звезды | Город-отель «Бархатные сезоны» | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [3](https://bh-s.ru) [4](https://b-h-s.ru) [5](https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi) |
+| 7 | **Хостел &quot;Каллисто&quot; ** | Елабуга | `2 112` `████░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 8 | **«Отель Космос Москва  ВДНХ» / «Cosmos Moscow VDNH Hotel».** | Москва | `1 644` `███░░░░░░░░░` | три звезды | Cosmos Hotel Group | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Космос_%28гостиница,_Москва%29) [3](https://yandex.ru/maps/org/cosmos_moskva_vdnkh_otel/1376154547) [4](https://www.hotelcosmos.ru) |
+| 9 | **Legenda морской курорт** | Сочи | `1 274` `███░░░░░░░░░` | четыре звезды | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;РОГСИБАЛ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 10 | **Гостинично-оздоровительный комплекс «Семейный квартал»  на 1244 номера (в составе города-отеля «Бархатные сезоны»)** | Сочи | `1 244` `███░░░░░░░░░` | три звезды | Город-отель «Бархатные сезоны» | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [3](https://bh-s.ru) [4](https://b-h-s.ru) [5](https://buyingbusinesstravel.com.ru/news/oteli/samyy-bolshoy-otel-rossii-nakhoditsya-v-sochi) |
+| 11 | **Гостинично-оздоровительный комплекс «Екатерининский квартал»  на 1232 номера (в составе города-отеля «Бархатные сезоны»)** | Сочи | `1 232` `███░░░░░░░░░` | три звезды | Город-отель «Бархатные сезоны» | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [3](https://bh-s.ru) |
+| 12 | **Комплекс апартаментов Красная Поляна 540** | Сочи | `1 204` `███░░░░░░░░░` | одна звезда | НЕПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО &quot;КРАСНАЯ ПОЛЯНА&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 13 | **Cosmos Saint-Petersburg Pribaltiyskaya Hotel / Космос Санкт-Петербург Прибалтийская  отель** | Санкт-Петербург | `1 184` `██░░░░░░░░░░` | четыре звезды | Cosmos Hotel Group | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Прибалтийская_%28гостиница%29) |
+| 14 | **Отель «Ялта-Интурист»** | Ялта | `1 174` `██░░░░░░░░░░` | четыре звезды | Marins Hotels | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Ялта-Интурист) [3](https://101hotels.com/main/cities/yalta/yalta_inturist.html) [4](https://marinshotels.ru/yalta/) |
+| 15 | **Гостиница «Салют»** | Москва | `1 091` `██░░░░░░░░░░` | 4★ | — | verified | [1](https://hotelawards.ru/hotels/otel-salyut) [2](https://www.travelline.ru/blog/kak-upravlyat-prodazhami-otelya-v-1-000-nomerov-keys-gostinitsy-salyut) [3](https://hotelsalut.ru/about) |
+| 16 | **Гостиница «Гамма» АО ТГК «Измайлово»** | Москва | `1 046` `██░░░░░░░░░░` | три звезды | Измайлово Гамма-Дельта | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [3](https://www.izmailovo.ru) |
+| 17 | **Гостиничный комплекс «Альфа Сириус», кварталы «Морской», «Парковый», «Заповедный»** | Сочи | `1 041` `██░░░░░░░░░░` | нет категории | АВТОНОМНАЯ НЕКОММЕРЧЕСКАЯ ОРГАНИЗАЦИЯ &quot;КУЛЬТУРНЫЙ ЦЕНТР&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 18 | **Туристский гостиничный комплекс &quot;Бета&quot;** | Москва | `1 010` `██░░░░░░░░░░` | три звезды | ТГК «Измайлово» | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [3](https://www.hotelbeta.ru) |
+| 19 | **Гостиница «Вега Измайлово Отель и Конгресс центр» АО ТГК «Вега» ** | Москва | `1 008` `██░░░░░░░░░░` | четыре звезды | ТГК «Измайлово» | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) |
+| 20 | **Оздоровительный комплекс &quot;Дагомыс&quot; (корпус &quot;Главный&quot;) ФГАУ &quot;ОК &quot;Дагомыс&quot; Управления делами Президента РФ** | Сочи | `1 003` `██░░░░░░░░░░` | четыре звезды | ФГАУ «Дагомыс» (Управление делами Президента РФ) | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://www.dagomys.ru/hotel) [3](https://hotelawards.ru/hotels/ozdorowitelnyy-kompleks-dagomys) |
+| 21 | **ГОСТИНИЦА «АЛЬФА» ООО «ТУРИСТСКО-ГОСТИНИЧНЫЙ КОМПЛЕКС «АЛЬФА»** | Москва | `985` `██░░░░░░░░░░` | четыре звезды | ТГК «Измайлово» | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ostrovok.ru/hotel/russia/moscow/mid7467385/izmailovo_alpha_hotel) [3](https://tophotels.ru/hotel/al22017) [4](https://alfa-hotel.ru) |
+| 22 | **Гостиница «Дельта» АО ТГК «Измайлово»** | Москва | `975` `██░░░░░░░░░░` | четыре звезды | Измайлово Гамма-Дельта | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ru.wikipedia.org/wiki/Список_крупнейших_гостиниц_мира) [3](https://www.izmailovo.ru) [4](https://ostrovok.ru/hotel/russia/moscow/mid7402133/otel_izmailovo_delta) |
+| 23 | **Гостиничный комплекс &quot;Гамма Сириус&quot; / &quot;Gamma Sirius&quot;** | Сочи | `956` `██░░░░░░░░░░` | три звезды | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;КАМПУС.ФТ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 24 | **Отель «Город Mira Family Resort &amp; SPA Anapa Miracleon 5*»** | Анапа | `948` `██░░░░░░░░░░` | пять звезд | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ &quot;АНАПСКОЕ ВЗМОРЬЕ&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 25 | **Гостиничный комплекс «Жемчужина»** | Сочи | `881` `██░░░░░░░░░░` | четыре звезды | АКЦИОНЕРНОЕ ОБЩЕСТВО &quot;ГОСТИНИЧНЫЙ КОМПЛЕКС &quot;ЖЕМЧУЖИНА&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://www.multitour.ru/hotel/krasnodar/sochi/zhemchuzhina) [3](https://www.zhem.ru) |
+| 26 | **Курортный отель «Усть-Качка»	** | Пермский край | `854` `██░░░░░░░░░░` | три звезды | ЗАКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО &quot;КУРОРТ УСТЬ-КАЧКА&quot; | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 27 | **Гостиница «Отель Москва» ** | Санкт-Петербург | `843` `██░░░░░░░░░░` | четыре звезды | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://www.hotel-moscow.ru/about/) |
+| 28 | **COSMOS SAINT-PETERSBURG  PULKOVSKAYA HOTEL / КОСМОС САНКТ-ПЕТЕРБУРГ ПУЛКОВСКАЯ ОТЕЛЬ** | Санкт-Петербург | `842` `██░░░░░░░░░░` | четыре звезды | Cosmos Hotel Group | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) [2](https://ostrovok.ru/hotel/russia/st._petersburg/mid7597156/park_inn_pulkovskaia) [3](https://www.park-inn-pulkovskaya.ru/price) [4](https://www.tarispb.ru/widget_groups/orggroupsgethotel.php?hid=545) |
+| 29 | **Гостиница &quot;Новокольцовская&quot;** | Екатеринбург | `836` `██░░░░░░░░░░` | нет категории | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
+| 30 | **Отель &quot;SVET&quot;** | Санкт-Петербург | `802` `██░░░░░░░░░░` | три звезды | — | реестр | [1](https://tourism.fsa.gov.ru/ru/resorts/showcase/hotels) |
 
 > Ссылки в колонке «Источники» ведут на страницы, указанные как источник в data/seed/hotels.yaml.
 
@@ -69,21 +69,21 @@ _Снимок от **2026-12-30** · отелей с фондом 131+: 33 из 
 
 | Город | Отели ≥ порога | Номерной фонд | Средний фонд |
 |---|---:|---:|---:|
-| Москва | 9 | `8 870` | 986 |
-| Сочи (пгт Сириус, Имеретинская низменность) | 2 | `6 336` | 3 168 |
-| Сочи (пгт Сириус) | 3 | `4 540` | 1 513 |
-| Санкт-Петербург | 4 | `3 423` | 856 |
-| Анапа | 4 | `1 595` | 399 |
-| Ялта | 1 | `1 424` | 1 424 |
-| Сочи | 2 | `1 313` | 657 |
-| Сочи (пос. Дагомыс, Лазаревский район) | 1 | `1 003` | 1 003 |
-| Сочи (пос. Дагомыс) | 1 | `458` | 458 |
-| Нижний Новгород | 1 | `452` | 452 |
-| Новосибирск | 1 | `417` | 417 |
-| Сочи (с. Эсто-Садок, Красная Поляна) | 1 | `413` | 413 |
-| Светлогорск | 1 | `405` | 405 |
-| Уфа | 1 | `404` | 404 |
-| Ялта (пос. Оползневое) | 1 | `399` | 399 |
+| Москва | 297 | `67 700` | 228 |
+| Сочи | 114 | `36 472` | 320 |
+| Санкт-Петербург | 139 | `31 982` | 230 |
+| Анапа | 73 | `15 125` | 207 |
+| Елабуга | 8 | `9 574` | 1 197 |
+| Владивосток | 18 | `8 738` | 485 |
+| Красноярск | 24 | `5 999` | 250 |
+| Екатеринбург | 23 | `4 437` | 193 |
+| Казань | 25 | `4 397` | 176 |
+| Ялта | 15 | `3 346` | 223 |
+| Сочи (пгт Сириус) | 2 | `3 308` | 1 654 |
+| Геленджик | 15 | `3 307` | 220 |
+| Нижний Новгород | 13 | `2 909` | 224 |
+| Уфа | 16 | `2 806` | 175 |
+| Челябинск | 9 | `2 703` | 300 |
 
 
 ### 🏢 Операторы и сети
@@ -92,15 +92,15 @@ _Снимок от **2026-12-30** · отелей с фондом 131+: 33 из 
 
 | Оператор / сеть | Отели | Номерной фонд |
 |---|---:|---:|
-| Город-отель «Бархатные сезоны» | 3 | `7 596` |
-| Cosmos Hotel Group | 4 | `4 261` |
-| Mantera Group | 2 | `3 280` |
-| ТГК «Измайлово» | 3 | `2 957` |
-| Marins Hotels | 3 | `2 293` |
-| Измайлово Гамма-Дельта | 2 | `2 049` |
+| Город-отель «Бархатные сезоны» | 4 | `7 596` |
+| Cosmos Hotel Group | 4 | `4 064` |
+| ТГК «Измайлово» | 3 | `3 003` |
+| Mantera Group | 2 | `2 818` |
+| Marins Hotels | 4 | `2 266` |
+| Измайлово Гамма-Дельта | 2 | `2 021` |
 | ФГАУ «Дагомыс» (Управление делами Президента РФ) | 1 | `1 003` |
-| Alean Collection | 2 | `798` |
-| Radisson Hotel Group | 1 | `500` |
+| Alean Collection | 2 | `799` |
+| Radisson Hotel Group | 1 | `501` |
 | AZIMUT Hotels | 1 | `496` |
 
 
@@ -108,27 +108,27 @@ _Снимок от **2026-12-30** · отелей с фондом 131+: 33 из 
 
 | Уровень подтверждения | Отели | Номера | Доля номеров |
 |---|---:|---:|---:|
-| verified | 11 | 14 729 | 46.8% |
-| reported | 22 | 16 723 | 53.2% |
+| реестр | 1515 | 316 082 | 98.0% |
+| reported | 7 | 5 363 | 1.7% |
+| verified | 1 | 1 091 | 0.3% |
 
 `реестр` — Единый реестр классификации; `verified` — 2+ источника по правилу seed-файла (не обязательно первичные); `reported` — 1 источник. Расхождения и исключения описаны в [data/seed/hotels.yaml](data/seed/hotels.yaml).
 
 
 ### 🗺 Покрытие городов проекта
 
-_6 из 67 городов списка заказчика имеют отели в текущем снимке данных._
+_66 из 67 городов списка заказчика имеют отели в текущем снимке данных._
 
-✅ Москва (9) · ✅ Санкт-Петербург (4) · ✅ Новосибирск (1) · ⬜ Екатеринбург · ⬜ Казань · ⬜ Красноярск · ✅ Нижний Новгород (1) · ⬜ Челябинск · ✅ Уфа (1) · ⬜ Самара · ⬜ Ростов-на-Дону · ⬜ Краснодар · ⬜ Омск · ⬜ Воронеж · ⬜ Пермь · ⬜ Волгоград · ⬜ Саратов · ⬜ Тюмень · ⬜ Тольятти · ⬜ Махачкала · ⬜ Барнаул · ⬜ Ижевск · ⬜ Хабаровск · ⬜ Ульяновск · ⬜ Иркутск · ⬜ Владивосток · ⬜ Ярославль · ⬜ Ставрополь · ⬜ Севастополь · ⬜ Набережные Челны · ⬜ Томск · ⬜ Балашиха · ⬜ Кемерово · ⬜ Оренбург · ⬜ Новокузнецк · ⬜ Рязань · ⬜ Липецк · ⬜ Киров · ⬜ Астрахань · ⬜ Пенза · ⬜ Тула · ⬜ Чебоксары · ⬜ Калининград · ⬜ Курск · ⬜ Улан-Удэ · ✅ Сочи (10) · ⬜ Тверь · ⬜ Магнитогорск · ⬜ Сургут · ⬜ Брянск · ⬜ Иваново · ⬜ Якутск · ⬜ Владимир · ⬜ Симферополь · ⬜ Белгород · ⬜ Нижний Тагил · ⬜ Калуга · ⬜ Чита · ⬜ Грозный · ⬜ Волжский · ⬜ Смоленск · ⬜ Подольск · ⬜ Саранск · ⬜ Вологда · ⬜ Курган · ⬜ Череповец · ⬜ Орёл
+✅ Москва (297) · ✅ Санкт-Петербург (139) · ✅ Новосибирск (10) · ✅ Екатеринбург (23) · ✅ Казань (25) · ✅ Красноярск (24) · ✅ Нижний Новгород (13) · ✅ Челябинск (9) · ✅ Уфа (16) · ✅ Самара (10) · ✅ Ростов-на-Дону (10) · ✅ Краснодар (12) · ✅ Омск (7) · ✅ Воронеж (10) · ✅ Пермь (9) · ✅ Волгоград (6) · ✅ Саратов (2) · ✅ Тюмень (12) · ✅ Тольятти (4) · ✅ Махачкала (3) · ✅ Барнаул (3) · ✅ Ижевск (3) · ✅ Хабаровск (8) · ✅ Ульяновск (6) · ✅ Иркутск (7) · ✅ Владивосток (18) · ✅ Ярославль (10) · ✅ Ставрополь (3) · ✅ Севастополь (8) · ✅ Набережные Челны (3) · ✅ Томск (3) · ✅ Балашиха (2) · ✅ Кемерово (4) · ✅ Оренбург (5) · ✅ Новокузнецк (2) · ✅ Рязань (6) · ✅ Липецк (2) · ✅ Киров (3) · ✅ Астрахань (7) · ✅ Пенза (3) · ✅ Тула (5) · ✅ Чебоксары (4) · ✅ Калининград (11) · ✅ Курск (1) · ✅ Улан-Удэ (1) · ✅ Сочи (116) · ✅ Тверь (3) · ✅ Магнитогорск (1) · ✅ Сургут (2) · ✅ Брянск (3) · ✅ Иваново (3) · ✅ Якутск (1) · ✅ Владимир (6) · ✅ Симферополь (1) · ✅ Белгород (4) · ✅ Нижний Тагил (2) · ✅ Калуга (5) · ✅ Чита (4) · ✅ Грозный (1) · ✅ Волжский (1) · ✅ Смоленск (4) · ✅ Подольск (4) · ✅ Саранск (3) · ✅ Вологда (2) · ⬜ Курган · ✅ Череповец (1) · ✅ Орёл (5)
 
 
 ### ⚙️ Последний сбор данных
 
 | Провайдер | Статус | Отелей | Примечание |
 |---|---|---:|---|
-| fsa | ⚠️ | 0 | недоступен (проба 8000 мс; реестр отвечает только с РФ-IP) |
 | seed | ✅ | 33 | — |
 
-**Прогон:** 2026-12-30 10:26 UTC · без изменений.
+**Прогон:** 2026-12-30 11:47 UTC · выбыло 2.
 <!-- REPORT:END -->
 
 ## ⚙️ Как работает
