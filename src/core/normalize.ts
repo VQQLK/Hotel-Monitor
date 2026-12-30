@@ -48,10 +48,24 @@ export function matchKey(name: string, city?: string | null): string {
   return `${norm}|${cityPart}`;
 }
 
-/** Город из адреса вида «…, г. Москва, …». Если не распознан — null (не угадываем). */
-export function cityFromAddress(address?: string | null): string | null {
-  const m = address?.match(/(?:^|[,;]\s*)(?:г\.\s*|г\s+|город\s+)([А-ЯЁ][А-Яа-яЁё -]*?)\s*(?=[,;]|$)/);
-  return m ? m[1] : null;
+const FEDERAL_CITIES = ['Москва', 'Санкт-Петербург', 'Севастополь'];
+const titleCase = (s: string) => (s === s.toUpperCase() ? s.toLowerCase().replace(/(^|[ -])([а-яё])/g, (_m, a, b) => a + b.toUpperCase()) : s);
+
+/** Город по региону и адресу реестра. Если не распознан — null (не угадываем). */
+export function cityFromAddress(address?: string | null, region?: string | null): string | null {
+  const text = address ?? '';
+  for (const c of FEDERAL_CITIES) if (region === c || region === `г. ${c}`) return c;
+  // Сириус — отдельная федеральная территория; в охвате проекта считается вместе с Сочи
+  if (region === 'Федеральная территория Сириус' || /ф\.т\.\s*Сириус/.test(text)) return 'Сочи';
+  for (const c of FEDERAL_CITIES) {
+    if (new RegExp(`(?:^|[,;]\\s*)(?:\\d{6},?\\s+)?(?:г\\.\\s*|г\\s+|город\\s+)?${c}(?:\\s+город)?\\s*(?=[,;.]|$)`, 'i').test(text)) return c;
+  }
+  const direct = text.match(/(?<![а-яё.-])(?:город-курорт\s+|город\s+|г\.\s*|г\s+)([а-яё]+(?:[ -][а-яё]+)*?)(?=\s*(?:[,;]|$))/i);
+  if (direct && /^[А-ЯЁ]/.test(direct[1])) return titleCase(direct[1]);
+  const okrug = text.match(/г\.о\.\s+([А-ЯЁ][а-яё-]+)(?=\s*(?:[,;]|$))/);
+  if (!okrug) return null;
+  if (okrug[1] === 'Владивостокский') return 'Владивосток';
+  return /(ский|ской)$/.test(okrug[1]) ? null : okrug[1];
 }
 
 /** Текущая дата в ISO (YYYY-MM-DD), безопасно для тестов через параметр. */

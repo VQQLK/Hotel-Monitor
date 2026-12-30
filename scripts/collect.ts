@@ -21,6 +21,7 @@ import { mergeLists, sortByRooms, filterByRooms } from '../src/core/merge';
 import { diffSnapshots } from '../src/core/stats';
 import { loadSeedFile, enrichFromSeed } from '../src/providers/seed';
 import { collectFsa, type FsaClientConfig } from '../src/providers/fsa';
+import { applySeedMatches, type SeedMatch } from '../src/core/matches';
 import { parseCollectorProvider } from '../src/core/collector-args';
 import { configureNodeProxy } from '../src/services/node-proxy';
 
@@ -278,6 +279,11 @@ async function collect(): Promise<{ hotels: Hotel[]; providers: CollectRunStats[
   // Продолжаем прошлый снимок: сохраняем ранее собранные объекты (история не теряется)
   const prev = readSnapshot();
   hotels = mergeLists(hotels, prev);
+  const matchesPath = resolve(DATA_DIR, 'seed-matches.json');
+  if (existsSync(matchesPath)) {
+    const { matches } = JSON.parse(readFileSync(matchesPath, 'utf-8')) as { matches: SeedMatch[] };
+    hotels = applySeedMatches(hotels, matches);
+  }
 
   return { hotels, providers };
 }

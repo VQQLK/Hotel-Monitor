@@ -115,8 +115,10 @@ export function dedupe(hotels: Hotel[]): Hotel[] {
 
 /** Реестр даёт только адрес — заполняем пустой город из «г. …». */
 function withCity(h: Hotel): Hotel {
-  if (h.city) return h;
-  const city = cityFromAddress(h.address);
+  const registry = h.id.startsWith('fsa:');
+  if (h.city && !registry) return h;
+  // для реестровых записей город пересчитывается при каждом сборе
+  const city = cityFromAddress(h.address, h.region) ?? h.city;
   return city ? { ...h, city, citySlug: slugify(city) } : h;
 }
 
