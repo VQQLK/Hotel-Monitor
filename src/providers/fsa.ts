@@ -11,6 +11,8 @@ import { todayIso } from '../core/normalize';
 const MAX_RETRIES = 3;
 const RETRY_BASE_MS = 1000;
 const DEFAULT_TIMEOUT_MS = 15_000;
+// total реестра может быть больше числа выдаваемых объектов: пустая страница после 99% — конец списка.
+const END_TOLERANCE = 0.99;
 const UA =
   'HotelMonitor/0.2 (+https://github.com/VQQLK/Hotel-Monitor; research of public classification registry)';
 
@@ -263,9 +265,12 @@ export async function collectFsa(
       if (
         response.data.length === 0 &&
         typeof response.total === "number" &&
-        response.total > processedHotels
+        processedHotels < response.total * END_TOLERANCE
       ) {
-        throw new Error(`Unexpected empty FSA page ${page}`);
+        throw new Error(`Unexpected empty FSA page ${page}: получено ${processedHotels} из total=${response.total}`);
+      }
+      if (response.data.length === 0) {
+        console.warn(`[fsa] конец списка: получено ${processedHotels}, total=${response.total ?? 'нет'}`);
       }
 
       processedPages++;
@@ -333,9 +338,9 @@ export async function collectFsa(
       Number.isFinite(response.total) &&
       response.total > 0;
 
-    const isLast = hasTotal
-      ? processedHotels >= response.total
-      : response.data.length < pageSize;
+    const isLast =
+      response.data.length === 0 ||
+      (hasTotal ? processedHotels >= response.total : response.data.length < pageSize);
 
     await options.onProgress?.({
       page,

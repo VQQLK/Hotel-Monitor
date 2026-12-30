@@ -171,3 +171,27 @@ describe('FSA restricted objects', () => {
     expect(result.hotels.map((h) => h.id)).toEqual(['fsa:2']);
   });
 });
+
+describe('FSA end of list', () => {
+  const run = (total: number) => {
+    vi.stubGlobal('fetch', vi.fn(async (input: unknown) => {
+      const url = new URL(String(input));
+      return url.pathname.endsWith('/showcase')
+        ? jsonResponse({ data: [], total })
+        : jsonResponse({});
+    }));
+    return collectFsa({ config, pageSize: 500, hotelTypeId: 1, minRoomsFunnel: 100, startPage: 66, initialProcessedHotels: 995 });
+  };
+
+  it('treats an empty page near total as the end', async () => {
+    const result = await run(1000);
+    expect(result.completed).toBe(true);
+    expect(result.errors).toBe(0);
+  });
+
+  it('keeps failing when many objects are missing', async () => {
+    const result = await run(2000);
+    expect(result.completed).toBe(false);
+    expect(result.errors).toBe(1);
+  });
+});
