@@ -128,6 +128,13 @@ export async function fetchDrawer(
       return null;
     }
 
+    // Реестр закрывает чтение отдельных объектов: фонд неизвестен, обход продолжается.
+    // Любой другой 403 (блокировка клиента) по-прежнему останавливает сбор.
+    if (/^HTTP 403\b/.test(message) && message.includes('"code":"EXTERNAL-APP-0004"') && message.includes('Чтение объекта')) {
+      console.warn(`[fsa] restricted ${resortId}`);
+      return null;
+    }
+
     throw error;
   }
 }
@@ -272,6 +279,7 @@ export async function collectFsa(
     }
 
     let pageFailed = false;
+    let withoutCard = 0;
 
     for (const item of response.data) {
       processedHotels++;
@@ -279,6 +287,7 @@ export async function collectFsa(
       try {
         const drawer = await fetchDrawer(item.id, config);
         const rooms = drawer?.summaryApartmentCount ?? null;
+        if (drawer === null) withoutCard++;
 
         // Порог применяет collect.ts (filterByRooms); здесь не отсекаем,
         // иначе при падении фонда ниже порога остаётся старое значение.
@@ -305,6 +314,13 @@ export async function collectFsa(
 
         break;
       }
+    }
+
+    // Ни одной доступной карточки на странице — это уже не единичный запрет.
+    if (!pageFailed && response.data.length >= 10 && withoutCard === response.data.length) {
+      errors++;
+      pageFailed = true;
+      console.error(`[fsa] page ${page}: все карточки недоступны`);
     }
 
     // Do not advance past a page that was not fully processed.

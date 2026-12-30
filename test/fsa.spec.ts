@@ -151,3 +151,23 @@ describe('FSA checkpoint collection', () => {
     expect(progress).not.toHaveBeenCalled();
   });
 });
+
+describe('FSA restricted objects', () => {
+  it('skips an object the registry forbids to read and continues', async () => {
+    vi.stubGlobal('fetch', vi.fn(async (input: unknown) => {
+      const url = new URL(String(input));
+      if (url.pathname.endsWith('/showcase')) {
+        return jsonResponse({ data: [item('1'), item('2')], total: 2 });
+      }
+      return url.pathname.includes('/1/')
+        ? jsonResponse({ status: 403, message: 'Чтение объекта с ID=1 запрещено.', code: 'EXTERNAL-APP-0004' }, 403)
+        : jsonResponse({ summaryApartmentCount: 200 });
+    }));
+
+    const result = await collectFsa({ config, pageSize: 10, hotelTypeId: 1, minRoomsFunnel: 100, maxPages: 1 });
+
+    expect(result.completed).toBe(true);
+    expect(result.errors).toBe(0);
+    expect(result.hotels.map((h) => h.id)).toEqual(['fsa:2']);
+  });
+});
