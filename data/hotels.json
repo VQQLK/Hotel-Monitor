@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:17:54.958Z",
+  "updatedAt": "2026-12-31T05:30:59.273Z",
   "hotels": [
     {
       "id": "fsa:c393f981-c607-11ef-92da-7502b1ba9436",
@@ -523,49 +523,6 @@
       ],
       "firstSeenAt": "2026-12-30",
       "updatedAt": "2026-12-30"
-    },
-    {
-      "id": "seed:moskva-gostinica_salyut",
-      "name": "Гостиница «Салют»",
-      "shortName": null,
-      "city": "Москва",
-      "citySlug": "moskva",
-      "region": "Москва",
-      "regionId": null,
-      "address": null,
-      "rooms": 1091,
-      "hotelType": "Гостиница",
-      "category": "4★",
-      "status": "verified",
-      "ownerName": null,
-      "ownerInn": null,
-      "ownerOgrn": null,
-      "operator": null,
-      "registerRecord": null,
-      "registerRecordDate": null,
-      "photoId": null,
-      "sources": [
-        {
-          "provider": "seed",
-          "url": "https://hotelawards.ru/hotels/otel-salyut",
-          "date": "2026-12-29",
-          "note": "1091 номер различной категории"
-        },
-        {
-          "provider": "seed",
-          "url": "https://www.travelline.ru/blog/kak-upravlyat-prodazhami-otelya-v-1-000-nomerov-keys-gostinitsy-salyut",
-          "date": "2026-12-29",
-          "note": "кейс Travelline: номерной фонд — 1 091 номер («Комфорт», «Делюкс», «Фэмили»)"
-        },
-        {
-          "provider": "seed",
-          "url": "https://hotelsalut.ru/about",
-          "date": "2026-12-29",
-          "note": "официальный сайт: 380 новых номеров и апартаментов после реконструкции — работает часть фонда"
-        }
-      ],
-      "firstSeenAt": "2026-12-29",
-      "updatedAt": "2026-12-31"
     },
     {
       "id": "fsa:df4f6362-c606-11ef-92da-b36b5f01393a",

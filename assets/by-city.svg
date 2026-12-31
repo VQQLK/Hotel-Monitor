@@ -3,27 +3,27 @@
 <text x="14" y="22" font-family="sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Номерной фонд по городам (топ-14)</text>
   <text x="10" y="49" font-family="sans-serif" font-size="12" fill="#e6edf3">Москва</text>
   <rect x="150" y="38" width="380" height="15" rx="4" fill="#1f6feb"/>
-  <text x="540" y="49" font-family="sans-serif" font-size="11.5" fill="#8b949e">67 700 номеров · 297 отел. · медиана 228</text>
+  <text x="540" y="49" font-family="sans-serif" font-size="11.5" fill="#8b949e">66 609 номеров · 296 отел. · медиана 225</text>
 
   <text x="10" y="75" font-family="sans-serif" font-size="12" fill="#e6edf3">Сочи</text>
-  <rect x="150" y="64" width="205" height="15" rx="4" fill="#1f6feb"/>
-  <text x="365" y="75" font-family="sans-serif" font-size="11.5" fill="#8b949e">36 472 номеров · 114 отел. · медиана 320</text>
+  <rect x="150" y="64" width="208" height="15" rx="4" fill="#1f6feb"/>
+  <text x="368" y="75" font-family="sans-serif" font-size="11.5" fill="#8b949e">36 472 номеров · 114 отел. · медиана 320</text>
 
   <text x="10" y="101" font-family="sans-serif" font-size="12" fill="#e6edf3">Санкт-Петербург</text>
-  <rect x="150" y="90" width="180" height="15" rx="4" fill="#1f6feb"/>
-  <text x="340" y="101" font-family="sans-serif" font-size="11.5" fill="#8b949e">31 982 номеров · 139 отел. · медиана 230</text>
+  <rect x="150" y="90" width="182" height="15" rx="4" fill="#1f6feb"/>
+  <text x="342" y="101" font-family="sans-serif" font-size="11.5" fill="#8b949e">31 982 номеров · 139 отел. · медиана 230</text>
 
   <text x="10" y="127" font-family="sans-serif" font-size="12" fill="#e6edf3">Анапа</text>
-  <rect x="150" y="116" width="85" height="15" rx="4" fill="#1f6feb"/>
-  <text x="245" y="127" font-family="sans-serif" font-size="11.5" fill="#8b949e">15 125 номеров · 73 отел. · медиана 207</text>
+  <rect x="150" y="116" width="86" height="15" rx="4" fill="#1f6feb"/>
+  <text x="246" y="127" font-family="sans-serif" font-size="11.5" fill="#8b949e">15 125 номеров · 73 отел. · медиана 207</text>
 
   <text x="10" y="153" font-family="sans-serif" font-size="12" fill="#e6edf3">Елабуга</text>
-  <rect x="150" y="142" width="54" height="15" rx="4" fill="#1f6feb"/>
-  <text x="214" y="153" font-family="sans-serif" font-size="11.5" fill="#8b949e">9 574 номеров · 8 отел. · медиана 1 197</text>
+  <rect x="150" y="142" width="55" height="15" rx="4" fill="#1f6feb"/>
+  <text x="215" y="153" font-family="sans-serif" font-size="11.5" fill="#8b949e">9 574 номеров · 8 отел. · медиана 1 197</text>
 
   <text x="10" y="179" font-family="sans-serif" font-size="12" fill="#e6edf3">Владивосток</text>
-  <rect x="150" y="168" width="49" height="15" rx="4" fill="#1f6feb"/>
-  <text x="209" y="179" font-family="sans-serif" font-size="11.5" fill="#8b949e">8 738 номеров · 18 отел. · медиана 485</text>
+  <rect x="150" y="168" width="50" height="15" rx="4" fill="#1f6feb"/>
+  <text x="210" y="179" font-family="sans-serif" font-size="11.5" fill="#8b949e">8 738 номеров · 18 отел. · медиана 485</text>
 
   <text x="10" y="205" font-family="sans-serif" font-size="12" fill="#e6edf3">Красноярск</text>
   <rect x="150" y="194" width="34" height="15" rx="4" fill="#1f6feb"/>
@@ -46,8 +46,8 @@
   <text x="179" y="309" font-family="sans-serif" font-size="11.5" fill="#8b949e">3 307 номеров · 15 отел. · медиана 220</text>
 
   <text x="10" y="335" font-family="sans-serif" font-size="12" fill="#e6edf3">Нижний Новгород</text>
-  <rect x="150" y="324" width="16" height="15" rx="4" fill="#1f6feb"/>
-  <text x="176" y="335" font-family="sans-serif" font-size="11.5" fill="#8b949e">2 909 номеров · 13 отел. · медиана 224</text>
+  <rect x="150" y="324" width="17" height="15" rx="4" fill="#1f6feb"/>
+  <text x="177" y="335" font-family="sans-serif" font-size="11.5" fill="#8b949e">2 909 номеров · 13 отел. · медиана 224</text>
 
   <text x="10" y="361" font-family="sans-serif" font-size="12" fill="#e6edf3">Уфа</text>
   <rect x="150" y="350" width="16" height="15" rx="4" fill="#1f6feb"/>

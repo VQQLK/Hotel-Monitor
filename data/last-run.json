@@ -1,16 +1,16 @@
 {
-  "startedAt": "2026-12-31T05:17:54.958Z",
-  "finishedAt": "2026-12-31T05:17:55.190Z",
-  "durationMs": 231,
+  "startedAt": "2026-12-31T05:30:59.273Z",
+  "finishedAt": "2026-12-31T05:30:59.494Z",
+  "durationMs": 220,
   "providers": [
     {
       "provider": "seed",
       "ok": true,
       "hotels": 33,
-      "durationMs": 50
+      "durationMs": 48
     }
   ],
-  "total": 1522,
+  "total": 1521,
   "diff": {
     "added": 0,
     "removed": 1,
@@ -18,7 +18,7 @@
     "details": {
       "added": [],
       "removed": [
-        "Город-отель «Бархатные сезоны» — «Александровский сад» (апарт-квартал) (Сочи (пгт Сириус))"
+        "Гостиница «Салют» (Москва)"
       ],
       "roomsChanged": []
     }
