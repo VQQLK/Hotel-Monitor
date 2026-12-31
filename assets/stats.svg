@@ -3,12 +3,12 @@
   <rect x="4" y="4" width="176" height="108" rx="10" fill="#161b22" stroke="#30363d"/>
   <rect x="4" y="4" width="4" height="108" rx="2" fill="#1f6feb"/>
   <text x="20" y="34" font-family="sans-serif" font-size="12" fill="#8b949e">Отелей в мониторинге</text>
-  <text x="20" y="70" font-family="sans-serif" font-size="26" font-weight="700" fill="#e6edf3">1 523</text>
+  <text x="20" y="70" font-family="sans-serif" font-size="26" font-weight="700" fill="#e6edf3">1 522</text>
 
   <rect x="192" y="4" width="176" height="108" rx="10" fill="#161b22" stroke="#30363d"/>
   <rect x="192" y="4" width="4" height="108" rx="2" fill="#3fb27f"/>
   <text x="208" y="34" font-family="sans-serif" font-size="12" fill="#8b949e">Номерной фонд, всего</text>
-  <text x="208" y="70" font-family="sans-serif" font-size="26" font-weight="700" fill="#e6edf3">322 536</text>
+  <text x="208" y="70" font-family="sans-serif" font-size="26" font-weight="700" fill="#e6edf3">319 628</text>
 
   <rect x="380" y="4" width="176" height="108" rx="10" fill="#161b22" stroke="#30363d"/>
   <rect x="380" y="4" width="4" height="108" rx="2" fill="#d29922"/>
