@@ -1,25 +1,30 @@
 {
-  "startedAt": "2026-12-31T05:30:59.273Z",
-  "finishedAt": "2026-12-31T05:30:59.494Z",
-  "durationMs": 220,
+  "startedAt": "2026-12-31T10:25:24.898Z",
+  "finishedAt": "2026-12-31T10:25:33.063Z",
+  "durationMs": 8164,
   "providers": [
+    {
+      "provider": "fsa",
+      "ok": false,
+      "hotels": 0,
+      "error": "недоступен (проба 8000 мс; реестр отвечает только с РФ-IP)",
+      "durationMs": 8000
+    },
     {
       "provider": "seed",
       "ok": true,
       "hotels": 33,
-      "durationMs": 48
+      "durationMs": 27
     }
   ],
   "total": 1521,
   "diff": {
     "added": 0,
-    "removed": 1,
+    "removed": 0,
     "roomsChanged": 0,
     "details": {
       "added": [],
-      "removed": [
-        "Гостиница «Салют» (Москва)"
-      ],
+      "removed": [],
       "roomsChanged": []
     }
   }
