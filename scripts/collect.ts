@@ -21,6 +21,7 @@ import { mergeLists, sortByRooms, filterByRooms } from '../src/core/merge';
 import { diffSnapshots } from '../src/core/stats';
 import { loadSeedFile, enrichFromSeed } from '../src/providers/seed';
 import { collectFsa, type FsaClientConfig } from '../src/providers/fsa';
+import { registryChanges, type RegistryChange } from '../src/core/analytics';
 import { applySeedMatches, type SeedMatch } from '../src/core/matches';
 import { parseCollectorProvider } from '../src/core/collector-args';
 import { configureNodeProxy } from '../src/services/node-proxy';
@@ -167,6 +168,17 @@ async function probeFsa(config: FsaClientConfig): Promise<boolean> {
   }
 }
 
+/** Журнал изменений реестра за этот сбор: data/changes/ДАТА.csv (BOM для Excel). */
+function writeRegistryChanges(changes: RegistryChange[]): void {
+  if (!changes.length) return;
+  const dir = resolve(DATA_DIR, 'changes');
+  mkdirSync(dir, { recursive: true });
+  const q = (v: unknown) => `"${String(v ?? '').replace(/"/g, '""')}"`;
+  const rows = changes.map((c) => [c.type, c.id, c.name, c.before, c.after].map(q).join(','));
+  writeFileSync(resolve(dir, `${new Date().toISOString().slice(0, 10)}.csv`), '\uFEFF' + ['type,id,name,before,after', ...rows].join('\n') + '\n', 'utf-8');
+  log(`изменения реестра: ${changes.length}`);
+}
+
 async function collect(): Promise<{ hotels: Hotel[]; providers: CollectRunStats['providers'] }> {
   const providers: CollectRunStats['providers'] = [];
   let hotels: Hotel[] = [];
@@ -252,6 +264,7 @@ async function collect(): Promise<{ hotels: Hotel[]; providers: CollectRunStats[
         );
       }
 
+      writeRegistryChanges(registryChanges(readSnapshot(), result.hotels, FUNNEL_MIN));
       hotels = mergeLists(hotels, result.hotels);
     }
   }

@@ -5,6 +5,7 @@
  *
  *   npx tsx scripts/report.ts
  */
+import { analyticsSection } from './report-analytics';
 import { SEGMENTS, bySegment } from '../src/core/segments';
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
@@ -326,6 +327,7 @@ ${top30Table(stats)}
 > Ссылки в колонке «Источники» ведут на страницы, указанные как источник в data/seed/hotels.yaml.
 `);
   parts.push(`### 🗂 Категории объектов размещения\n\n${segmentSection(stats, hotels)}\n`);
+  parts.push(analyticsSection(hotels, ROOT, dirname(HOTELS_PATH)));
   if (stats.byCityTop.length) {
     parts.push(`### 🏙 География: города и фонды
 
