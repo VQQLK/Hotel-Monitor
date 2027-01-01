@@ -10,8 +10,7 @@
 name: "Hotel Monitor: полная перепись реестра (self-hosted, РФ)"
 
 on:
-  schedule:
-    - cron: "0 2 * * 0" # воскресенье, 02:00 UTC (05:00 МСК)
+  # расписание отключено: реестр обновляется вручную с Mac по воскресеньям
   workflow_dispatch:
 
 permissions:
