@@ -1,7 +1,7 @@
 {
-  "startedAt": "2027-01-01T10:50:12.778Z",
-  "finishedAt": "2027-01-01T10:50:21.007Z",
-  "durationMs": 8229,
+  "startedAt": "2027-01-01T21:35:40.713Z",
+  "finishedAt": "2027-01-01T21:35:48.886Z",
+  "durationMs": 8173,
   "providers": [
     {
       "provider": "fsa",
@@ -14,7 +14,7 @@
       "provider": "seed",
       "ok": true,
       "hotels": 33,
-      "durationMs": 43
+      "durationMs": 27
     }
   ],
   "total": 1521,
