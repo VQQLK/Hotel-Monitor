@@ -1,20 +1,20 @@
 {
-  "startedAt": "2027-01-01T21:35:40.713Z",
-  "finishedAt": "2027-01-01T21:35:48.886Z",
-  "durationMs": 8173,
+  "startedAt": "2027-01-02T10:00:41.323Z",
+  "finishedAt": "2027-01-02T10:00:49.555Z",
+  "durationMs": 8231,
   "providers": [
     {
       "provider": "fsa",
       "ok": false,
       "hotels": 0,
       "error": "недоступен (проба 8000 мс; реестр отвечает только с РФ-IP)",
-      "durationMs": 8001
+      "durationMs": 8000
     },
     {
       "provider": "seed",
       "ok": true,
       "hotels": 33,
-      "durationMs": 27
+      "durationMs": 43
     }
   ],
   "total": 1521,
